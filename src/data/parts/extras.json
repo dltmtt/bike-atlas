@@ -1,0 +1,1752 @@
+[
+  {
+    "id": "suspension-fork",
+    "related": [
+      "frame",
+      "headset",
+      "hub",
+      "brake-caliper"
+    ],
+    "tools": [
+      "shock-pump",
+      "hex-keys",
+      "torque-wrench"
+    ],
+    "text": {
+      "en": {
+        "name": "Suspension fork",
+        "aliases": [
+          "Front suspension",
+          "Stanchions (the shiny upper tubes)",
+          "Lowers (the outer legs)",
+          "Crown"
+        ],
+        "summary": "A fork with springs and damping that absorbs bumps at the front wheel.",
+        "role": "Lets the front wheel move up and down over rough ground while keeping it in contact with the trail. Air or coil springs carry the load, and a damper controls the speed of the movement.",
+        "location": "Below the head tube, with a leg on each side of the front wheel.",
+        "wear": "Wipe the shiny stanchions after each muddy ride. Look for scratches, oil leaking past the seals, and knocks or play. Makers give service intervals, and internal servicing is often a job for a shop."
+      },
+      "it": {
+        "name": "Forcella ammortizzata",
+        "aliases": [
+          "Sospensione anteriore",
+          "Steli (i tubi superiori lucidi)",
+          "Foderi (le gambe esterne)",
+          "Testa"
+        ],
+        "summary": "Una forcella con molla e smorzamento che assorbe le asperità sulla ruota anteriore.",
+        "role": "Fa muovere la ruota anteriore su e giù sul terreno sconnesso, mantenendola a contatto con il sentiero. Una molla ad aria o elicoidale regge il carico e l'idraulica controlla la velocità del movimento.",
+        "location": "Sotto il tubo sterzo, con una gamba per lato della ruota anteriore.",
+        "wear": "Pulisci gli steli lucidi dopo ogni uscita nel fango. Cerca graffi, olio che esce dai paraolio, colpi o giochi. I produttori indicano gli intervalli di manutenzione e la revisione interna spesso è un lavoro da officina."
+      },
+      "fr": {
+        "name": "Fourche suspendue",
+        "aliases": [
+          "Suspension avant",
+          "Plongeurs (les tubes supérieurs brillants)",
+          "Fourreaux (les jambes extérieures)",
+          "Té de fourche"
+        ],
+        "summary": "Une fourche avec ressort et amortissement, qui absorbe les chocs à la roue avant.",
+        "role": "Laisse la roue avant monter et descendre en terrain accidenté tout en la gardant au contact du sol. Un ressort pneumatique ou hélicoïdal porte la charge, et l'amortissement contrôle la vitesse du mouvement.",
+        "location": "Sous la douille de direction, avec une jambe de chaque côté de la roue avant.",
+        "wear": "Essuyez les plongeurs brillants après chaque sortie boueuse. Cherchez les rayures, l'huile qui fuit au niveau des joints, les claquements ou le jeu. Les fabricants indiquent les intervalles d'entretien, et l'entretien interne est souvent une affaire de vélociste."
+      },
+      "de": {
+        "name": "Federgabel",
+        "aliases": [
+          "Vordere Federung",
+          "Standrohre (die glänzenden oberen Rohre)",
+          "Tauchrohre (die äußeren Holme)",
+          "Gabelkrone"
+        ],
+        "summary": "Eine Gabel mit Federung und Dämpfung, die Schläge am Vorderrad schluckt.",
+        "role": "Lässt das Vorderrad auf unebenem Boden ein- und ausfedern und hält es dabei in Kontakt mit dem Untergrund. Luft- oder Stahlfedern tragen die Last, und ein Dämpfer regelt das Tempo der Bewegung.",
+        "location": "Unter dem Steuerrohr, mit je einem Holm auf jeder Seite des Vorderrads.",
+        "wear": "Wisch die glänzenden Standrohre nach jeder Schlammfahrt ab. Achte auf Kratzer, Öl an den Dichtungen sowie Klopfen oder Spiel. Die Hersteller geben Serviceintervalle vor, und der Service im Inneren ist oft eine Arbeit für die Werkstatt."
+      },
+      "es": {
+        "name": "Horquilla de suspensión",
+        "aliases": [
+          "Suspensión delantera",
+          "Barras (los tubos superiores brillantes)",
+          "Botellas (las patas exteriores)",
+          "Corona"
+        ],
+        "summary": "Una horquilla con muelles y amortiguación que absorbe los golpes en la rueda delantera.",
+        "role": "Deja que la rueda delantera suba y baje sobre terreno irregular y la mantiene en contacto con el sendero. Un muelle de aire o de acero soporta la carga y un amortiguador controla la velocidad del movimiento.",
+        "location": "Debajo del tubo de dirección, con una pata a cada lado de la rueda delantera.",
+        "wear": "Limpia las barras brillantes después de cada salida con barro. Busca arañazos, aceite que se escapa por los retenes, y golpes u holgura. Los fabricantes indican los intervalos de mantenimiento, y el mantenimiento interno suele ser trabajo para una tienda."
+      }
+    }
+  },
+  {
+    "id": "rear-shock",
+    "related": [
+      "frame",
+      "suspension-fork"
+    ],
+    "tools": [
+      "shock-pump",
+      "hex-keys",
+      "torque-wrench"
+    ],
+    "text": {
+      "en": {
+        "name": "Rear shock",
+        "aliases": [
+          "Shock absorber",
+          "Rear suspension",
+          "Damper"
+        ],
+        "summary": "The spring and damper unit that lets the rear wheel absorb bumps.",
+        "role": "As the rear wheel rises, the frame's linkage compresses the shock. Its spring takes the force, and its damper stops the bike from bouncing.",
+        "location": "In or near the main triangle of the frame, connected to the pivoting rear end.",
+        "wear": "Look for oil on the shaft, play at the mounts, or a loss of air. Keep the shaft clean. Set the air pressure for your weight, since sag affects how the whole bike rides."
+      },
+      "it": {
+        "name": "Ammortizzatore posteriore",
+        "aliases": [
+          "Ammortizzatore",
+          "Sospensione posteriore",
+          "Mono"
+        ],
+        "summary": "L'unità con molla e idraulica che fa assorbire le asperità alla ruota posteriore.",
+        "role": "Quando la ruota posteriore sale, i leveraggi del telaio comprimono l'ammortizzatore. La molla assorbe la forza e l'idraulica evita che la bici rimbalzi.",
+        "location": "Dentro o vicino al triangolo principale del telaio, collegato al carro posteriore mobile.",
+        "wear": "Cerca olio sullo stelo, giochi agli attacchi o perdita d'aria. Tieni pulito lo stelo. Regola la pressione in base al tuo peso, perché il sag influisce su tutta la guida."
+      },
+      "fr": {
+        "name": "Amortisseur arrière",
+        "aliases": [
+          "Amortisseur",
+          "Suspension arrière"
+        ],
+        "summary": "L'ensemble ressort et amortissement qui permet à la roue arrière d'absorber les chocs.",
+        "role": "Quand la roue arrière remonte, les biellettes du cadre compriment l'amortisseur. Son ressort encaisse la force et son amortissement empêche le vélo de rebondir.",
+        "location": "Dans le triangle principal du cadre ou à proximité, relié à la partie arrière articulée.",
+        "wear": "Cherchez de l'huile sur la tige, du jeu aux fixations ou une perte d'air. Gardez la tige propre. Réglez la pression d'air selon votre poids, car le sag influence le comportement de tout le vélo."
+      },
+      "de": {
+        "name": "Dämpfer",
+        "aliases": [
+          "Federbein",
+          "Hinterbaudämpfer",
+          "Hinterradfederung"
+        ],
+        "summary": "Die Einheit aus Feder und Dämpfung, mit der das Hinterrad Schläge schluckt.",
+        "role": "Federt das Hinterrad ein, drückt die Umlenkung des Rahmens den Dämpfer zusammen. Seine Feder nimmt die Kraft auf, und seine Dämpfung verhindert, dass das Fahrrad nachwippt.",
+        "location": "Im oder nahe am Hauptrahmendreieck, verbunden mit dem beweglichen Hinterbau.",
+        "wear": "Achte auf Öl am Kolbenrohr, Spiel an den Aufnahmen oder Luftverlust. Halte das Kolbenrohr sauber. Stelle den Luftdruck passend zu deinem Gewicht ein, denn der Sag (Negativfederweg) beeinflusst, wie sich das ganze Fahrrad fährt."
+      },
+      "es": {
+        "name": "Amortiguador trasero",
+        "aliases": [
+          "Amortiguador",
+          "Suspensión trasera",
+          "Shock"
+        ],
+        "summary": "La unidad de muelle y amortiguación que permite a la rueda trasera absorber los golpes.",
+        "role": "Cuando la rueda trasera sube, las bieletas del cuadro comprimen el amortiguador. Su muelle absorbe la fuerza y su amortiguación evita que la bici rebote.",
+        "location": "Dentro o cerca del triángulo principal del cuadro, conectado a la parte trasera basculante.",
+        "wear": "Busca aceite en el vástago, holgura en los anclajes o pérdida de aire. Mantén limpio el vástago. Ajusta la presión de aire a tu peso, ya que el sag influye en cómo va toda la bici."
+      }
+    }
+  },
+  {
+    "id": "dropper-post",
+    "related": [
+      "saddle",
+      "frame",
+      "seatpost-clamp"
+    ],
+    "tools": [
+      "hex-keys",
+      "torque-wrench",
+      "cable-cutters"
+    ],
+    "text": {
+      "en": {
+        "name": "Dropper post",
+        "aliases": [
+          "Dropper seatpost",
+          "Telescopic seatpost"
+        ],
+        "summary": "A seatpost that lowers and rises at the push of a button on the handlebar.",
+        "role": "Drops the saddle out of the way on steep descents, then returns it to pedaling height. A lever on the handlebar operates it.",
+        "location": "Between the saddle and the seat tube, with a cable or hose to a handlebar lever.",
+        "wear": "Look for a post that sags, rises slowly or has up-and-down play. Check that the cable is in good condition first. Keep the shiny upper tube clean. Internal servicing varies by model."
+      },
+      "it": {
+        "name": "Reggisella telescopico",
+        "aliases": [
+          "Dropper",
+          "Reggisella dropper"
+        ],
+        "summary": "Un reggisella che si abbassa e si alza premendo un comando sul manubrio.",
+        "role": "Abbassa la sella nelle discese ripide e poi la riporta all'altezza di pedalata. Si aziona con un comando sul manubrio.",
+        "location": "Tra la sella e il tubo sella, con un cavo o un tubo fino a un comando sul manubrio.",
+        "wear": "Fai attenzione se cede, sale lentamente o ha gioco verticale. Controlla prima le condizioni del cavo. Tieni pulito il tubo superiore lucido. La revisione interna dipende dal modello."
+      },
+      "fr": {
+        "name": "Tige de selle télescopique",
+        "aliases": [
+          "Tige télescopique",
+          "Dropper",
+          "Tige dropper"
+        ],
+        "summary": "Une tige de selle qui descend et remonte d'une pression sur une commande au guidon.",
+        "role": "Abaisse la selle pour la dégager dans les descentes raides, puis la ramène à la hauteur de pédalage. Une commande au guidon l'actionne.",
+        "location": "Entre la selle et le tube de selle, avec un câble ou une durite jusqu'à une commande au guidon.",
+        "wear": "Surveillez une tige qui s'affaisse, remonte lentement ou a du jeu de haut en bas. Vérifiez d'abord que le câble est en bon état. Gardez le tube supérieur brillant propre. L'entretien interne varie selon le modèle."
+      },
+      "de": {
+        "name": "Teleskop-Sattelstütze",
+        "aliases": [
+          "Absenkbare Sattelstütze",
+          "Dropper Post",
+          "Teleskopstütze",
+          "Vario-Sattelstütze"
+        ],
+        "summary": "Eine Sattelstütze, die per Knopfdruck am Lenker ab- und wieder hochfährt.",
+        "role": "Bringt den Sattel in steilen Abfahrten aus dem Weg und fährt ihn danach wieder auf Tretposition. Bedient wird sie mit einem Hebel am Lenker.",
+        "location": "Zwischen Sattel und Sitzrohr, mit Zug oder Leitung zu einem Hebel am Lenker.",
+        "wear": "Achte darauf, ob sie absackt, langsam hochfährt oder in Hubrichtung Spiel hat. Prüfe zuerst den Zustand des Zugs. Halte das glänzende obere Rohr sauber. Der Service im Inneren ist je nach Modell verschieden."
+      },
+      "es": {
+        "name": "Tija telescópica",
+        "aliases": [
+          "Tija retráctil",
+          "Dropper",
+          "Tija dropper"
+        ],
+        "summary": "Una tija que baja y sube con solo pulsar un mando en el manillar.",
+        "role": "Baja el sillín para que no estorbe en las bajadas pronunciadas y luego lo devuelve a la altura de pedaleo. Se acciona con una palanca en el manillar.",
+        "location": "Entre el sillín y el tubo del sillín, con un cable o latiguillo hasta una palanca en el manillar.",
+        "wear": "Fíjate en si la tija se hunde, sube despacio o tiene holgura arriba y abajo. Comprueba primero que el cable esté en buen estado. Mantén limpio el tubo superior brillante. El mantenimiento interno varía según el modelo."
+      }
+    }
+  },
+  {
+    "id": "grips",
+    "related": [
+      "handlebar",
+      "brake-lever",
+      "shifter"
+    ],
+    "tools": [
+      "hex-keys"
+    ],
+    "text": {
+      "en": {
+        "name": "Grips",
+        "aliases": [
+          "Handlebar grips",
+          "Lock-on grips"
+        ],
+        "summary": "The rubber sleeves you hold on a flat handlebar.",
+        "role": "Give your hands grip and cushioning. Lock-on grips are clamped with a small bolt, and push-on grips stay in place by friction.",
+        "location": "At both ends of a flat handlebar.",
+        "wear": "Replace them when they are worn smooth, torn, or twist on the bar, as a slipping grip is dangerous on rough ground."
+      },
+      "it": {
+        "name": "Manopole",
+        "aliases": [
+          "Manopole lock-on",
+          "Impugnature"
+        ],
+        "summary": "I manicotti di gomma che impugni su un manubrio dritto.",
+        "role": "Danno presa e comfort alle mani. Le manopole lock-on si bloccano con una piccola vite, quelle a infilare restano ferme per attrito.",
+        "location": "Alle due estremità di un manubrio dritto.",
+        "wear": "Sostituiscile quando sono lisce, strappate o ruotano sul manubrio: una manopola che scivola è pericolosa sul terreno sconnesso."
+      },
+      "fr": {
+        "name": "Poignées",
+        "aliases": [
+          "Poignées de guidon",
+          "Poignées lock-on",
+          "Grips"
+        ],
+        "summary": "Les manchons en caoutchouc que vous tenez sur un guidon plat.",
+        "role": "Offrent à vos mains adhérence et confort. Les poignées lock-on se serrent avec une petite vis, et les poignées à enfiler tiennent par friction.",
+        "location": "Aux deux extrémités d'un guidon plat.",
+        "wear": "Remplacez-les quand elles sont lisses, déchirées ou tournent sur le guidon, car une poignée qui glisse est dangereuse en terrain accidenté."
+      },
+      "de": {
+        "name": "Griffe",
+        "aliases": [
+          "Lenkergriffe",
+          "Lock-on-Griffe",
+          "Schraubgriffe"
+        ],
+        "summary": "Die Gummihülsen, an denen du einen geraden Lenker hältst.",
+        "role": "Geben deinen Händen Halt und Polsterung. Lock-on-Griffe werden mit einer kleinen Schraube geklemmt, Push-on-Griffe halten durch Reibung.",
+        "location": "An beiden Enden eines geraden Lenkers.",
+        "wear": "Tausche sie, wenn sie glatt abgegriffen oder eingerissen sind oder sich auf dem Lenker verdrehen, denn ein rutschender Griff ist im Gelände gefährlich."
+      },
+      "es": {
+        "name": "Puños",
+        "aliases": [
+          "Puños de manillar",
+          "Puños de manubrio",
+          "Puños lock-on",
+          "Gomas"
+        ],
+        "summary": "Las fundas de goma que agarras en un manillar recto.",
+        "role": "Dan agarre y amortiguación a las manos. Los puños lock-on se fijan con un tornillito y los de presión se sujetan por fricción.",
+        "location": "En los dos extremos de un manillar recto.",
+        "wear": "Cámbialos cuando estén lisos por el desgaste, rotos o giren en el manillar, ya que un puño que resbala es peligroso en terreno irregular."
+      }
+    }
+  },
+  {
+    "id": "brake-lever",
+    "related": [
+      "handlebar",
+      "brake-line",
+      "brake-caliper",
+      "rim-brake"
+    ],
+    "tools": [
+      "hex-keys",
+      "torque-wrench"
+    ],
+    "text": {
+      "en": {
+        "name": "Brake lever",
+        "aliases": [
+          "Flat-bar brake lever",
+          "Hydraulic lever"
+        ],
+        "summary": "The lever you pull with your fingers to brake on a flat handlebar.",
+        "role": "Pulls a cable or pushes fluid to operate the brake. Usually, the right lever works the rear brake and the left works the front, though this varies by country.",
+        "location": "On the handlebar, next to each grip.",
+        "wear": "Check that it does not reach the bar when you pull hard, that it returns freely and that its clamp is tight. On hydraulic brakes, a soft lever usually means air in the system."
+      },
+      "it": {
+        "name": "Leva del freno",
+        "aliases": [
+          "Leva freno per manubrio dritto",
+          "Leva idraulica"
+        ],
+        "summary": "La leva che tiri con le dita per frenare su un manubrio dritto.",
+        "role": "Tira un cavo o spinge un fluido per azionare il freno. Di solito la leva destra comanda il freno posteriore e la sinistra l'anteriore, ma dipende dal paese.",
+        "location": "Sul manubrio, accanto a ogni manopola.",
+        "wear": "Controlla che non arrivi al manubrio quando tiri forte, che torni liberamente e che il morsetto sia stretto. Sui freni idraulici una leva morbida indica di solito aria nell'impianto."
+      },
+      "fr": {
+        "name": "Levier de frein",
+        "aliases": [
+          "Levier de frein pour guidon plat",
+          "Levier hydraulique",
+          "Poignée de frein"
+        ],
+        "summary": "Le levier que vous tirez avec les doigts pour freiner sur un guidon plat.",
+        "role": "Tire un câble ou pousse un liquide pour actionner le frein. En général, le levier droit commande le frein arrière et le gauche le frein avant, mais cela varie selon les pays.",
+        "location": "Sur le guidon, à côté de chaque poignée.",
+        "wear": "Vérifiez qu'il n'arrive pas jusqu'au guidon quand vous tirez fort, qu'il revient librement et que son collier est bien serré. Sur les freins hydrauliques, un levier mou signifie en général qu'il y a de l'air dans le circuit."
+      },
+      "de": {
+        "name": "Bremshebel",
+        "aliases": [
+          "Bremsgriff",
+          "Bremshebel für geraden Lenker",
+          "Hydraulikhebel"
+        ],
+        "summary": "Der Hebel, den du am geraden Lenker mit den Fingern ziehst, um zu bremsen.",
+        "role": "Zieht an einem Zug oder drückt Flüssigkeit, um die Bremse zu betätigen. Meist bedient der rechte Hebel die Hinterradbremse und der linke die Vorderradbremse, das ist aber von Land zu Land verschieden.",
+        "location": "Am Lenker, neben jedem Griff.",
+        "wear": "Prüfe, dass er bei kräftigem Ziehen nicht bis zum Lenker durchgeht, dass er frei zurückkommt und seine Klemmung fest sitzt. Bei hydraulischen Bremsen deutet ein weicher Hebel meist auf Luft im System hin."
+      },
+      "es": {
+        "name": "Maneta de freno",
+        "aliases": [
+          "Maneta para manillar recto",
+          "Maneta hidráulica",
+          "Manija de freno",
+          "Palanca de freno"
+        ],
+        "summary": "La palanca de la que tiras con los dedos para frenar en un manillar recto.",
+        "role": "Tira de un cable o empuja líquido para accionar el freno. Normalmente, la maneta derecha acciona el freno trasero y la izquierda el delantero, aunque varía según el país.",
+        "location": "En el manillar, junto a cada puño.",
+        "wear": "Comprueba que no llegue a tocar el manillar cuando tiras fuerte, que vuelva con libertad y que su abrazadera esté apretada. En los frenos hidráulicos, una maneta blanda suele indicar que hay aire en el sistema."
+      }
+    }
+  },
+  {
+    "id": "shifter",
+    "related": [
+      "handlebar",
+      "shift-cable",
+      "rear-derailleur",
+      "hub-gear"
+    ],
+    "tools": [
+      "hex-keys",
+      "cable-cutters"
+    ],
+    "text": {
+      "en": {
+        "name": "Shifter",
+        "aliases": [
+          "Gear shifter",
+          "Trigger shifter",
+          "Twist shifter",
+          "Thumb shifter"
+        ],
+        "summary": "The control that changes gear on a flat handlebar.",
+        "role": "Pulls or releases the shift cable, which moves the derailleur or changes gear inside a hub. It may have levers under your thumb, or a grip section that you twist.",
+        "location": "On the handlebar, next to the brake lever or built into the grip.",
+        "wear": "Stiff or skipping shifts are often caused by the cable rather than the shifter."
+      },
+      "it": {
+        "name": "Comando del cambio",
+        "aliases": [
+          "Manettino",
+          "Comando a levette",
+          "Comando a rotazione"
+        ],
+        "summary": "Il comando che cambia rapporto su un manubrio dritto.",
+        "role": "Tira o rilascia il cavo, che muove il cambio o seleziona il rapporto dentro un mozzo. Può avere levette sotto il pollice o una parte della manopola da ruotare.",
+        "location": "Sul manubrio, accanto alla leva del freno o integrato nella manopola.",
+        "wear": "Le cambiate dure o che saltano dipendono spesso dal cavo e non dal comando."
+      },
+      "fr": {
+        "name": "Manette de vitesses",
+        "aliases": [
+          "Manette de dérailleur",
+          "Commande de vitesses",
+          "Manette à gâchette",
+          "Poignée tournante",
+          "Manette au pouce"
+        ],
+        "summary": "La commande qui change les vitesses sur un guidon plat.",
+        "role": "Tire ou relâche le câble de vitesses, qui déplace le dérailleur ou change la vitesse à l'intérieur d'un moyeu. Elle peut avoir des leviers sous le pouce, ou une partie de la poignée à tourner.",
+        "location": "Sur le guidon, à côté du levier de frein ou intégrée à la poignée.",
+        "wear": "Des changements durs ou qui sautent viennent souvent du câble plutôt que de la manette."
+      },
+      "de": {
+        "name": "Schalthebel",
+        "aliases": [
+          "Schaltgriff",
+          "Trigger-Schalter",
+          "Drehgriff",
+          "Daumenschalter"
+        ],
+        "summary": "Das Bedienelement am geraden Lenker, mit dem du schaltest.",
+        "role": "Zieht oder lockert den Schaltzug, der das Schaltwerk bewegt oder in einer Nabe den Gang wechselt. Entweder hat er Hebel unter dem Daumen oder einen Griffbereich, den du drehst.",
+        "location": "Am Lenker neben dem Bremshebel oder in den Griff integriert.",
+        "wear": "Schwergängiges oder springendes Schalten liegt oft am Zug und nicht am Schalthebel."
+      },
+      "es": {
+        "name": "Mando de cambio",
+        "aliases": [
+          "Palanca de cambio",
+          "Mando de gatillo",
+          "Mando giratorio",
+          "Mando de pulgar",
+          "Shifter"
+        ],
+        "summary": "El mando que cambia de marcha en un manillar recto.",
+        "role": "Tira del cable de cambio o lo suelta, lo que mueve el cambio o cambia de marcha dentro de un buje. Puede tener palancas bajo el pulgar o una parte del puño que se gira.",
+        "location": "En el manillar, junto a la maneta de freno o integrado en el puño.",
+        "wear": "Los cambios duros o que saltan suelen deberse al cable, no al mando."
+      }
+    }
+  },
+  {
+    "id": "rim-brake",
+    "related": [
+      "rim-brake-pads",
+      "rim",
+      "brake-line",
+      "brake-lever"
+    ],
+    "tools": [
+      "hex-keys",
+      "cable-cutters"
+    ],
+    "text": {
+      "en": {
+        "name": "Rim brake",
+        "aliases": [
+          "V-brake",
+          "Linear-pull brake",
+          "Caliper brake",
+          "Cantilever brake"
+        ],
+        "summary": "A brake whose arms press pads directly onto the wheel's rim.",
+        "role": "A cable pulls two arms together, which squeezes pads on the sides of the rim. Simple and light, but less effective in the wet than a disc brake.",
+        "location": "On the fork and on the seat stays, just above the rim.",
+        "wear": "Check that the arms move freely and spring back, that the cable is in good condition, and that the bolts are tight. Also watch the rim: its side wears away under braking."
+      },
+      "it": {
+        "name": "Freno sul cerchio",
+        "aliases": [
+          "V-brake",
+          "Freno a tiro lineare",
+          "Freno a pinza",
+          "Cantilever"
+        ],
+        "summary": "Un freno i cui bracci premono i pattini direttamente sul cerchio della ruota.",
+        "role": "Un cavo avvicina due bracci, che stringono i pattini sui lati del cerchio. È semplice e leggero, ma sul bagnato è meno efficace di un freno a disco.",
+        "location": "Sulla forcella e sui foderi verticali, appena sopra il cerchio.",
+        "wear": "Controlla che i bracci si muovano liberamente e tornino indietro, che il cavo sia in buono stato e che le viti siano strette. Guarda anche il cerchio: frenando, il suo fianco si consuma."
+      },
+      "fr": {
+        "name": "Frein sur jante",
+        "aliases": [
+          "V-brake",
+          "Frein à tirage linéaire",
+          "Frein à étrier",
+          "Frein cantilever"
+        ],
+        "summary": "Un frein dont les bras appuient directement les patins sur la jante de la roue.",
+        "role": "Un câble rapproche deux bras, qui serrent les patins sur les flancs de la jante. Simple et léger, mais moins efficace sous la pluie qu'un frein à disque.",
+        "location": "Sur la fourche et sur les haubans, juste au-dessus de la jante.",
+        "wear": "Vérifiez que les bras bougent librement et reviennent bien, que le câble est en bon état et que les vis sont serrées. Surveillez aussi la jante : son flanc s'use au freinage."
+      },
+      "de": {
+        "name": "Felgenbremse",
+        "aliases": [
+          "V-Brake",
+          "Seitenzugbremse",
+          "Cantilever-Bremse"
+        ],
+        "summary": "Eine Bremse, deren Arme die Bremsschuhe direkt auf die Felge drücken.",
+        "role": "Ein Zug zieht zwei Arme zusammen, die die Bremsschuhe seitlich an die Felge pressen. Einfach und leicht, bei Nässe aber weniger wirksam als eine Scheibenbremse.",
+        "location": "An der Gabel und an den Sitzstreben, direkt über der Felge.",
+        "wear": "Prüfe, ob sich die Arme frei bewegen und zurückfedern, ob der Zug in gutem Zustand ist und die Schrauben fest sitzen. Behalte auch die Felge im Blick: Ihre Flanke nutzt sich beim Bremsen ab."
+      },
+      "es": {
+        "name": "Freno de llanta",
+        "aliases": [
+          "V-Brake",
+          "Freno de tiro lineal",
+          "Freno de herradura",
+          "Freno cantilever"
+        ],
+        "summary": "Un freno cuyos brazos presionan las zapatas directamente contra la llanta.",
+        "role": "Un cable junta dos brazos, que aprietan las zapatas contra los lados de la llanta. Es sencillo y ligero, pero frena peor en mojado que un freno de disco.",
+        "location": "En la horquilla y en los tirantes, justo encima de la llanta.",
+        "wear": "Comprueba que los brazos se muevan con libertad y vuelvan con el muelle, que el cable esté en buen estado y que los tornillos estén apretados. Vigila también la llanta: su lateral se desgasta con la frenada."
+      }
+    }
+  },
+  {
+    "id": "rim-brake-pads",
+    "related": [
+      "rim-brake",
+      "rim"
+    ],
+    "tools": [
+      "hex-keys"
+    ],
+    "text": {
+      "en": {
+        "name": "Rim brake pads",
+        "aliases": [
+          "Brake blocks",
+          "Brake shoes"
+        ],
+        "summary": "The rubber blocks that press on the rim. They are designed to wear out.",
+        "role": "Create the friction that stops the wheel. Each brake has two, one on each side of the rim.",
+        "location": "On the inside of the brake arms, facing the sides of the rim.",
+        "wear": "Replace them when the grooves have almost worn away, or if metal bits are embedded in them. They must hit the rim's side squarely and never touch the tire."
+      },
+      "it": {
+        "name": "Pattini freno",
+        "aliases": [
+          "Pattini",
+          "Gommini del freno"
+        ],
+        "summary": "I blocchetti di gomma che premono sul cerchio. Sono fatti per consumarsi.",
+        "role": "Creano l'attrito che ferma la ruota. Ogni freno ne ha due, uno per lato del cerchio.",
+        "location": "All'interno dei bracci del freno, di fronte ai lati del cerchio.",
+        "wear": "Sostituiscili quando le scanalature sono quasi sparite o se hanno frammenti metallici incastrati. Devono colpire bene il fianco del cerchio e non toccare mai il copertone."
+      },
+      "fr": {
+        "name": "Patins de frein",
+        "aliases": [
+          "Patins",
+          "Gommes de frein"
+        ],
+        "summary": "Les blocs de caoutchouc qui appuient sur la jante. Ce sont des pièces d'usure.",
+        "role": "Créent le frottement qui arrête la roue. Chaque frein en compte deux, un de chaque côté de la jante.",
+        "location": "Sur la face intérieure des bras de frein, face aux flancs de la jante.",
+        "wear": "Remplacez-les quand les rainures ont presque disparu ou si des éclats de métal s'y sont incrustés. Ils doivent porter bien à plat sur le flanc de la jante et ne jamais toucher le pneu."
+      },
+      "de": {
+        "name": "Bremsschuhe",
+        "aliases": [
+          "Bremsklötze",
+          "Bremsgummis",
+          "Felgenbremsbeläge"
+        ],
+        "summary": "Die Gummiblöcke, die auf die Felge drücken. Sie sind Verschleißteile.",
+        "role": "Erzeugen die Reibung, die das Laufrad abbremst. Jede Bremse hat zwei davon, je einen auf jeder Seite der Felge.",
+        "location": "An der Innenseite der Bremsarme, den Felgenflanken zugewandt.",
+        "wear": "Tausche sie, wenn die Rillen fast verschwunden sind oder sich Metallsplitter darin festgesetzt haben. Sie müssen gerade auf die Felgenflanke treffen und dürfen nie den Reifen berühren."
+      },
+      "es": {
+        "name": "Zapatas de freno",
+        "aliases": [
+          "Zapatas",
+          "Tacos de freno",
+          "Gomas de freno"
+        ],
+        "summary": "Los bloques de goma que presionan la llanta. Están hechos para desgastarse.",
+        "role": "Crean la fricción que detiene la rueda. Cada freno lleva dos, una a cada lado de la llanta.",
+        "location": "En la cara interior de los brazos del freno, frente a los lados de la llanta.",
+        "wear": "Cámbialas cuando las ranuras casi hayan desaparecido o si tienen trocitos de metal incrustados. Deben apoyar de plano en el lateral de la llanta y no tocar nunca la cubierta."
+      }
+    }
+  },
+  {
+    "id": "hub-gear",
+    "related": [
+      "chain",
+      "shift-cable",
+      "shifter",
+      "hub"
+    ],
+    "tools": [
+      "adjustable-wrench",
+      "hex-keys",
+      "cable-cutters"
+    ],
+    "text": {
+      "en": {
+        "name": "Internal gear hub",
+        "aliases": [
+          "Hub gears",
+          "Geared hub",
+          "Rear sprocket (its single toothed wheel)",
+          "Shimano Nexus or Sturmey-Archer hub"
+        ],
+        "summary": "A rear hub with the gears sealed inside it, instead of a cassette and derailleur.",
+        "role": "Changes gear using mechanisms inside the hub, protected from the weather. You can usually shift while stopped, and the chain always runs in a straight line.",
+        "location": "At the center of the rear wheel, with one sprocket for the chain on the right side.",
+        "wear": "They need little attention, but the cable's adjustment matters and they do need occasional oil or servicing. If gears slip, check the cable setting first. Removing the wheel has extra steps, so check your hub's manual."
+      },
+      "it": {
+        "name": "Mozzo con cambio integrato",
+        "aliases": [
+          "Cambio al mozzo",
+          "Pignone (la singola ruota dentata)",
+          "Mozzo Shimano Nexus o Sturmey-Archer"
+        ],
+        "summary": "Un mozzo posteriore con i rapporti chiusi al suo interno, al posto di pacco pignoni e cambio.",
+        "role": "Cambia rapporto con meccanismi dentro il mozzo, protetti dalle intemperie. Di solito si può cambiare da fermi e la catena corre sempre diritta.",
+        "location": "Al centro della ruota posteriore, con un solo pignone per la catena sul lato destro.",
+        "wear": "Richiede poca attenzione, ma la regolazione del cavo è importante e ogni tanto serve olio o una revisione. Se i rapporti saltano, controlla prima il cavo. Per togliere la ruota ci sono passaggi in più: consulta il manuale del mozzo."
+      },
+      "fr": {
+        "name": "Moyeu à vitesses intégrées",
+        "aliases": [
+          "Moyeu à vitesses",
+          "Moyeu à vitesses internes",
+          "Pignon arrière (son unique roue dentée)",
+          "Moyeu Shimano Nexus ou Sturmey-Archer"
+        ],
+        "summary": "Un moyeu arrière avec les vitesses enfermées à l'intérieur, à la place d'une cassette et d'un dérailleur.",
+        "role": "Change de vitesse grâce à des mécanismes situés dans le moyeu, à l'abri des intempéries. Vous pouvez généralement changer à l'arrêt, et la chaîne reste toujours bien droite.",
+        "location": "Au centre de la roue arrière, avec un seul pignon pour la chaîne sur le côté droit.",
+        "wear": "Ces moyeux demandent peu d'attention, mais le réglage du câble compte et il leur faut de temps en temps de l'huile ou un entretien. Si les vitesses sautent, vérifiez d'abord le réglage du câble. La dépose de la roue comporte des étapes supplémentaires : consultez le manuel de votre moyeu."
+      },
+      "de": {
+        "name": "Nabenschaltung",
+        "aliases": [
+          "Getriebenabe",
+          "Gangnabe",
+          "Ritzel (das einzelne Zahnrad)",
+          "Shimano Nexus, Shimano Alfine oder Sturmey-Archer",
+          "Rohloff"
+        ],
+        "summary": "Eine Hinterradnabe mit den Gängen geschützt im Inneren, statt Kassette und Schaltwerk.",
+        "role": "Schaltet mit Mechanik im Inneren der Nabe, geschützt vor dem Wetter. Meist kannst du auch im Stand schalten, und die Kette läuft immer gerade.",
+        "location": "In der Mitte des Hinterrads, mit einem Ritzel für die Kette auf der rechten Seite.",
+        "wear": "Sie braucht wenig Pflege, aber die Einstellung des Zugs ist wichtig, und ab und zu sind Öl oder ein Service nötig. Rutschen die Gänge durch, prüfe zuerst die Zugeinstellung. Der Ausbau des Laufrads erfordert zusätzliche Schritte, schau also in die Anleitung deiner Nabe."
+      },
+      "es": {
+        "name": "Buje de cambios interno",
+        "aliases": [
+          "Cambio interno",
+          "Buje de marchas",
+          "Piñón trasero (su única rueda dentada)",
+          "Buje Shimano Nexus o Sturmey-Archer"
+        ],
+        "summary": "Un buje trasero con las marchas selladas en su interior, en lugar de cassette y cambio.",
+        "role": "Cambia de marcha mediante mecanismos dentro del buje, protegidos de la intemperie. Normalmente puedes cambiar estando parado, y la cadena siempre va en línea recta.",
+        "location": "En el centro de la rueda trasera, con un piñón para la cadena en el lado derecho.",
+        "wear": "Necesitan poca atención, pero el ajuste del cable importa y de vez en cuando requieren aceite o mantenimiento. Si las marchas resbalan, revisa primero el ajuste del cable. Quitar la rueda lleva pasos adicionales, así que consulta el manual de tu buje."
+      }
+    }
+  },
+  {
+    "id": "mudguards",
+    "related": [
+      "tire",
+      "frame",
+      "rack"
+    ],
+    "tools": [
+      "hex-keys",
+      "screwdrivers"
+    ],
+    "text": {
+      "en": {
+        "name": "Mudguards",
+        "aliases": [
+          "Fenders"
+        ],
+        "summary": "Curved covers over the wheels that keep road spray off you and the bike.",
+        "role": "Catch water and dirt thrown up by the tires, which keeps you, the drivetrain and anyone behind you cleaner.",
+        "location": "Following the curve of each wheel, held on by thin stays.",
+        "wear": "Look for rubbing, rattling and loose stays. Check the clearance around the tire, since a stone trapped under a mudguard can jam the wheel."
+      },
+      "it": {
+        "name": "Parafanghi",
+        "aliases": [
+          "Parafango"
+        ],
+        "summary": "Coperture curve sopra le ruote che tengono lontani gli schizzi da te e dalla bici.",
+        "role": "Fermano acqua e sporco sollevati dai copertoni, tenendo più puliti te, la trasmissione e chi ti segue.",
+        "location": "Seguono la curva di ogni ruota, fissati con sottili astine.",
+        "wear": "Cerca sfregamenti, vibrazioni e astine allentate. Controlla lo spazio attorno al copertone, perché un sasso sotto il parafango può bloccare la ruota."
+      },
+      "fr": {
+        "name": "Garde-boue",
+        "aliases": [
+          "Garde-boue avant et arrière",
+          "Pare-boue"
+        ],
+        "summary": "Des protections incurvées au-dessus des roues qui vous évitent, à vous et au vélo, les projections de la route.",
+        "role": "Arrêtent l'eau et la saleté projetées par les pneus, pour que vous, la transmission et les personnes derrière vous restiez plus propres.",
+        "location": "Suivent la courbe de chaque roue, maintenus par de fines tringles.",
+        "wear": "Surveillez les frottements, les bruits de ferraille et les tringles desserrées. Contrôlez le passage autour du pneu, car un caillou coincé sous un garde-boue peut bloquer la roue."
+      },
+      "de": {
+        "name": "Schutzbleche",
+        "aliases": [
+          "Kotflügel",
+          "Spritzschutz"
+        ],
+        "summary": "Gewölbte Abdeckungen über den Laufrädern, die Spritzwasser von dir und dem Fahrrad fernhalten.",
+        "role": "Fangen Wasser und Schmutz auf, die die Reifen hochschleudern. So bleiben du, der Antrieb und alle hinter dir sauberer.",
+        "location": "Folgen der Rundung jedes Laufrads und werden von dünnen Streben gehalten.",
+        "wear": "Achte auf Schleifen, Klappern und lose Streben. Prüfe den Abstand zum Reifen, denn ein Stein unter dem Schutzblech kann das Laufrad blockieren."
+      },
+      "es": {
+        "name": "Guardabarros",
+        "aliases": [
+          "Tapabarros",
+          "Salpicaderas"
+        ],
+        "summary": "Protectores curvos sobre las ruedas que evitan que el agua de la calzada te salpique a ti y a la bici.",
+        "role": "Recogen el agua y la suciedad que levantan las ruedas, y así se mantienen más limpios tú, la transmisión y quien vaya detrás.",
+        "location": "Siguiendo la curva de cada rueda, sujetos con varillas finas.",
+        "wear": "Fíjate en roces, vibraciones y varillas sueltas. Comprueba la holgura alrededor de la cubierta, ya que una piedra atrapada bajo el guardabarros puede bloquear la rueda."
+      }
+    }
+  },
+  {
+    "id": "rack",
+    "related": [
+      "frame",
+      "mudguards",
+      "lights"
+    ],
+    "tools": [
+      "hex-keys"
+    ],
+    "text": {
+      "en": {
+        "name": "Rear rack",
+        "aliases": [
+          "Pannier rack",
+          "Luggage carrier"
+        ],
+        "summary": "A metal platform over the rear wheel for carrying bags and shopping.",
+        "role": "Carries weight low and over the rear wheel, using panniers or straps, so you do not have to carry it on your back.",
+        "location": "Above the rear wheel, bolted to the frame near the axle and the seat stays.",
+        "wear": "Check its bolts regularly, since vibration loosens them. Look for cracks, and respect the maximum load, which is usually printed on the rack."
+      },
+      "it": {
+        "name": "Portapacchi",
+        "aliases": [
+          "Portapacchi posteriore",
+          "Portaborse"
+        ],
+        "summary": "Una piattaforma metallica sopra la ruota posteriore per trasportare borse e spesa.",
+        "role": "Porta il peso in basso e sopra la ruota posteriore, con borse laterali o cinghie, così non devi caricartelo sulla schiena.",
+        "location": "Sopra la ruota posteriore, avvitato al telaio vicino all'asse e ai foderi verticali.",
+        "wear": "Controlla spesso le viti, perché le vibrazioni le allentano. Cerca crepe e rispetta il carico massimo, di solito stampato sul portapacchi."
+      },
+      "fr": {
+        "name": "Porte-bagages",
+        "aliases": [
+          "Porte-bagage",
+          "Porte-sacoches"
+        ],
+        "summary": "Une plateforme métallique au-dessus de la roue arrière pour transporter des sacs et des courses.",
+        "role": "Porte la charge bas et au-dessus de la roue arrière, avec des sacoches ou des sangles, pour que vous n'ayez pas à la porter sur le dos.",
+        "location": "Au-dessus de la roue arrière, vissé au cadre près de l'axe et des haubans.",
+        "wear": "Contrôlez régulièrement ses vis, car les vibrations les desserrent. Cherchez les fissures et respectez la charge maximale, en général inscrite sur le porte-bagages."
+      },
+      "de": {
+        "name": "Gepäckträger",
+        "aliases": [
+          "Hinterradgepäckträger",
+          "Packtaschenträger"
+        ],
+        "summary": "Eine Metallplattform über dem Hinterrad für Taschen und Einkäufe.",
+        "role": "Trägt Gewicht tief und über dem Hinterrad, mit Packtaschen oder Spanngurten, sodass du es nicht auf dem Rücken tragen musst.",
+        "location": "Über dem Hinterrad, nahe der Achse und an den Sitzstreben an den Rahmen geschraubt.",
+        "wear": "Prüfe regelmäßig die Schrauben, denn Vibrationen lockern sie. Achte auf Risse und halte die maximale Zuladung ein, die meist auf dem Gepäckträger steht."
+      },
+      "es": {
+        "name": "Portaequipajes",
+        "aliases": [
+          "Portabultos",
+          "Parrilla",
+          "Transportín",
+          "Portaalforjas"
+        ],
+        "summary": "Una plataforma metálica sobre la rueda trasera para llevar bolsas y la compra.",
+        "role": "Lleva el peso bajo y sobre la rueda trasera, con alforjas o correas, para que no tengas que cargarlo a la espalda.",
+        "location": "Encima de la rueda trasera, atornillado al cuadro cerca del eje y de los tirantes.",
+        "wear": "Revisa sus tornillos con regularidad, ya que la vibración los afloja. Busca grietas y respeta la carga máxima, que suele venir impresa en el portaequipajes."
+      }
+    }
+  },
+  {
+    "id": "kickstand",
+    "related": [
+      "frame"
+    ],
+    "tools": [
+      "hex-keys"
+    ],
+    "text": {
+      "en": {
+        "name": "Kickstand",
+        "aliases": [
+          "Bike stand",
+          "Side stand"
+        ],
+        "summary": "A fold-down leg that holds the bike upright when parked.",
+        "role": "Lets you park without leaning the bike against anything. A spring keeps it folded away while you ride.",
+        "location": "Under the frame, behind the crankset or near the rear axle.",
+        "wear": "Tighten it if the bike leans too far or the stand wobbles. It should fold up firmly, so it cannot drop down or catch while riding."
+      },
+      "it": {
+        "name": "Cavalletto laterale",
+        "aliases": [
+          "Stampella",
+          "Cavalletto"
+        ],
+        "summary": "Una gamba pieghevole che tiene in piedi la bici da parcheggiata.",
+        "role": "Ti permette di parcheggiare senza appoggiare la bici. Una molla lo tiene ripiegato mentre pedali.",
+        "location": "Sotto il telaio, dietro la guarnitura o vicino all'asse posteriore.",
+        "wear": "Stringilo se la bici si inclina troppo o il cavalletto balla. Deve ripiegarsi bene, così non può scendere o agganciarsi mentre pedali."
+      },
+      "fr": {
+        "name": "Béquille",
+        "aliases": [
+          "Béquille latérale",
+          "Béquille de vélo"
+        ],
+        "summary": "Une jambe repliable qui maintient le vélo debout à l'arrêt.",
+        "role": "Permet de garer le vélo sans l'appuyer contre quelque chose. Un ressort la maintient repliée pendant que vous roulez.",
+        "location": "Sous le cadre, derrière le pédalier ou près de l'axe arrière.",
+        "wear": "Resserrez-la si le vélo penche trop ou si la béquille a du jeu. Elle doit se replier fermement, pour ne pas pouvoir tomber ou accrocher en roulant."
+      },
+      "de": {
+        "name": "Fahrradständer",
+        "aliases": [
+          "Ständer",
+          "Seitenständer",
+          "Hinterbauständer"
+        ],
+        "summary": "Ein ausklappbares Bein, das das abgestellte Fahrrad aufrecht hält.",
+        "role": "Damit kannst du das Fahrrad abstellen, ohne es anzulehnen. Eine Feder hält ihn während der Fahrt eingeklappt.",
+        "location": "Unter dem Rahmen, hinter der Kurbelgarnitur oder nahe der Hinterachse.",
+        "wear": "Zieh ihn nach, wenn das Fahrrad zu stark kippt oder der Ständer wackelt. Er sollte fest einklappen, damit er während der Fahrt nicht herunterfallen oder hängen bleiben kann."
+      },
+      "es": {
+        "name": "Pata de cabra",
+        "aliases": [
+          "Caballete",
+          "Pata lateral",
+          "Parador"
+        ],
+        "summary": "Una pata plegable que mantiene la bici de pie cuando está aparcada.",
+        "role": "Te permite aparcar sin apoyar la bici en nada. Un muelle la mantiene plegada mientras pedaleas.",
+        "location": "Debajo del cuadro, detrás de las bielas o cerca del eje trasero.",
+        "wear": "Apriétala si la bici se inclina demasiado o la pata se tambalea. Debe plegarse con firmeza, para que no pueda bajarse ni engancharse mientras vas en bici."
+      }
+    }
+  },
+  {
+    "id": "chain-guard",
+    "related": [
+      "chain",
+      "chainrings",
+      "crankset"
+    ],
+    "tools": [
+      "screwdrivers",
+      "hex-keys"
+    ],
+    "text": {
+      "en": {
+        "name": "Chain guard",
+        "aliases": [
+          "Chain case",
+          "Chain cover"
+        ],
+        "summary": "A cover over the chain that keeps your clothes clean and out of the teeth.",
+        "role": "Stops trousers or skirts from catching in the chain, and helps keep dirt away from it.",
+        "location": "On the right side of the bike, between the chainring and the rear hub.",
+        "wear": "Look for rattling, rubbing or broken mounts. Take it off when you need to work on the chain: it is usually held by a few small screws."
+      },
+      "it": {
+        "name": "Carter catena",
+        "aliases": [
+          "Copricatena",
+          "Paracatena"
+        ],
+        "summary": "Una copertura sulla catena che tiene i vestiti puliti e lontani dai denti.",
+        "role": "Impedisce a pantaloni e gonne di impigliarsi nella catena e la protegge dallo sporco.",
+        "location": "Sul lato destro della bici, tra la corona e il mozzo posteriore.",
+        "wear": "Cerca vibrazioni, sfregamenti o attacchi rotti. Toglilo quando devi lavorare sulla catena: di solito è fissato da poche piccole viti."
+      },
+      "fr": {
+        "name": "Carter de chaîne",
+        "aliases": [
+          "Carter",
+          "Protège-chaîne",
+          "Garde-chaîne"
+        ],
+        "summary": "Une protection sur la chaîne qui garde vos vêtements propres et loin des dents.",
+        "role": "Empêche les pantalons ou les jupes de se prendre dans la chaîne et aide à la protéger de la saleté.",
+        "location": "Sur le côté droit du vélo, entre le plateau et le moyeu arrière.",
+        "wear": "Surveillez les bruits de ferraille, les frottements ou les fixations cassées. Retirez-le quand vous devez travailler sur la chaîne : il est généralement tenu par quelques petites vis."
+      },
+      "de": {
+        "name": "Kettenschutz",
+        "aliases": [
+          "Kettenkasten",
+          "Kettenabdeckung"
+        ],
+        "summary": "Eine Abdeckung über der Kette, die deine Kleidung sauber und von den Zähnen fern hält.",
+        "role": "Verhindert, dass sich Hosen oder Röcke in der Kette verfangen, und hält Schmutz von ihr fern.",
+        "location": "Rechts am Fahrrad, zwischen Kettenblatt und Hinterradnabe.",
+        "wear": "Achte auf Klappern, Schleifen oder gebrochene Halterungen. Nimm ihn ab, wenn du an der Kette arbeiten musst: Meist halten ihn nur ein paar kleine Schrauben."
+      },
+      "es": {
+        "name": "Cubrecadena",
+        "aliases": [
+          "Protector de cadena",
+          "Tapacadena",
+          "Cárter de cadena"
+        ],
+        "summary": "Una tapa sobre la cadena que mantiene tu ropa limpia y lejos de los dientes.",
+        "role": "Evita que los pantalones o las faldas se enganchen en la cadena, y ayuda a protegerla de la suciedad.",
+        "location": "En el lado derecho de la bici, entre el plato y el buje trasero.",
+        "wear": "Fíjate en vibraciones, roces o anclajes rotos. Quítalo cuando tengas que trabajar en la cadena: suele ir sujeto con unos tornillitos."
+      }
+    }
+  },
+  {
+    "id": "lights",
+    "related": [
+      "rack",
+      "hub",
+      "dynamo-hub",
+      "fork"
+    ],
+    "tools": [
+      "screwdrivers",
+      "hex-keys"
+    ],
+    "text": {
+      "en": {
+        "name": "Lights",
+        "aliases": [
+          "Front light",
+          "Rear light",
+          "Dynamo lights",
+          "Headlight"
+        ],
+        "summary": "The front and rear lights that let you see and be seen.",
+        "role": "A white front light and a red rear light make you visible at night. They may run on batteries, or on a dynamo inside the front hub.",
+        "location": "At the front near the fork or handlebar, and at the rear on the rack or seatpost.",
+        "wear": "Check that they work before riding at night, keep the lenses clean and aim the front light down so it does not dazzle others. On dynamo lights, check the wire first if one stops working."
+      },
+      "it": {
+        "name": "Luci",
+        "aliases": [
+          "Luce anteriore",
+          "Luce posteriore",
+          "Luci a dinamo",
+          "Fanale"
+        ],
+        "summary": "Le luci anteriore e posteriore che ti fanno vedere e farti vedere.",
+        "role": "Una luce bianca davanti e una rossa dietro ti rendono visibile di notte. Possono funzionare a batteria o con una dinamo nel mozzo anteriore.",
+        "location": "Davanti vicino a forcella o manubrio, dietro sul portapacchi o sul reggisella.",
+        "wear": "Controlla che funzionino prima di pedalare al buio, tieni pulite le lenti e orienta la luce anteriore verso il basso per non abbagliare. Con le luci a dinamo, se una smette di funzionare controlla prima il filo."
+      },
+      "fr": {
+        "name": "Éclairage",
+        "aliases": [
+          "Feu avant",
+          "Feu arrière",
+          "Éclairage à dynamo",
+          "Phare"
+        ],
+        "summary": "Les feux avant et arrière qui permettent de voir et d'être vu.",
+        "role": "Un feu blanc à l'avant et un feu rouge à l'arrière vous rendent visible la nuit. Ils peuvent fonctionner sur piles ou batterie, ou avec une dynamo dans le moyeu avant.",
+        "location": "À l'avant près de la fourche ou du guidon, et à l'arrière sur le porte-bagages ou la tige de selle.",
+        "wear": "Vérifiez qu'ils fonctionnent avant de rouler de nuit, gardez les optiques propres et orientez le feu avant vers le bas pour ne pas éblouir les autres. Sur un éclairage à dynamo, contrôlez d'abord le fil si un feu ne marche plus."
+      },
+      "de": {
+        "name": "Beleuchtung",
+        "aliases": [
+          "Frontlicht",
+          "Rücklicht",
+          "Dynamobeleuchtung",
+          "Scheinwerfer"
+        ],
+        "summary": "Die Lichter vorne und hinten, damit du siehst und gesehen wirst.",
+        "role": "Ein weißes Frontlicht und ein rotes Rücklicht machen dich nachts sichtbar. Sie laufen mit Akku oder Batterien oder mit einem Dynamo in der Vorderradnabe.",
+        "location": "Vorne an Gabel oder Lenker, hinten am Gepäckträger oder an der Sattelstütze.",
+        "wear": "Prüfe vor Nachtfahrten, ob sie funktionieren, halte die Gläser sauber und richte das Frontlicht nach unten, damit es andere nicht blendet. Fällt bei Dynamobeleuchtung ein Licht aus, prüfe zuerst das Kabel."
+      },
+      "es": {
+        "name": "Luces",
+        "aliases": [
+          "Luz delantera",
+          "Luz trasera",
+          "Luces de dinamo",
+          "Faro"
+        ],
+        "summary": "Las luces delantera y trasera que te permiten ver y que te vean.",
+        "role": "Una luz blanca delante y una roja detrás te hacen visible de noche. Pueden funcionar con pilas o batería, o con una dinamo dentro del buje delantero.",
+        "location": "Delante, cerca de la horquilla o del manillar, y detrás, en el portaequipajes o en la tija de sillín.",
+        "wear": "Comprueba que funcionen antes de salir de noche, mantén limpias las lentes y orienta la luz delantera hacia abajo para no deslumbrar a los demás. En las luces de dinamo, si una deja de funcionar, revisa primero el cable."
+      }
+    }
+  },
+  {
+    "id": "valve",
+    "related": [
+      "inner-tube",
+      "tire",
+      "rim"
+    ],
+    "tools": [
+      "floor-pump",
+      "valve-core-tool"
+    ],
+    "text": {
+      "en": {
+        "name": "Valve",
+        "aliases": [
+          "Presta valve",
+          "Schrader valve",
+          "Dunlop valve",
+          "Valve core"
+        ],
+        "summary": "The small stem on the rim where air goes in.",
+        "role": "Lets you add air and keeps it inside. Presta valves are thin with a small nut on top, Schrader valves are wider like on a car, and Dunlop valves are common on older city bikes.",
+        "location": "Sticking out through a hole in the rim, pointing toward the hub.",
+        "wear": "A slow leak at the stem, or a bent or torn stem, usually means a new tube—or a new valve stem on a tubeless setup. On Schrader, Dunlop and many Presta valves, the core unscrews and can be tightened or replaced."
+      },
+      "it": {
+        "name": "Valvola",
+        "aliases": [
+          "Valvola Presta",
+          "Valvola Schrader",
+          "Valvola Dunlop",
+          "Spillo della valvola"
+        ],
+        "summary": "Il piccolo stelo sul cerchio da cui entra l'aria.",
+        "role": "Permette di gonfiare e trattiene l'aria. Le valvole Presta sono sottili con un piccolo dado in cima, le Schrader sono più larghe come quelle delle auto e le Dunlop sono comuni sulle vecchie bici da città.",
+        "location": "Sporge da un foro nel cerchio, rivolta verso il mozzo.",
+        "wear": "Una perdita lenta dallo stelo o uno stelo piegato o strappato di solito richiedono una camera nuova, o una nuova valvola se il sistema è tubeless. Su valvole Schrader, Dunlop e molte Presta lo spillo si svita e si può stringere o sostituire."
+      },
+      "fr": {
+        "name": "Valve",
+        "aliases": [
+          "Valve Presta (valve française)",
+          "Valve Schrader (valve américaine)",
+          "Valve Dunlop (valve hollandaise)",
+          "Obus de valve"
+        ],
+        "summary": "La petite tige sur la jante par laquelle on gonfle.",
+        "role": "Permet d'ajouter de l'air et le garde à l'intérieur. Les valves Presta sont fines avec un petit écrou au sommet, les Schrader sont plus larges, comme sur une voiture, et les Dunlop sont courantes sur les anciens vélos de ville.",
+        "location": "Dépasse par un trou de la jante, en direction du moyeu.",
+        "wear": "Une fuite lente au niveau de la tige, ou une tige tordue ou déchirée, impose en général une chambre à air neuve, ou une nouvelle valve en montage tubeless. Sur les valves Schrader, Dunlop et beaucoup de Presta, l'obus se dévisse et peut être resserré ou remplacé."
+      },
+      "de": {
+        "name": "Ventil",
+        "aliases": [
+          "Presta-Ventil (Sclaverand, französisches Ventil)",
+          "Schrader-Ventil (Autoventil)",
+          "Dunlop-Ventil (Blitzventil)",
+          "Ventileinsatz"
+        ],
+        "summary": "Der kleine Stutzen an der Felge, über den die Luft hineinkommt.",
+        "role": "Darüber pumpst du Luft auf, und es hält sie drinnen. Presta-Ventile sind dünn und haben oben eine kleine Mutter, Schrader-Ventile sind dicker wie beim Auto, und Dunlop-Ventile sind an älteren Stadträdern verbreitet.",
+        "location": "Ragt durch ein Loch in der Felge und zeigt zur Nabe.",
+        "wear": "Ein langsamer Luftverlust am Ventilschaft oder ein verbogener oder eingerissener Schaft bedeutet meist einen neuen Schlauch, bei Tubeless ein neues Ventil. Bei Schrader-, Dunlop- und vielen Presta-Ventilen lässt sich der Einsatz herausdrehen und nachziehen oder tauschen."
+      },
+      "es": {
+        "name": "Válvula",
+        "aliases": [
+          "Válvula Presta",
+          "Válvula Schrader",
+          "Válvula Dunlop",
+          "Obús"
+        ],
+        "summary": "El pequeño vástago de la llanta por donde entra el aire.",
+        "role": "Permite meter aire y lo mantiene dentro. Las válvulas Presta son finas, con una tuerquita arriba; las Schrader son más anchas, como las de los coches, y las Dunlop son habituales en bicis de ciudad antiguas.",
+        "location": "Asoma por un agujero de la llanta, apuntando hacia el buje.",
+        "wear": "Una fuga lenta en el vástago, o un vástago doblado o rasgado, normalmente supone cambiar la cámara, o la válvula si es tubeless. En las válvulas Schrader, Dunlop y muchas Presta el obús se desenrosca y se puede apretar o cambiar."
+      }
+    }
+  },
+  {
+    "id": "rim-tape",
+    "related": [
+      "rim",
+      "inner-tube",
+      "spokes"
+    ],
+    "tools": [
+      "tire-levers"
+    ],
+    "text": {
+      "en": {
+        "name": "Rim tape",
+        "aliases": [
+          "Rim strip",
+          "Tubeless tape"
+        ],
+        "summary": "A strip inside the rim that protects the tube from the spoke holes.",
+        "role": "Covers the spoke holes and nipple heads so that they cannot puncture the tube. On tubeless setups, airtight tape also seals the rim.",
+        "location": "Inside the rim, under the inner tube. You only see it when the tire and tube are off.",
+        "wear": "Repeated flats on the side of the tube facing the rim often point to this. Look for tape that has shifted, split or sunk into the spoke holes."
+      },
+      "it": {
+        "name": "Nastro del cerchio",
+        "aliases": [
+          "Flap",
+          "Nastro paranipplo",
+          "Nastro tubeless"
+        ],
+        "summary": "Una striscia dentro il cerchio che protegge la camera dai fori dei raggi.",
+        "role": "Copre i fori dei raggi e le teste dei nippli, così non bucano la camera. Nei sistemi tubeless un nastro a tenuta d'aria sigilla anche il cerchio.",
+        "location": "Dentro il cerchio, sotto la camera d'aria. Si vede solo togliendo copertone e camera.",
+        "wear": "Forature ripetute sul lato della camera rivolto al cerchio spesso dipendono da questo. Cerca nastro spostato, tagliato o infossato nei fori dei raggi."
+      },
+      "fr": {
+        "name": "Fond de jante",
+        "aliases": [
+          "Ruban de fond de jante",
+          "Ruban tubeless"
+        ],
+        "summary": "Une bande à l'intérieur de la jante qui protège la chambre à air des trous de rayons.",
+        "role": "Recouvre les trous de rayons et les têtes d'écrous pour qu'ils ne puissent pas percer la chambre à air. En montage tubeless, un ruban hermétique assure aussi l'étanchéité de la jante.",
+        "location": "À l'intérieur de la jante, sous la chambre à air. On ne le voit que lorsque le pneu et la chambre sont retirés.",
+        "wear": "Des crevaisons à répétition du côté de la chambre à air tourné vers la jante viennent souvent de là. Cherchez un fond de jante qui s'est déplacé, fendu ou enfoncé dans les trous de rayons."
+      },
+      "de": {
+        "name": "Felgenband",
+        "aliases": [
+          "Felgenstreifen",
+          "Tubeless-Felgenband"
+        ],
+        "summary": "Ein Streifen in der Felge, der den Schlauch vor den Speichenlöchern schützt.",
+        "role": "Deckt die Speichenlöcher und Nippelköpfe ab, damit sie den Schlauch nicht beschädigen. Bei Tubeless-Aufbauten dichtet luftdichtes Band außerdem die Felge ab.",
+        "location": "In der Felge, unter dem Schlauch. Du siehst es nur, wenn Reifen und Schlauch abgenommen sind.",
+        "wear": "Wiederholte Platten auf der Felgenseite des Schlauchs deuten oft darauf hin. Achte auf Band, das verrutscht, eingerissen oder in die Speichenlöcher eingesunken ist."
+      },
+      "es": {
+        "name": "Cinta de llanta",
+        "aliases": [
+          "Fondo de llanta",
+          "Protector de llanta",
+          "Cinta tubeless"
+        ],
+        "summary": "Una tira dentro de la llanta que protege la cámara de los agujeros de los radios.",
+        "role": "Cubre los agujeros de los radios y las cabezas de las cabecillas para que no pinchen la cámara. En los montajes tubeless, una cinta hermética también sella la llanta.",
+        "location": "Dentro de la llanta, debajo de la cámara. Solo se ve sin la cubierta y la cámara.",
+        "wear": "Los pinchazos repetidos en el lado de la cámara que da a la llanta suelen apuntar a esto. Busca cinta que se haya movido, rajado o hundido en los agujeros de los radios."
+      }
+    }
+  },
+  {
+    "id": "spoke-nipples",
+    "related": [
+      "spokes",
+      "rim"
+    ],
+    "tools": [
+      "spoke-wrench"
+    ],
+    "text": {
+      "en": {
+        "name": "Spoke nipples",
+        "aliases": [
+          "Nipples"
+        ],
+        "summary": "The small nuts that hold each spoke to the rim and set its tension.",
+        "role": "Screw onto the end of each spoke. Turning one changes that spoke's tension, which is how a wheel is straightened.",
+        "location": "At the rim end of every spoke, poking through or sitting inside the rim.",
+        "wear": "Look for rounded flats, which make a nipple hard to turn, or cracks in alloy ones. Corroded nipples may seize, so take care when adjusting an old wheel."
+      },
+      "it": {
+        "name": "Nippli",
+        "aliases": [
+          "Nipples",
+          "Dadi dei raggi"
+        ],
+        "summary": "I piccoli dadi che fissano ogni raggio al cerchio e ne regolano la tensione.",
+        "role": "Si avvitano all'estremità di ogni raggio. Girandone uno cambia la tensione di quel raggio, ed è così che si centra una ruota.",
+        "location": "All'estremità di ogni raggio verso il cerchio, sporgenti o dentro il cerchio.",
+        "wear": "Cerca lati arrotondati, che rendono il nipplo difficile da girare, o crepe in quelli in alluminio. Quelli corrosi possono bloccarsi, quindi fai attenzione su una ruota vecchia."
+      },
+      "fr": {
+        "name": "Écrous de rayon",
+        "aliases": [
+          "Têtes de rayon",
+          "Nipples"
+        ],
+        "summary": "Les petits écrous qui fixent chaque rayon à la jante et règlent sa tension.",
+        "role": "Se vissent au bout de chaque rayon. En tourner un change la tension de ce rayon : c'est ainsi qu'on redresse une roue.",
+        "location": "À l'extrémité de chaque rayon côté jante, dépassant de la jante ou logés à l'intérieur.",
+        "wear": "Cherchez les pans arrondis, qui rendent l'écrou difficile à tourner, ou les fissures sur les écrous en alu. Des écrous corrodés peuvent gripper : faites attention en réglant une vieille roue."
+      },
+      "de": {
+        "name": "Speichennippel",
+        "aliases": [
+          "Nippel"
+        ],
+        "summary": "Die kleinen Muttern, die jede Speiche an der Felge halten und ihre Spannung bestimmen.",
+        "role": "Sitzen aufgeschraubt am Ende jeder Speiche. Drehst du einen davon, ändert sich die Spannung dieser Speiche. So wird ein Laufrad zentriert.",
+        "location": "Am felgenseitigen Ende jeder Speiche, durch die Felge ragend oder in ihr versenkt.",
+        "wear": "Achte auf rundgedrehte Flächen, die das Drehen erschweren, oder Risse bei Alunippeln. Korrodierte Nippel können festsitzen, sei also vorsichtig, wenn du ein altes Laufrad einstellst."
+      },
+      "es": {
+        "name": "Cabecillas",
+        "aliases": [
+          "Cabecillas de radio",
+          "Niples",
+          "Tuercas de radio"
+        ],
+        "summary": "Las tuerquitas que sujetan cada radio a la llanta y fijan su tensión.",
+        "role": "Se enroscan en el extremo de cada radio. Al girar una cambia la tensión de ese radio, y así se endereza una rueda.",
+        "location": "En el extremo de cada radio que da a la llanta, asomando por ella o dentro de ella.",
+        "wear": "Busca caras redondeadas, que hacen difícil girarlas, o grietas en las de aluminio. Las cabecillas corroídas pueden agarrotarse, así que ten cuidado al ajustar una rueda vieja."
+      }
+    }
+  },
+  {
+    "id": "thru-axle",
+    "related": [
+      "hub",
+      "fork",
+      "frame"
+    ],
+    "tools": [
+      "hex-keys",
+      "torque-wrench",
+      "adjustable-wrench"
+    ],
+    "text": {
+      "en": {
+        "name": "Thru-axle",
+        "aliases": [
+          "Quick release",
+          "Skewer",
+          "QR"
+        ],
+        "summary": "The rod that holds the wheel in the frame or fork.",
+        "role": "Passes through the hub and locks the wheel in place. A thru-axle screws into the frame or fork, while a quick release clamps with a lever. City bikes often use plain axle nuts instead.",
+        "location": "At the center of each wheel, with a lever or hex head on one side.",
+        "wear": "Check it is tight before every ride: a loose wheel is dangerous. Replace it if the thread is damaged or the lever no longer closes firmly."
+      },
+      "it": {
+        "name": "Perno passante",
+        "aliases": [
+          "Sgancio rapido",
+          "Perno ruota",
+          "Bloccaggio"
+        ],
+        "summary": "L'asta che tiene la ruota nel telaio o nella forcella.",
+        "role": "Attraversa il mozzo e blocca la ruota. Un perno passante si avvita al telaio o alla forcella, uno sgancio rapido si chiude con una leva. Le bici da città usano spesso semplici dadi sull'asse.",
+        "location": "Al centro di ogni ruota, con una leva o una testa a brugola su un lato.",
+        "wear": "Controlla che sia stretto prima di ogni uscita: una ruota lenta è pericolosa. Sostituiscilo se il filetto è rovinato o se la leva non chiude più bene."
+      },
+      "fr": {
+        "name": "Axe traversant",
+        "aliases": [
+          "Blocage rapide",
+          "Serrage rapide",
+          "Tige de blocage",
+          "Axe de roue"
+        ],
+        "summary": "La tige qui maintient la roue dans le cadre ou la fourche.",
+        "role": "Traverse le moyeu et bloque la roue en place. Un axe traversant se visse dans le cadre ou la fourche, alors qu'un blocage rapide se serre avec un levier. Les vélos de ville utilisent souvent de simples écrous d'axe.",
+        "location": "Au centre de chaque roue, avec un levier ou une tête six pans d'un côté.",
+        "wear": "Vérifiez qu'il est serré avant chaque sortie : une roue mal fixée est dangereuse. Remplacez-le si le filetage est abîmé ou si le levier ne se ferme plus fermement."
+      },
+      "de": {
+        "name": "Steckachse",
+        "aliases": [
+          "Schnellspanner",
+          "Spannachse",
+          "QR"
+        ],
+        "summary": "Die Stange, die das Laufrad im Rahmen oder in der Gabel hält.",
+        "role": "Führt durch die Nabe und fixiert das Laufrad. Eine Steckachse wird in Rahmen oder Gabel geschraubt, ein Schnellspanner klemmt mit einem Hebel. Stadträder haben oft stattdessen einfache Achsmuttern.",
+        "location": "In der Mitte jedes Laufrads, mit einem Hebel oder Sechskantkopf auf einer Seite.",
+        "wear": "Prüfe vor jeder Fahrt, ob sie fest sitzt: Ein lockeres Laufrad ist gefährlich. Tausche sie, wenn das Gewinde beschädigt ist oder der Hebel nicht mehr fest schließt."
+      },
+      "es": {
+        "name": "Eje pasante",
+        "aliases": [
+          "Cierre rápido",
+          "Blocaje",
+          "Eje de cierre rápido",
+          "QR"
+        ],
+        "summary": "La varilla que sujeta la rueda en el cuadro o la horquilla.",
+        "role": "Atraviesa el buje y fija la rueda en su sitio. Un eje pasante se enrosca en el cuadro o la horquilla, mientras que un cierre rápido aprieta con una palanca. Las bicis de ciudad suelen usar simples tuercas de eje.",
+        "location": "En el centro de cada rueda, con una palanca o una cabeza hexagonal en un lado.",
+        "wear": "Comprueba que esté apretado antes de cada salida: una rueda floja es peligrosa. Cámbialo si la rosca está dañada o la palanca ya no cierra con firmeza."
+      }
+    }
+  },
+  {
+    "id": "seatpost-clamp",
+    "related": [
+      "seatpost",
+      "frame",
+      "dropper-post"
+    ],
+    "tools": [
+      "hex-keys",
+      "torque-wrench"
+    ],
+    "text": {
+      "en": {
+        "name": "Seatpost clamp",
+        "aliases": [
+          "Seat collar",
+          "Seat clamp",
+          "Collar"
+        ],
+        "summary": "The ring that locks the seatpost at the right height.",
+        "role": "Squeezes the top of the seat tube around the post. It closes with a small bolt or a quick-release lever, and on some frames is hidden inside.",
+        "location": "At the top of the seat tube, where the post enters the frame.",
+        "wear": "If your saddle keeps slipping down, clean the post and check this first. Tighten it to the printed value, since too much force can damage a carbon post or frame."
+      },
+      "it": {
+        "name": "Collarino reggisella",
+        "aliases": [
+          "Collarino"
+        ],
+        "summary": "L'anello che blocca il reggisella all'altezza giusta.",
+        "role": "Stringe la cima del tubo sella attorno al reggisella. Si chiude con una piccola vite o una leva a sgancio rapido e su alcuni telai è nascosto all'interno.",
+        "location": "In cima al tubo sella, dove il reggisella entra nel telaio.",
+        "wear": "Se la sella continua a scendere, pulisci il reggisella e controlla prima questo. Stringilo al valore stampato, perché una forza eccessiva può danneggiare reggisella o telaio in carbonio."
+      },
+      "fr": {
+        "name": "Collier de selle",
+        "aliases": [
+          "Collier de tige de selle",
+          "Collier",
+          "Serrage de selle"
+        ],
+        "summary": "La bague qui bloque la tige de selle à la bonne hauteur.",
+        "role": "Serre le haut du tube de selle autour de la tige. Il se ferme avec une petite vis ou un levier de blocage rapide, et il est intégré et caché sur certains cadres.",
+        "location": "En haut du tube de selle, là où la tige entre dans le cadre.",
+        "wear": "Si votre selle continue de descendre, nettoyez la tige et vérifiez d'abord ce collier. Serrez-le à la valeur indiquée, car une force excessive peut abîmer une tige ou un cadre en carbone."
+      },
+      "de": {
+        "name": "Sattelklemme",
+        "aliases": [
+          "Sattelklemmschelle",
+          "Sattelrohrklemme",
+          "Klemmring"
+        ],
+        "summary": "Der Ring, der die Sattelstütze auf der richtigen Höhe fixiert.",
+        "role": "Drückt das obere Ende des Sitzrohrs um die Stütze zusammen. Sie schließt mit einer kleinen Schraube oder einem Schnellspannhebel und ist bei manchen Rahmen innen verborgen.",
+        "location": "Oben am Sitzrohr, wo die Stütze in den Rahmen führt.",
+        "wear": "Rutscht dein Sattel immer wieder ab, reinige die Stütze und prüfe zuerst die Klemme. Zieh sie mit dem aufgedruckten Wert an, denn zu viel Kraft kann eine Carbonstütze oder einen Carbonrahmen beschädigen."
+      },
+      "es": {
+        "name": "Abrazadera de tija",
+        "aliases": [
+          "Abrazadera de sillín",
+          "Cierre de sillín",
+          "Collarín",
+          "Cierre de tija"
+        ],
+        "summary": "El anillo que fija la tija de sillín a la altura correcta.",
+        "role": "Aprieta la parte superior del tubo del sillín alrededor de la tija. Se cierra con un tornillito o una palanca de cierre rápido, y en algunos cuadros va oculta dentro.",
+        "location": "En la parte superior del tubo del sillín, donde la tija entra en el cuadro.",
+        "wear": "Si el sillín se te baja una y otra vez, limpia la tija y revisa esto primero. Aprieta al valor impreso, ya que demasiada fuerza puede dañar una tija o un cuadro de carbono."
+      }
+    }
+  },
+  {
+    "id": "bottle-cage",
+    "related": [
+      "frame"
+    ],
+    "tools": [
+      "hex-keys"
+    ],
+    "text": {
+      "en": {
+        "name": "Bottle cage",
+        "aliases": [
+          "Bottle holder"
+        ],
+        "summary": "The holder that keeps a water bottle on the frame.",
+        "role": "Grips a standard bottle so that you can reach it while riding. It bolts to two threaded holes in the frame.",
+        "location": "Usually on the down tube, and sometimes on the seat tube.",
+        "wear": "Check the two small bolts from time to time, since they work loose and can rattle. Replace a cage that no longer grips the bottle firmly."
+      },
+      "it": {
+        "name": "Portaborraccia",
+        "aliases": [
+          "Gabbietta portaborraccia"
+        ],
+        "summary": "Il supporto che tiene la borraccia sul telaio.",
+        "role": "Stringe una borraccia standard così puoi raggiungerla mentre pedali. Si avvita a due fori filettati sul telaio.",
+        "location": "Di solito sul tubo obliquo, a volte sul tubo sella.",
+        "wear": "Controlla ogni tanto le due piccole viti, perché si allentano e possono vibrare. Sostituisci un portaborraccia che non tiene più bene la borraccia."
+      },
+      "fr": {
+        "name": "Porte-bidon",
+        "aliases": [
+          "Porte-gourde",
+          "Support de bidon"
+        ],
+        "summary": "Le support qui maintient un bidon sur le cadre.",
+        "role": "Tient un bidon standard pour que vous puissiez l'attraper en roulant. Il se visse sur deux trous filetés du cadre.",
+        "location": "En général sur le tube diagonal, parfois sur le tube de selle.",
+        "wear": "Vérifiez de temps en temps les deux petites vis, car elles se desserrent et peuvent faire du bruit. Remplacez un porte-bidon qui ne tient plus fermement le bidon."
+      },
+      "de": {
+        "name": "Flaschenhalter",
+        "aliases": [
+          "Trinkflaschenhalter",
+          "Flaschenkäfig"
+        ],
+        "summary": "Der Halter, der eine Trinkflasche am Rahmen festhält.",
+        "role": "Hält eine Standardflasche so, dass du sie während der Fahrt erreichst. Er wird an zwei Gewindelöchern am Rahmen festgeschraubt.",
+        "location": "Meist am Unterrohr, manchmal auch am Sitzrohr.",
+        "wear": "Prüfe ab und zu die beiden kleinen Schrauben, denn sie lockern sich und können klappern. Tausche einen Halter, der die Flasche nicht mehr fest hält."
+      },
+      "es": {
+        "name": "Portabidón",
+        "aliases": [
+          "Portabotellas",
+          "Soporte de bidón",
+          "Portacaramañola"
+        ],
+        "summary": "El soporte que mantiene un bidón de agua en el cuadro.",
+        "role": "Sujeta un bidón estándar para que puedas alcanzarlo mientras pedaleas. Se atornilla a dos agujeros roscados del cuadro.",
+        "location": "Normalmente en el tubo diagonal y, a veces, en el tubo del sillín.",
+        "wear": "Revisa de vez en cuando los dos tornillitos, ya que se aflojan y pueden hacer ruido. Cambia un portabidón que ya no sujete bien el bidón."
+      }
+    }
+  },
+  {
+    "id": "jockey-wheels",
+    "related": [
+      "rear-derailleur",
+      "chain"
+    ],
+    "tools": [
+      "hex-keys"
+    ],
+    "text": {
+      "en": {
+        "name": "Jockey wheels",
+        "aliases": [
+          "Pulley wheels",
+          "Derailleur pulleys",
+          "Idler wheels"
+        ],
+        "summary": "The two small toothed wheels in the rear derailleur that guide the chain.",
+        "role": "The upper one guides the chain onto the cogs, and the lower one keeps it under tension. They often differ, so they are not always interchangeable.",
+        "location": "Inside the cage of the rear derailleur, one above the other.",
+        "wear": "Look for teeth worn to sharp points, wobble, or squeaking. They pick up a lot of dirt, so clean them whenever you clean the chain."
+      },
+      "it": {
+        "name": "Rotelline del cambio",
+        "aliases": [
+          "Pulegge del cambio",
+          "Rotelle del cambio"
+        ],
+        "summary": "Le due piccole ruote dentate nel cambio che guidano la catena.",
+        "role": "Quella superiore guida la catena sui pignoni, quella inferiore la tiene in tensione. Spesso sono diverse, quindi non sempre sono intercambiabili.",
+        "location": "Dentro la gabbia del cambio, una sopra l'altra.",
+        "wear": "Cerca denti consumati e appuntiti, oscillazioni o cigolii. Raccolgono molto sporco, quindi puliscile ogni volta che pulisci la catena."
+      },
+      "fr": {
+        "name": "Galets de dérailleur",
+        "aliases": [
+          "Galets",
+          "Roulettes de dérailleur",
+          "Poulies de dérailleur"
+        ],
+        "summary": "Les deux petites roues dentées du dérailleur arrière qui guident la chaîne.",
+        "role": "Le galet supérieur guide la chaîne sur les pignons, et le galet inférieur la maintient tendue. Ils sont souvent différents et ne sont donc pas toujours interchangeables.",
+        "location": "Dans la chape du dérailleur arrière, l'un au-dessus de l'autre.",
+        "wear": "Cherchez des dents usées en pointe, du jeu ou des grincements. Ils ramassent beaucoup de saleté : nettoyez-les chaque fois que vous nettoyez la chaîne."
+      },
+      "de": {
+        "name": "Schaltröllchen",
+        "aliases": [
+          "Schaltrollen",
+          "Schaltwerksrollen",
+          "Leit- und Spannrolle",
+          "Pulleys"
+        ],
+        "summary": "Die zwei kleinen Zahnrädchen im Schaltwerk, die die Kette führen.",
+        "role": "Das obere führt die Kette auf die Ritzel, das untere hält sie auf Spannung. Sie unterscheiden sich oft und sind deshalb nicht immer austauschbar.",
+        "location": "Im Käfig des Schaltwerks, eines über dem anderen.",
+        "wear": "Achte auf spitz abgenutzte Zähne, Wackeln oder Quietschen. Sie sammeln viel Schmutz, reinige sie also immer, wenn du die Kette reinigst."
+      },
+      "es": {
+        "name": "Roldanas",
+        "aliases": [
+          "Poleas del cambio",
+          "Ruedecitas del cambio",
+          "Poleas"
+        ],
+        "summary": "Las dos ruedecitas dentadas del cambio trasero que guían la cadena.",
+        "role": "La superior guía la cadena hacia los piñones y la inferior la mantiene tensa. A menudo son diferentes, así que no siempre son intercambiables.",
+        "location": "Dentro de la jaula del cambio trasero, una encima de la otra.",
+        "wear": "Busca dientes desgastados en punta, bamboleo o chirridos. Acumulan mucha suciedad, así que límpialas siempre que limpies la cadena."
+      }
+    }
+  },
+  {
+    "id": "barrel-adjuster",
+    "related": [
+      "shift-cable",
+      "rear-derailleur",
+      "shift-brake-lever",
+      "shifter",
+      "hub-gear"
+    ],
+    "tools": [],
+    "text": {
+      "en": {
+        "name": "Barrel adjuster",
+        "aliases": [
+          "Cable adjuster",
+          "Cable tension adjuster"
+        ],
+        "summary": "A small threaded barrel that fine-tunes the tension of a cable.",
+        "role": "Turning it slightly lengthens or shortens the housing, which changes the cable's tension without any tools. It is the quickest fix for gears that shift slowly.",
+        "location": "On a shifter, brake lever, inline along the cable, on a frame stop, or where the cable enters the rear derailleur.",
+        "wear": "If unscrewing it fully does not fix slow shifts to larger (easier) cogs, screw it back in and re-clamp the cable with more tension. Slow shifts to smaller cogs usually mean too much tension or cable friction. Check the body for cracks."
+      },
+      "it": {
+        "name": "Registro del cavo",
+        "aliases": [
+          "Registro",
+          "Barilotto"
+        ],
+        "summary": "Un piccolo barilotto filettato che regola finemente la tensione di un cavo.",
+        "role": "Girandolo si allunga o si accorcia leggermente la guaina, cambiando la tensione del cavo senza attrezzi. È il rimedio più rapido a una cambiata lenta.",
+        "location": "Sul comando, sulla leva freno, lungo la guaina, su un fermo del telaio o dove il cavo entra nel cambio.",
+        "wear": "Se svitarlo del tutto non risolve la salita lenta verso i pignoni più grandi (rapporti agili), riavvitalo e fissa di nuovo il cavo con più tensione. La discesa lenta verso i pignoni piccoli indica spesso troppa tensione o attrito nel cavo. Controlla che il corpo non sia crepato."
+      },
+      "fr": {
+        "name": "Molette de réglage",
+        "aliases": [
+          "Molette de câble",
+          "Tendeur de câble",
+          "Barillet de réglage"
+        ],
+        "summary": "Une petite molette filetée qui ajuste finement la tension d'un câble.",
+        "role": "La tourner un peu allonge ou raccourcit la gaine, ce qui change la tension du câble sans aucun outil. C'est la solution la plus rapide pour des vitesses qui passent lentement.",
+        "location": "Sur une manette, un levier de frein, en ligne sur la gaine, sur une butée de cadre ou à l'entrée du dérailleur arrière.",
+        "wear": "Si la dévisser à fond ne règle pas une montée lente vers les grands pignons (plus faciles), revissez-la et refixez le câble avec plus de tension. Une descente lente vers les petits pignons vient souvent de trop de tension ou de friction. Vérifiez que le corps n'est pas fissuré."
+      },
+      "de": {
+        "name": "Zugeinsteller",
+        "aliases": [
+          "Einstellschraube",
+          "Zugspannungseinsteller",
+          "Stellschraube am Zug"
+        ],
+        "summary": "Eine kleine Gewindehülse, mit der du die Spannung eines Zugs fein einstellst.",
+        "role": "Drehst du ihn ein wenig, verlängert oder verkürzt sich die Außenhülle, und die Zugspannung ändert sich ganz ohne Werkzeug. Das ist die schnellste Lösung für Gänge, die langsam schalten.",
+        "location": "Am Schalthebel, Bremshebel, inline in der Außenhülle, an einem Rahmenanschlag oder am Zugeingang des Schaltwerks.",
+        "wear": "Wenn ganz Herausdrehen langsames Schalten auf größere (leichtere) Ritzel nicht behebt, dreh ihn wieder hinein und klemme den Zug mit mehr Spannung neu. Langsames Schalten auf kleinere Ritzel deutet meist auf zu viel Spannung oder Zugreibung hin. Prüfe das Gehäuse auf Risse."
+      },
+      "es": {
+        "name": "Tensor del cable",
+        "aliases": [
+          "Tensor",
+          "Ajustador de cable",
+          "Regulador de tensión del cable"
+        ],
+        "summary": "Un pequeño cilindro roscado que afina la tensión de un cable.",
+        "role": "Al girarlo un poco, alarga o acorta la funda, lo que cambia la tensión del cable sin herramientas. Es el arreglo más rápido para marchas que cambian despacio.",
+        "location": "En un mando, una maneta de freno, intercalado en la funda, en un tope del cuadro o donde el cable entra en el cambio trasero.",
+        "wear": "Si desenroscarlo del todo no corrige el paso lento hacia piñones más grandes (más suaves), vuelve a enroscarlo y fija el cable con más tensión. Si tarda en bajar a piñones pequeños, suele haber demasiada tensión o fricción. Busca grietas en el cuerpo."
+      }
+    }
+  },
+  {
+    "id": "bell",
+    "related": [
+      "handlebar"
+    ],
+    "tools": [
+      "screwdrivers"
+    ],
+    "text": {
+      "en": {
+        "name": "Bell",
+        "aliases": [
+          "Bike bell"
+        ],
+        "summary": "The bell on the handlebar that warns people you are coming.",
+        "role": "Gives a clear warning to pedestrians and other riders. It is a legal requirement in some countries, including Italy.",
+        "location": "On the handlebar, within reach of your thumb.",
+        "wear": "Tighten the clamp screw if it turns on the bar. Replace the bell if it no longer rings clearly or the clamp is damaged."
+      },
+      "it": {
+        "name": "Campanello",
+        "aliases": [
+          "Campanello bici"
+        ],
+        "summary": "Il campanello sul manubrio che avvisa le persone del tuo arrivo.",
+        "role": "Avvisa chiaramente pedoni e altri ciclisti. In alcuni paesi, compresa l'Italia, è obbligatorio.",
+        "location": "Sul manubrio, a portata di pollice.",
+        "wear": "Stringi la vite della fascetta se gira sul manubrio. Sostituiscilo se non suona più bene o se la fascetta è rovinata."
+      },
+      "fr": {
+        "name": "Sonnette",
+        "aliases": [
+          "Sonnette de vélo"
+        ],
+        "summary": "La sonnette sur le guidon qui signale votre arrivée.",
+        "role": "Avertit clairement les piétons et les autres cyclistes. Elle est obligatoire dans certains pays, dont l'Italie.",
+        "location": "Sur le guidon, à portée de pouce.",
+        "wear": "Resserrez la vis du collier si elle tourne sur le guidon. Remplacez-la si elle ne sonne plus clairement ou si le collier est abîmé."
+      },
+      "de": {
+        "name": "Klingel",
+        "aliases": [
+          "Fahrradklingel",
+          "Glocke"
+        ],
+        "summary": "Die Klingel am Lenker, die andere warnt, dass du kommst.",
+        "role": "Warnt Fußgänger und andere Radfahrer deutlich. In manchen Ländern, darunter Italien, ist sie gesetzlich vorgeschrieben.",
+        "location": "Am Lenker, in Reichweite deines Daumens.",
+        "wear": "Zieh die Klemmschraube fest, wenn sie sich auf dem Lenker dreht. Tausche sie, wenn sie nicht mehr klar klingelt oder die Klemme beschädigt ist."
+      },
+      "es": {
+        "name": "Timbre",
+        "aliases": [
+          "Timbre de bici",
+          "Campanilla"
+        ],
+        "summary": "El timbre del manillar que avisa a los demás de que te acercas.",
+        "role": "Da un aviso claro a los peatones y a otros ciclistas. Es obligatorio por ley en algunos países, entre ellos Italia.",
+        "location": "En el manillar, al alcance del pulgar.",
+        "wear": "Aprieta el tornillo de la abrazadera si gira en el manillar. Cámbialo si ya no suena con claridad o la abrazadera está dañada."
+      }
+    }
+  },
+  {
+    "id": "dynamo-hub",
+    "related": [
+      "hub",
+      "lights",
+      "fork"
+    ],
+    "tools": [
+      "hex-keys",
+      "screwdrivers"
+    ],
+    "text": {
+      "en": {
+        "name": "Dynamo hub",
+        "aliases": [
+          "Hub dynamo",
+          "Generator hub",
+          "Shimano or SON dynamo"
+        ],
+        "summary": "A front hub with a small generator inside that powers your lights as you ride.",
+        "role": "Makes electricity from the wheel turning, so lights work with no batteries and no charging. The extra drag is small, and you can hardly feel it on most modern hubs.",
+        "location": "At the center of the front wheel, and noticeably fatter than a normal hub, with a small wire connector on one side.",
+        "wear": "These hubs last a long time. If the lights stop working, check the wires and connectors first. Mild, rhythmic resistance when spinning the axle by hand is normal from the internal magnets; a gritty or rough feel needs servicing, often by a shop."
+      },
+      "it": {
+        "name": "Mozzo con dinamo",
+        "aliases": [
+          "Dinamo al mozzo",
+          "Mozzo dinamo",
+          "Dinamo Shimano o SON"
+        ],
+        "summary": "Un mozzo anteriore con un piccolo generatore che alimenta le luci mentre pedali.",
+        "role": "Produce elettricità dalla rotazione della ruota, così le luci funzionano senza batterie e senza ricarica. La resistenza in più è piccola e sulla maggior parte dei mozzi moderni si sente appena.",
+        "location": "Al centro della ruota anteriore, visibilmente più grosso di un mozzo normale, con un piccolo connettore su un lato.",
+        "wear": "Questi mozzi durano a lungo. Se le luci smettono di funzionare, controlla prima fili e connettori. Una leggera resistenza a scatti girando l'asse a mano è normale per via dei magneti; se invece gira ruvido o granuloso va revisionato, spesso in negozio."
+      },
+      "fr": {
+        "name": "Moyeu dynamo",
+        "aliases": [
+          "Dynamo de moyeu",
+          "Moyeu générateur",
+          "Dynamo Shimano ou SON"
+        ],
+        "summary": "Un moyeu avant avec un petit générateur à l'intérieur, qui alimente votre éclairage quand vous roulez.",
+        "role": "Produit de l'électricité grâce à la rotation de la roue : l'éclairage fonctionne sans piles ni recharge. La résistance supplémentaire est faible et on la sent à peine sur la plupart des moyeux modernes.",
+        "location": "Au centre de la roue avant, nettement plus gros qu'un moyeu normal, avec un petit connecteur électrique d'un côté.",
+        "wear": "Ces moyeux durent longtemps. Si l'éclairage ne marche plus, contrôlez d'abord les fils et les connecteurs. Une légère résistance crantée en tournant l'axe à la main est normale à cause des aimants\u00a0; une rotation rugueuse ou granuleuse demande un entretien, souvent par un vélociste."
+      },
+      "de": {
+        "name": "Nabendynamo",
+        "aliases": [
+          "Dynamonabe",
+          "Generatornabe",
+          "Shimano- oder SON-Nabendynamo"
+        ],
+        "summary": "Eine Vorderradnabe mit kleinem Generator, der während der Fahrt deine Lichter versorgt.",
+        "role": "Erzeugt aus der Drehung des Laufrads Strom, sodass die Beleuchtung ohne Batterien und ohne Aufladen funktioniert. Der zusätzliche Widerstand ist gering und bei den meisten modernen Naben kaum spürbar.",
+        "location": "In der Mitte des Vorderrads, deutlich dicker als eine normale Nabe, mit einem kleinen Kabelanschluss auf einer Seite.",
+        "wear": "Diese Naben halten lange. Funktionieren die Lichter nicht mehr, prüfe zuerst Kabel und Stecker. Ein leichtes, regelmäßiges Rasten beim Drehen der Achse von Hand ist durch die Magnete normal; ein rauer oder kratzender Lauf braucht einen Service, oft in der Werkstatt."
+      },
+      "es": {
+        "name": "Buje dinamo",
+        "aliases": [
+          "Dinamo de buje",
+          "Buje con dinamo",
+          "Dinamo Shimano o SON"
+        ],
+        "summary": "Un buje delantero con un pequeño generador dentro que alimenta las luces mientras pedaleas.",
+        "role": "Genera electricidad con el giro de la rueda, así que las luces funcionan sin pilas y sin cargarlas. La resistencia añadida es pequeña y apenas se nota en la mayoría de los bujes modernos.",
+        "location": "En el centro de la rueda delantera, notablemente más grueso que un buje normal, con un pequeño conector de cable en un lado.",
+        "wear": "Estos bujes duran mucho. Si las luces dejan de funcionar, revisa primero los cables y los conectores. Una ligera resistencia a saltos al girar el eje a mano es normal por los imanes internos; si gira áspero o rasposo necesita mantenimiento, a menudo en una tienda."
+      }
+    }
+  }
+]

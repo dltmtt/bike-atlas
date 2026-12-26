@@ -1,0 +1,3844 @@
+{
+  "frame": {
+    "en": [
+      {
+        "name": "Frame size",
+        "how": "Usually printed near the bottom bracket or on the seat tube, as a letter or in centimeters. Sizes differ between brands, so compare the geometry charts, especially reach and stack."
+      },
+      {
+        "name": "What your parts need",
+        "how": "Note the brake type, axle standards, bottom bracket and seatpost size, because your current parts may not fit a new frame."
+      }
+    ],
+    "it": [
+      {
+        "name": "Misura del telaio",
+        "how": "Di solito è stampata vicino al movimento centrale o sul tubo sella, come lettera o in centimetri. Le misure variano tra le marche: confronta le tabelle di geometria, soprattutto reach e stack."
+      },
+      {
+        "name": "Cosa richiedono i componenti",
+        "how": "Annota tipo di freni, standard degli assi, movimento centrale e misura del reggisella, perché i tuoi componenti potrebbero non adattarsi a un telaio nuovo."
+      }
+    ],
+    "fr": [
+      {
+        "name": "Taille du cadre",
+        "how": "Généralement imprimée près du boîtier de pédalier ou sur le tube de selle, sous forme de lettre ou en centimètres. Les tailles diffèrent d'une marque à l'autre : comparez donc les tableaux de géométrie, surtout le reach et le stack."
+      },
+      {
+        "name": "Ce qu'exigent vos pièces",
+        "how": "Notez le type de frein, les standards d'axe, le boîtier de pédalier et le diamètre de la tige de selle, car vos pièces actuelles peuvent ne pas convenir à un nouveau cadre."
+      }
+    ],
+    "de": [
+      {
+        "name": "Rahmengröße",
+        "how": "Steht meist nahe am Tretlager oder auf dem Sitzrohr, als Buchstabe oder in Zentimetern. Die Größen unterscheiden sich je nach Marke, vergleiche also die Geometrietabellen, vor allem Reach und Stack."
+      },
+      {
+        "name": "Was deine Teile brauchen",
+        "how": "Notiere Bremsart, Achsstandards, Tretlager und Sattelstützengröße, denn deine bisherigen Teile passen vielleicht nicht in einen neuen Rahmen."
+      }
+    ],
+    "es": [
+      {
+        "name": "Talla del cuadro",
+        "how": "Suele estar impresa cerca del eje de pedalier o en el tubo de sillín, como una letra o en centímetros. Las tallas varían entre marcas, así que compara las tablas de geometría, sobre todo el reach y el stack."
+      },
+      {
+        "name": "Lo que necesitan tus componentes",
+        "how": "Anota el tipo de freno, los estándares de eje, el eje de pedalier y la medida de la tija, porque puede que tus componentes actuales no sirvan en un cuadro nuevo."
+      }
+    ]
+  },
+  "fork": {
+    "art": "steerer-size",
+    "en": [
+      {
+        "name": "Steerer diameter",
+        "how": "Most modern forks are tapered: 1 1/8\" at the top and 1 1/2\" (sometimes 1 1/4\" on road) at the bottom. Older ones are a straight 1 1/8\" or 1\". Check your frame's head tube, since the two must match."
+      },
+      {
+        "name": "Steerer length",
+        "how": "Measure the old steerer from crown to top. A new one is cut to length, so it must be at least as long as the old one."
+      },
+      {
+        "name": "Axle and brake",
+        "how": "Check the axle type and width, such as a 12x100 mm thru-axle or a quick release, and the brake mount: flat mount, post mount or rim brake."
+      },
+      {
+        "name": "Wheel and tire size",
+        "how": "The fork must suit your wheel size and leave room for your tire."
+      }
+    ],
+    "it": [
+      {
+        "name": "Diametro del cannotto",
+        "how": "La maggior parte delle forcelle moderne è conica: 1 1/8\" in alto e 1 1/2\" (a volte 1 1/4\" su strada) in basso. Quelle più vecchie sono dritte da 1 1/8\" o 1\". Controlla il tubo sterzo del telaio, perché devono corrispondere."
+      },
+      {
+        "name": "Lunghezza del cannotto",
+        "how": "Misura il vecchio cannotto dalla testa alla cima. Quello nuovo si taglia a misura, quindi deve essere almeno lungo come il vecchio."
+      },
+      {
+        "name": "Asse e freno",
+        "how": "Controlla tipo e larghezza dell'asse, come un perno passante da 12x100 mm o uno sgancio rapido, e l'attacco del freno: flat mount, post mount o freno sul cerchio."
+      },
+      {
+        "name": "Misura di ruota e copertone",
+        "how": "La forcella deve essere adatta alla misura della ruota e lasciare spazio al copertone."
+      }
+    ],
+    "fr": [
+      {
+        "name": "Diamètre du pivot",
+        "how": "La plupart des fourches modernes sont coniques : 1 1/8\" en haut et 1 1/2\" (parfois 1 1/4\" sur route) en bas. Les plus anciennes sont droites en 1 1/8\" ou 1\". Vérifiez la douille de direction de votre cadre, car les deux doivent correspondre."
+      },
+      {
+        "name": "Longueur du pivot",
+        "how": "Mesurez l'ancien pivot, de la tête de fourche à son sommet. Un pivot neuf se coupe à longueur : il doit donc être au moins aussi long que l'ancien."
+      },
+      {
+        "name": "Axe et frein",
+        "how": "Vérifiez le type et la largeur de l'axe, par exemple un axe traversant 12x100 mm ou un blocage rapide, ainsi que la fixation du frein : flat mount, post mount ou frein sur jante."
+      },
+      {
+        "name": "Taille de roue et de pneu",
+        "how": "La fourche doit convenir à votre taille de roue et laisser de la place pour votre pneu."
+      }
+    ],
+    "de": [
+      {
+        "name": "Schaftdurchmesser",
+        "how": "Die meisten modernen Gabeln sind konisch: 1 1/8\" oben und 1 1/2\" (am Rennrad teils 1 1/4\") unten. Ältere sind gerade mit 1 1/8\" oder 1\". Prüfe das Steuerrohr deines Rahmens, denn beides muss zusammenpassen."
+      },
+      {
+        "name": "Schaftlänge",
+        "how": "Miss den alten Gabelschaft von der Gabelkrone bis zum oberen Ende. Ein neuer wird auf Länge gekürzt und muss also mindestens so lang sein wie der alte."
+      },
+      {
+        "name": "Achse und Bremse",
+        "how": "Prüfe Achstyp und Breite, etwa eine 12x100-mm-Steckachse oder einen Schnellspanner, und die Bremsaufnahme: Flat Mount, Post Mount oder Felgenbremse."
+      },
+      {
+        "name": "Laufrad- und Reifengröße",
+        "how": "Die Gabel muss zu deiner Laufradgröße passen und Platz für deinen Reifen lassen."
+      }
+    ],
+    "es": [
+      {
+        "name": "Diámetro de la caña",
+        "how": "La mayoría de las horquillas modernas son cónicas: 1 1/8\" arriba y 1 1/2\" (a veces 1 1/4\" en carretera) abajo. Las más antiguas son rectas de 1 1/8\" o 1\". Comprueba el tubo de dirección de tu cuadro, porque ambos deben coincidir."
+      },
+      {
+        "name": "Longitud de la caña",
+        "how": "Mide la caña vieja desde la corona hasta arriba. La nueva se corta a medida, así que debe ser al menos igual de larga que la vieja."
+      },
+      {
+        "name": "Eje y freno",
+        "how": "Comprueba el tipo y el ancho del eje, como un eje pasante de 12x100 mm o un cierre rápido, y el anclaje del freno: flat mount, post mount o freno de llanta."
+      },
+      {
+        "name": "Tamaño de rueda y de cubierta",
+        "how": "La horquilla debe servir para tu tamaño de rueda y dejar espacio para tu cubierta."
+      }
+    ]
+  },
+  "headset": {
+    "art": "steerer-size",
+    "en": [
+      {
+        "name": "Headset standard",
+        "how": "Search your frame's model for its headset code, written like ZS44/28.6 | EC44/40. The code gives the type and size of the upper and lower cups. Sizes vary a lot."
+      },
+      {
+        "name": "Steerer size",
+        "how": "Note whether the steerer is straight or tapered. It is written as part of the code."
+      },
+      {
+        "name": "Bearing size",
+        "how": "To replace only the bearings, read the numbers printed on the old ones, or measure outer diameter, inner diameter, height and both chamfer angles (such as 45°x45° or 36°x45°)."
+      }
+    ],
+    "it": [
+      {
+        "name": "Standard della serie sterzo",
+        "how": "Cerca per il tuo telaio il codice della serie sterzo, scritto come ZS44/28.6 | EC44/40. Indica tipo e misura delle calotte superiore e inferiore. Le misure variano molto."
+      },
+      {
+        "name": "Misura del cannotto",
+        "how": "Annota se il cannotto è dritto o conico. È indicato nel codice."
+      },
+      {
+        "name": "Misura dei cuscinetti",
+        "how": "Per sostituire solo i cuscinetti, leggi i numeri stampati su quelli vecchi oppure misura diametro esterno, interno, altezza ed entrambi gli angoli di smusso (per esempio 45°x45° o 36°x45°)."
+      }
+    ],
+    "fr": [
+      {
+        "name": "Standard du jeu de direction",
+        "how": "Cherchez avec le modèle de votre cadre le code de son jeu de direction, écrit sous la forme ZS44/28.6 | EC44/40. Ce code indique le type et la taille des cuvettes supérieure et inférieure. Les tailles varient beaucoup."
+      },
+      {
+        "name": "Taille du pivot",
+        "how": "Notez si le pivot est droit ou conique. Cela fait partie du code."
+      },
+      {
+        "name": "Taille des roulements",
+        "how": "Pour ne remplacer que les roulements, lisez les numéros imprimés sur les anciens, ou mesurez le diamètre extérieur, intérieur, la hauteur et les deux angles de chanfrein (par exemple 45°x45° ou 36°x45°)."
+      }
+    ],
+    "de": [
+      {
+        "name": "Steuersatz-Standard",
+        "how": "Such anhand deines Rahmenmodells nach dem Steuersatz-Code, der zum Beispiel so aussieht: ZS44/28.6 | EC44/40. Der Code gibt Typ und Größe der oberen und unteren Lagerschale an. Die Größen sind sehr unterschiedlich."
+      },
+      {
+        "name": "Schaftgröße",
+        "how": "Notiere, ob der Gabelschaft gerade oder konisch ist. Das ist Teil des Codes."
+      },
+      {
+        "name": "Lagergröße",
+        "how": "Wenn du nur die Lager ersetzen willst, lies die aufgedruckten Nummern ab oder miss Außendurchmesser, Innendurchmesser, Höhe und beide Fasenwinkel (etwa 45°x45° oder 36°x45°)."
+      }
+    ],
+    "es": [
+      {
+        "name": "Estándar del juego de dirección",
+        "how": "Busca el modelo de tu cuadro para encontrar el código de su juego de dirección, escrito como ZS44/28.6 | EC44/40. El código indica el tipo y el tamaño de las cazoletas superior e inferior. Las medidas varían mucho."
+      },
+      {
+        "name": "Medida de la caña",
+        "how": "Fíjate en si la caña es recta o cónica. Va escrito como parte del código."
+      },
+      {
+        "name": "Medida de los rodamientos",
+        "how": "Para cambiar solo los rodamientos, lee los números impresos en los viejos o mide diámetro exterior, interior, altura y ambos ángulos de chaflán (como 45°x45° o 36°x45°)."
+      }
+    ]
+  },
+  "seatpost": {
+    "art": "seatpost-diameter",
+    "en": [
+      {
+        "name": "Diameter",
+        "how": "Often stamped on the old post near the minimum-insertion mark, such as 27.2 or 31.6 mm. A caliper also works. It must match exactly, so do not round it."
+      },
+      {
+        "name": "Length",
+        "how": "Measure the old post. Choose one long enough to reach your saddle height while staying above the minimum insertion."
+      },
+      {
+        "name": "Offset",
+        "how": "Setback moves the saddle backward. To keep your position, choose the same offset as before."
+      },
+      {
+        "name": "Material",
+        "how": "A carbon post needs a torque wrench and carbon paste rather than grease."
+      }
+    ],
+    "it": [
+      {
+        "name": "Diametro",
+        "how": "Spesso è stampato sul vecchio reggisella vicino al segno di inserimento minimo, per esempio 27,2 o 31,6 mm. Va bene anche un calibro. Deve corrispondere esattamente, quindi non arrotondare."
+      },
+      {
+        "name": "Lunghezza",
+        "how": "Misura il vecchio reggisella. Scegline uno che arrivi alla tua altezza di sella restando sopra l'inserimento minimo."
+      },
+      {
+        "name": "Arretramento",
+        "how": "L'arretramento sposta indietro la sella. Per mantenere la posizione scegli lo stesso di prima."
+      },
+      {
+        "name": "Materiale",
+        "how": "Un reggisella in carbonio richiede chiave dinamometrica e pasta per carbonio, non grasso."
+      }
+    ],
+    "fr": [
+      {
+        "name": "Diamètre",
+        "how": "Souvent gravé sur l'ancienne tige près du repère d'insertion minimale, par exemple 27,2 ou 31,6 mm. Un pied à coulisse convient aussi. Il doit correspondre exactement : n'arrondissez pas."
+      },
+      {
+        "name": "Longueur",
+        "how": "Mesurez l'ancienne tige. Choisissez-en une assez longue pour atteindre votre hauteur de selle tout en restant au-dessus de l'insertion minimale."
+      },
+      {
+        "name": "Recul",
+        "how": "Le recul déplace la selle vers l'arrière. Pour garder votre position, choisissez le même recul qu'avant."
+      },
+      {
+        "name": "Matériau",
+        "how": "Une tige en carbone nécessite une clé dynamométrique et de la pâte de montage carbone plutôt que de la graisse."
+      }
+    ],
+    "de": [
+      {
+        "name": "Durchmesser",
+        "how": "Oft auf der alten Stütze nahe der Markierung für die Mindesteinstecktiefe eingeprägt, etwa 27,2 oder 31,6 mm. Ein Messschieber tut es auch. Der Wert muss genau passen, runde also nicht."
+      },
+      {
+        "name": "Länge",
+        "how": "Miss die alte Stütze. Nimm eine, die lang genug ist, um deine Sattelhöhe zu erreichen und dabei die Mindesteinstecktiefe einzuhalten."
+      },
+      {
+        "name": "Versatz",
+        "how": "Setback verschiebt den Sattel nach hinten. Um deine Position zu halten, nimm denselben Versatz wie bisher."
+      },
+      {
+        "name": "Material",
+        "how": "Eine Carbonstütze braucht einen Drehmomentschlüssel und Carbon-Montagepaste statt Fett."
+      }
+    ],
+    "es": [
+      {
+        "name": "Diámetro",
+        "how": "Suele venir grabado en la tija vieja cerca de la marca de inserción mínima, como 27,2 o 31,6 mm. También sirve un calibre. Debe coincidir exactamente, así que no lo redondees."
+      },
+      {
+        "name": "Longitud",
+        "how": "Mide la tija vieja. Elige una lo bastante larga para llegar a la altura de tu sillín respetando la inserción mínima."
+      },
+      {
+        "name": "Retroceso",
+        "how": "El retroceso desplaza el sillín hacia atrás. Para mantener tu posición, elige el mismo retroceso que antes."
+      },
+      {
+        "name": "Material",
+        "how": "Una tija de carbono necesita una llave dinamométrica y pasta de carbono en lugar de grasa."
+      }
+    ]
+  },
+  "saddle": {
+    "art": "saddle-rails",
+    "en": [
+      {
+        "name": "Width",
+        "how": "Saddles come in widths that relate to your sit bones, not your size. Many shops can measure them."
+      },
+      {
+        "name": "Rails",
+        "how": "Round 7 mm rails fit almost every clamp. Oval carbon rails need a compatible seatpost clamp."
+      },
+      {
+        "name": "Riding style",
+        "how": "A more upright position generally suits a wider, softer saddle. If you can, try one before buying."
+      }
+    ],
+    "it": [
+      {
+        "name": "Larghezza",
+        "how": "Le selle hanno larghezze legate alle ossa ischiatiche, non alla tua taglia. Molti negozi possono misurarle."
+      },
+      {
+        "name": "Binari",
+        "how": "I binari tondi da 7 mm vanno bene per quasi tutti i morsetti. Quelli ovali in carbonio richiedono un morsetto compatibile."
+      },
+      {
+        "name": "Stile di guida",
+        "how": "Una posizione più eretta di solito richiede una sella più larga e morbida. Se puoi, provala prima di comprare."
+      }
+    ],
+    "fr": [
+      {
+        "name": "Largeur",
+        "how": "Les selles existent en plusieurs largeurs, liées à vos ischions et non à votre gabarit. De nombreux magasins peuvent les mesurer."
+      },
+      {
+        "name": "Rails",
+        "how": "Les rails ronds de 7 mm conviennent à presque tous les chariots. Les rails ovales en carbone nécessitent une tige de selle à chariot compatible."
+      },
+      {
+        "name": "Style de conduite",
+        "how": "Une position plus droite convient généralement à une selle plus large et plus souple. Si vous le pouvez, essayez-en une avant d'acheter."
+      }
+    ],
+    "de": [
+      {
+        "name": "Breite",
+        "how": "Sättel gibt es in Breiten, die sich nach deinen Sitzknochen richten, nicht nach deiner Körpergröße. Viele Fachgeschäfte können sie vermessen."
+      },
+      {
+        "name": "Streben",
+        "how": "Runde 7-mm-Sattelstreben passen in fast jede Klemmung. Ovale Carbonstreben brauchen eine kompatible Klemmung an der Sattelstütze."
+      },
+      {
+        "name": "Fahrstil",
+        "how": "Zu einer aufrechteren Sitzposition passt meist ein breiterer, weicherer Sattel. Probiere vor dem Kauf wenn möglich einen aus."
+      }
+    ],
+    "es": [
+      {
+        "name": "Ancho",
+        "how": "Los sillines vienen en anchos que dependen de tus isquiones, no de tu talla. Muchas tiendas pueden medirlos."
+      },
+      {
+        "name": "Raíles",
+        "how": "Los raíles redondos de 7 mm sirven en casi todas las abrazaderas. Los raíles ovalados de carbono necesitan una tija con abrazadera compatible."
+      },
+      {
+        "name": "Estilo de conducción",
+        "how": "Una posición más erguida suele ir mejor con un sillín más ancho y blando. Si puedes, pruébalo antes de comprarlo."
+      }
+    ]
+  },
+  "stem": {
+    "art": "stem-length",
+    "en": [
+      {
+        "name": "Length",
+        "how": "Measure from the center of the steerer to the center of the bar clamp. Changing it by 10 mm is already noticeable."
+      },
+      {
+        "name": "Bar clamp",
+        "how": "The diameter is usually printed on the stem, mostly 31.8 or 35 mm, or 25.4 or 26.0 mm on older bikes. It must match your handlebar."
+      },
+      {
+        "name": "Steerer clamp",
+        "how": "Most are 28.6 mm (1 1/8\"). Quill stems on older bikes fit inside the steerer and need a different type."
+      },
+      {
+        "name": "Angle",
+        "how": "A stem can be angled up or down, which changes your reach and height. Some flip over."
+      }
+    ],
+    "it": [
+      {
+        "name": "Lunghezza",
+        "how": "Misura dal centro del cannotto al centro del morsetto del manubrio. Già 10 mm si sentono."
+      },
+      {
+        "name": "Morsetto manubrio",
+        "how": "Il diametro di solito è stampato sull'attacco, per lo più 31,8 o 35 mm, oppure 25,4 o 26,0 mm sulle bici più vecchie. Deve corrispondere al manubrio."
+      },
+      {
+        "name": "Morsetto cannotto",
+        "how": "La maggior parte è da 28,6 mm (1 1/8\"). Gli attacchi a expander delle bici più vecchie entrano nel cannotto e sono di un altro tipo."
+      },
+      {
+        "name": "Angolo",
+        "how": "L'attacco può essere inclinato in su o in giù, il che cambia allungo e altezza. Alcuni si possono ribaltare."
+      }
+    ],
+    "fr": [
+      {
+        "name": "Longueur",
+        "how": "Mesurez du centre du pivot au centre du serrage du guidon. Un changement de 10 mm se ressent déjà."
+      },
+      {
+        "name": "Serrage du guidon",
+        "how": "Le diamètre est généralement imprimé sur la potence, le plus souvent 31,8 ou 35 mm, ou 25,4 ou 26,0 mm sur les vélos anciens. Il doit correspondre à votre guidon."
+      },
+      {
+        "name": "Serrage du pivot",
+        "how": "La plupart sont en 28,6 mm (1 1/8\"). Les potences plongeantes des vélos anciens se logent dans le pivot et sont d'un type différent."
+      },
+      {
+        "name": "Angle",
+        "how": "Une potence peut être inclinée vers le haut ou vers le bas, ce qui modifie votre allonge et votre hauteur. Certaines peuvent se retourner."
+      }
+    ],
+    "de": [
+      {
+        "name": "Länge",
+        "how": "Miss von der Mitte des Gabelschafts bis zur Mitte der Lenkerklemmung. Schon 10 mm Änderung sind spürbar."
+      },
+      {
+        "name": "Lenkerklemmung",
+        "how": "Der Durchmesser steht meist auf dem Vorbau, überwiegend 31,8 oder 35 mm, an älteren Rädern auch 25,4 oder 26,0 mm. Er muss zu deinem Lenker passen."
+      },
+      {
+        "name": "Schaftklemmung",
+        "how": "Die meisten haben 28,6 mm (1 1/8\"). Schaftvorbauten an älteren Fahrrädern stecken im Gabelschaft und sind eine andere Bauart."
+      },
+      {
+        "name": "Winkel",
+        "how": "Ein Vorbau kann nach oben oder unten abgewinkelt sein, was Reichweite und Höhe ändert. Manche lassen sich umdrehen."
+      }
+    ],
+    "es": [
+      {
+        "name": "Longitud",
+        "how": "Mide desde el centro de la caña hasta el centro de la abrazadera del manillar. Un cambio de 10 mm ya se nota."
+      },
+      {
+        "name": "Abrazadera del manillar",
+        "how": "El diámetro suele estar impreso en la potencia, normalmente 31,8 o 35 mm, o 25,4 o 26,0 mm en bicis antiguas. Debe coincidir con tu manillar."
+      },
+      {
+        "name": "Abrazadera de la caña",
+        "how": "La mayoría son de 28,6 mm (1 1/8\"). Las potencias de cuña de las bicis antiguas van dentro de la caña y necesitan otro tipo."
+      },
+      {
+        "name": "Ángulo",
+        "how": "Una potencia puede tener un ángulo hacia arriba o hacia abajo, lo que cambia tu alcance y tu altura. Algunas se pueden dar la vuelta."
+      }
+    ]
+  },
+  "handlebar": {
+    "art": "bar-width",
+    "en": [
+      {
+        "name": "Clamp diameter",
+        "how": "Printed at the center of the bar, mostly 31.8 or 35 mm, or 25.4 or 26.0 mm on older bikes. It must match your stem."
+      },
+      {
+        "name": "Width",
+        "how": "Road bars are often 38 to 44 cm, often measured center to center at the hoods, though brands differ. Mountain bars are wider, at around 70 to 80 cm."
+      },
+      {
+        "name": "Shape",
+        "how": "On drop bars, check the reach and drop, and on flat bars check the rise and sweep. Compare these with your old bar to keep the same position."
+      },
+      {
+        "name": "Grip section",
+        "how": "Flat-bar controls need a 22.2 mm section, which is the standard on almost all of them."
+      }
+    ],
+    "it": [
+      {
+        "name": "Diametro del morsetto",
+        "how": "È stampato al centro del manubrio, per lo più 31,8 o 35 mm, oppure 25,4 o 26,0 mm sulle bici più vecchie. Deve corrispondere all'attacco."
+      },
+      {
+        "name": "Larghezza",
+        "how": "I manubri da corsa sono spesso da 38 a 44 cm, misurati spesso da centro a centro ai comandi, ma cambia a seconda della marca. Quelli da MTB sono più larghi, intorno a 70-80 cm."
+      },
+      {
+        "name": "Forma",
+        "how": "Sulle pieghe controlla reach e drop, sui manubri dritti rise e sweep. Confrontali con il vecchio manubrio per mantenere la posizione."
+      },
+      {
+        "name": "Zona delle manopole",
+        "how": "I comandi per manubri dritti richiedono una zona da 22,2 mm, lo standard di quasi tutti."
+      }
+    ],
+    "fr": [
+      {
+        "name": "Diamètre de serrage",
+        "how": "Imprimé au centre du guidon, le plus souvent 31,8 ou 35 mm, ou 25,4 ou 26,0 mm sur les vélos anciens. Il doit correspondre à votre potence."
+      },
+      {
+        "name": "Largeur",
+        "how": "Les cintres font souvent 38 à 44 cm, souvent mesurés d'axe en axe au niveau des cocottes, mais les marques diffèrent. Les guidons de VTT sont plus larges, autour de 70 à 80 cm."
+      },
+      {
+        "name": "Forme",
+        "how": "Sur un cintre, vérifiez le reach et le drop, et sur un guidon plat, le rise et le sweep. Comparez-les avec votre ancien guidon pour garder la même position."
+      },
+      {
+        "name": "Zone de prise",
+        "how": "Les commandes de guidon plat nécessitent une section de 22,2 mm, le standard sur presque toutes."
+      }
+    ],
+    "de": [
+      {
+        "name": "Klemmdurchmesser",
+        "how": "Steht in der Mitte des Lenkers, meist 31,8 oder 35 mm, an älteren Rädern auch 25,4 oder 26,0 mm. Er muss zu deinem Vorbau passen."
+      },
+      {
+        "name": "Breite",
+        "how": "Rennlenker haben oft 38 bis 44 cm, meist von Mitte zu Mitte auf Höhe der Griffgummis gemessen, wobei sich die Marken unterscheiden. Mountainbike-Lenker sind mit etwa 70 bis 80 cm breiter."
+      },
+      {
+        "name": "Form",
+        "how": "Prüfe bei Rennlenkern Reach und Drop, bei geraden Lenkern Rise und Sweep. Vergleiche diese Werte mit deinem alten Lenker, um dieselbe Position zu behalten."
+      },
+      {
+        "name": "Griffbereich",
+        "how": "Bedienelemente für gerade Lenker brauchen einen Bereich mit 22,2 mm, das ist bei fast allen der Standard."
+      }
+    ],
+    "es": [
+      {
+        "name": "Diámetro de la abrazadera",
+        "how": "Impreso en el centro del manillar, normalmente 31,8 o 35 mm, o 25,4 o 26,0 mm en bicis antiguas. Debe coincidir con tu potencia."
+      },
+      {
+        "name": "Ancho",
+        "how": "Los manillares de carretera suelen ser de 38 a 44 cm, a menudo medidos de centro a centro a la altura de las manetas, aunque varía según la marca. Los de montaña son más anchos, de unos 70 a 80 cm."
+      },
+      {
+        "name": "Forma",
+        "how": "En los manillares de carretera, comprueba el reach y el drop, y en los planos, la elevación y la curvatura. Compáralos con tu manillar viejo para mantener la misma posición."
+      },
+      {
+        "name": "Zona de agarre",
+        "how": "Los mandos para manillar plano necesitan una zona de 22,2 mm, que es el estándar en casi todos."
+      }
+    ]
+  },
+  "bar-tape": {
+    "en": [
+      {
+        "name": "Length and thickness",
+        "how": "A standard roll suits most drop bars. Thicker tape is more comfortable, while thinner gives more feel. Wide bars may need a longer roll."
+      },
+      {
+        "name": "What comes with it",
+        "how": "Check that it includes bar plugs and finishing tape. Otherwise, you can use electrical tape."
+      }
+    ],
+    "it": [
+      {
+        "name": "Lunghezza e spessore",
+        "how": "Un rotolo standard va bene per la maggior parte delle pieghe. Quello più spesso è più comodo, quello sottile dà più sensibilità. I manubri larghi possono richiedere un rotolo più lungo."
+      },
+      {
+        "name": "Cosa c'è nella confezione",
+        "how": "Controlla che ci siano i tappi e il nastrino di finitura. Altrimenti puoi usare il nastro isolante."
+      }
+    ],
+    "fr": [
+      {
+        "name": "Longueur et épaisseur",
+        "how": "Un rouleau standard convient à la plupart des cintres. Un ruban plus épais est plus confortable, tandis qu'un ruban plus fin offre plus de sensations. Les cintres larges peuvent demander un rouleau plus long."
+      },
+      {
+        "name": "Ce qui est fourni",
+        "how": "Vérifiez que les embouts de cintre et le ruban de finition sont inclus. Sinon, vous pouvez utiliser du ruban isolant."
+      }
+    ],
+    "de": [
+      {
+        "name": "Länge und Dicke",
+        "how": "Eine Standardrolle reicht für die meisten Rennlenker. Dickeres Band ist bequemer, dünneres gibt mehr Gefühl. Breite Lenker brauchen eventuell eine längere Rolle."
+      },
+      {
+        "name": "Lieferumfang",
+        "how": "Prüfe, ob Lenkerstopfen und Abschlussband dabei sind. Sonst kannst du Isolierband nehmen."
+      }
+    ],
+    "es": [
+      {
+        "name": "Longitud y grosor",
+        "how": "Un rollo estándar sirve para la mayoría de los manillares de carretera. La cinta más gruesa es más cómoda, y la más fina da más tacto. Los manillares anchos pueden necesitar un rollo más largo."
+      },
+      {
+        "name": "Qué incluye",
+        "how": "Comprueba que incluya tapones de manillar y cinta de remate. Si no, puedes usar cinta aislante."
+      }
+    ]
+  },
+  "shift-brake-lever": {
+    "art": "chain-speeds",
+    "en": [
+      {
+        "name": "Number of speeds",
+        "how": "Count the cogs on your cassette. The lever must match that number."
+      },
+      {
+        "name": "Brand",
+        "how": "Levers and derailleurs normally need to be from the same brand and family. Cables pull at different rates between them."
+      },
+      {
+        "name": "Brake type",
+        "how": "Rim and road mechanical disc brakes usually share short-pull cable levers. Hydraulic disc levers operate fluid instead of a cable and need compatible calipers."
+      },
+      {
+        "name": "Left or right",
+        "how": "They are usually sold individually, so order the side you need. The left one may have a different number of positions."
+      }
+    ],
+    "it": [
+      {
+        "name": "Numero di velocità",
+        "how": "Conta i pignoni del pacco. Il comando deve corrispondere a quel numero."
+      },
+      {
+        "name": "Marca",
+        "how": "Comandi e cambio di solito devono essere della stessa marca e famiglia, perché il cavo viene tirato in modo diverso."
+      },
+      {
+        "name": "Tipo di freno",
+        "how": "Freni sul cerchio e freni a disco meccanici da strada usano di solito le stesse leve a cavo a tiro corto. Le leve idrauliche spingono fluido invece di tirare un cavo e richiedono pinze compatibili."
+      },
+      {
+        "name": "Destro o sinistro",
+        "how": "Di solito si vendono singolarmente, quindi ordina il lato che ti serve. Il sinistro può avere un numero diverso di posizioni."
+      }
+    ],
+    "fr": [
+      {
+        "name": "Nombre de vitesses",
+        "how": "Comptez les pignons de votre cassette. Le levier doit correspondre à ce nombre."
+      },
+      {
+        "name": "Marque",
+        "how": "Les leviers et les dérailleurs doivent normalement être de la même marque et de la même famille. Les câbles ne tirent pas de la même façon de l'un à l'autre."
+      },
+      {
+        "name": "Type de frein",
+        "how": "Les freins sur jante et les freins à disque mécaniques de route utilisent généralement les mêmes leviers à câble à tirage court. Les leviers hydrauliques actionnent un liquide et non un câble, et demandent des étriers compatibles."
+      },
+      {
+        "name": "Gauche ou droite",
+        "how": "Ils sont généralement vendus à l'unité : commandez donc le côté qu'il vous faut. Celui de gauche peut avoir un nombre de positions différent."
+      }
+    ],
+    "de": [
+      {
+        "name": "Gangzahl",
+        "how": "Zähl die Ritzel auf deiner Kassette. Der Hebel muss zu dieser Zahl passen."
+      },
+      {
+        "name": "Marke",
+        "how": "Hebel und Schaltwerk müssen normalerweise von derselben Marke und aus derselben Gruppe sein. Die Zugübersetzung ist je nach Modell unterschiedlich."
+      },
+      {
+        "name": "Bremsart",
+        "how": "Felgenbremsen und mechanische Rennrad-Scheibenbremsen nutzen meist dieselben Short-Pull-Seilzughebel. Hydraulische Hebel bewegen Flüssigkeit statt eines Zugs und brauchen kompatible Bremssättel."
+      },
+      {
+        "name": "Links oder rechts",
+        "how": "Sie werden meist einzeln verkauft, bestell also die Seite, die du brauchst. Der linke kann eine andere Anzahl an Schaltstufen haben."
+      }
+    ],
+    "es": [
+      {
+        "name": "Número de velocidades",
+        "how": "Cuenta los piñones de tu cassette. La maneta debe coincidir con ese número."
+      },
+      {
+        "name": "Marca",
+        "how": "Las manetas y los cambios normalmente deben ser de la misma marca y familia. El tiro del cable varía entre ellos."
+      },
+      {
+        "name": "Tipo de freno",
+        "how": "Los frenos de llanta y los discos mecánicos de carretera suelen compartir manetas de cable de tiro corto. Las manetas hidráulicas accionan líquido en vez de un cable y necesitan pinzas compatibles."
+      },
+      {
+        "name": "Izquierda o derecha",
+        "how": "Suelen venderse por separado, así que pide el lado que necesitas. La izquierda puede tener un número de posiciones diferente."
+      }
+    ]
+  },
+  "pedals": {
+    "art": "pedal-thread",
+    "en": [
+      {
+        "name": "Thread",
+        "how": "Almost all adult bikes use 9/16\". Kids' bikes and some one-piece cranks use 1/2\". Check yours, because the two do not interchange."
+      },
+      {
+        "name": "Type and shoes",
+        "how": "Flat pedals work with any shoe. Clipless systems, such as SPD or Look, need matching cleats and compatible shoes."
+      },
+      {
+        "name": "What is in the box",
+        "how": "Clipless pedals usually include cleats. Check this, and their wear, if you reuse your shoes."
+      }
+    ],
+    "it": [
+      {
+        "name": "Filetto",
+        "how": "Quasi tutte le bici da adulto usano 9/16\". Le bici per bambini e alcune guarniture monoblocco usano 1/2\". Controlla il tuo, perché non sono intercambiabili."
+      },
+      {
+        "name": "Tipo e scarpe",
+        "how": "I pedali flat vanno bene con qualsiasi scarpa. I sistemi a sgancio, come SPD o Look, richiedono tacchette e scarpe compatibili."
+      },
+      {
+        "name": "Cosa c'è nella confezione",
+        "how": "I pedali a sgancio di solito includono le tacchette. Controllalo, e controlla l'usura se riusi le scarpe."
+      }
+    ],
+    "fr": [
+      {
+        "name": "Filetage",
+        "how": "Presque tous les vélos d'adulte utilisent du 9/16\". Les vélos d'enfant et certains pédaliers monoblocs utilisent du 1/2\". Vérifiez le vôtre, car les deux ne sont pas interchangeables."
+      },
+      {
+        "name": "Type et chaussures",
+        "how": "Les pédales plates fonctionnent avec toutes les chaussures. Les systèmes automatiques, comme SPD ou Look, demandent des cales assorties et des chaussures compatibles."
+      },
+      {
+        "name": "Contenu de la boîte",
+        "how": "Les pédales automatiques sont généralement livrées avec des cales. Vérifiez-le, ainsi que l'usure des vôtres si vous réutilisez vos chaussures."
+      }
+    ],
+    "de": [
+      {
+        "name": "Gewinde",
+        "how": "Fast alle Erwachsenenräder haben 9/16\". Kinderräder und manche einteiligen Kurbeln haben 1/2\". Prüfe deins, denn die beiden sind nicht austauschbar."
+      },
+      {
+        "name": "Bauart und Schuhe",
+        "how": "Plattformpedale funktionieren mit jedem Schuh. Klicksysteme wie SPD oder Look brauchen passende Cleats und kompatible Schuhe."
+      },
+      {
+        "name": "Lieferumfang",
+        "how": "Klickpedale werden meist mit Cleats geliefert. Prüfe das und ihren Verschleiß, wenn du deine Schuhe weiter nutzt."
+      }
+    ],
+    "es": [
+      {
+        "name": "Rosca",
+        "how": "Casi todas las bicis de adulto usan 9/16\". Las bicis infantiles y algunas bielas de una pieza usan 1/2\". Comprueba la tuya, porque las dos no son intercambiables."
+      },
+      {
+        "name": "Tipo y zapatillas",
+        "how": "Los pedales de plataforma sirven con cualquier calzado. Los sistemas automáticos, como SPD o Look, necesitan calas a juego y zapatillas compatibles."
+      },
+      {
+        "name": "Qué trae la caja",
+        "how": "Los pedales automáticos suelen incluir calas. Compruébalo, y mira su desgaste si reutilizas tus zapatillas."
+      }
+    ]
+  },
+  "crankset": {
+    "art": "crank-length",
+    "en": [
+      {
+        "name": "Crank length",
+        "how": "Stamped on the inside of the arm, near the pedal, such as 170 or 172.5 mm. Match it unless you have a reason to change."
+      },
+      {
+        "name": "Bottom bracket and axle",
+        "how": "The crank's axle must suit your frame's bottom bracket, such as a 24 mm or DUB axle. Check both before buying."
+      },
+      {
+        "name": "Number of speeds",
+        "how": "It must match your drivetrain, and so must the chainrings."
+      },
+      {
+        "name": "Chainrings and chainline",
+        "how": "Check the tooth count and whether your frame has room for it, as well as the chainline for your number of chainrings."
+      }
+    ],
+    "it": [
+      {
+        "name": "Lunghezza pedivella",
+        "how": "È stampata all'interno della pedivella, vicino al pedale, per esempio 170 o 172,5 mm. Scegli la stessa, salvo motivi per cambiarla."
+      },
+      {
+        "name": "Movimento centrale e asse",
+        "how": "L'asse della guarnitura deve essere adatto al movimento del telaio, per esempio un asse da 24 mm o DUB. Controlla entrambi prima di comprare."
+      },
+      {
+        "name": "Numero di velocità",
+        "how": "Deve essere adatto alla trasmissione, così come le corone."
+      },
+      {
+        "name": "Corone e linea catena",
+        "how": "Controlla il numero di denti e se il telaio ha spazio, oltre alla linea catena per il tuo numero di corone."
+      }
+    ],
+    "fr": [
+      {
+        "name": "Longueur de manivelle",
+        "how": "Gravée à l'intérieur de la manivelle, près de la pédale, par exemple 170 ou 172,5 mm. Gardez la même, sauf si vous avez une raison d'en changer."
+      },
+      {
+        "name": "Boîtier de pédalier et axe",
+        "how": "L'axe du pédalier doit convenir au boîtier de pédalier de votre cadre, par exemple un axe de 24 mm ou DUB. Vérifiez les deux avant d'acheter."
+      },
+      {
+        "name": "Nombre de vitesses",
+        "how": "Il doit correspondre à votre transmission, tout comme les plateaux."
+      },
+      {
+        "name": "Plateaux et ligne de chaîne",
+        "how": "Vérifiez le nombre de dents et si votre cadre a la place nécessaire, ainsi que la ligne de chaîne selon votre nombre de plateaux."
+      }
+    ],
+    "de": [
+      {
+        "name": "Kurbellänge",
+        "how": "Innen am Kurbelarm nahe dem Pedal eingeprägt, etwa 170 oder 172,5 mm. Bleib dabei, außer du hast einen Grund für eine Änderung."
+      },
+      {
+        "name": "Tretlager und Achse",
+        "how": "Die Kurbelachse muss zum Tretlager deines Rahmens passen, etwa eine 24-mm- oder DUB-Achse. Prüfe beides vor dem Kauf."
+      },
+      {
+        "name": "Gangzahl",
+        "how": "Sie muss zu deinem Antrieb passen, genau wie die Kettenblätter."
+      },
+      {
+        "name": "Kettenblätter und Kettenlinie",
+        "how": "Prüfe die Zähnezahl und ob dein Rahmen Platz dafür hat, außerdem die Kettenlinie für deine Anzahl an Kettenblättern."
+      }
+    ],
+    "es": [
+      {
+        "name": "Longitud de biela",
+        "how": "Grabada en la parte interior de la biela, cerca del pedal, como 170 o 172,5 mm. Elige la misma salvo que tengas un motivo para cambiarla."
+      },
+      {
+        "name": "Eje de pedalier y eje de las bielas",
+        "how": "El eje de las bielas debe ser compatible con el eje de pedalier de tu cuadro, como un eje de 24 mm o DUB. Comprueba ambos antes de comprar."
+      },
+      {
+        "name": "Número de velocidades",
+        "how": "Debe coincidir con tu transmisión, igual que los platos."
+      },
+      {
+        "name": "Platos y línea de cadena",
+        "how": "Comprueba el número de dientes y si tu cuadro tiene espacio para ellos, además de la línea de cadena para tu número de platos."
+      }
+    ]
+  },
+  "chainrings": {
+    "art": "chainring-bcd",
+    "en": [
+      {
+        "name": "Tooth count",
+        "how": "Stamped on the ring, such as 50T. Count them if it has worn off, and note each ring if you have two."
+      },
+      {
+        "name": "Bolt pattern (BCD)",
+        "how": "The diameter of the circle through the bolts, often printed on the ring, such as 110 mm. Many modern cranks have a brand-specific pattern or direct mount."
+      },
+      {
+        "name": "Number of bolts",
+        "how": "Count them: four and five are both common, and they are not interchangeable."
+      },
+      {
+        "name": "Number of speeds",
+        "how": "Use a ring made for your number of speeds, because chains get narrower as speeds increase."
+      }
+    ],
+    "it": [
+      {
+        "name": "Numero di denti",
+        "how": "È stampato sulla corona, per esempio 50T. Contali se è cancellato e annota ogni corona se ne hai due."
+      },
+      {
+        "name": "Interasse (BCD)",
+        "how": "È il diametro del cerchio che passa per le viti, spesso stampato sulla corona, per esempio 110 mm. Molte guarniture moderne hanno un attacco specifico o diretto."
+      },
+      {
+        "name": "Numero di viti",
+        "how": "Contale: quattro e cinque sono entrambi comuni e non sono intercambiabili."
+      },
+      {
+        "name": "Numero di velocità",
+        "how": "Usa una corona fatta per il tuo numero di velocità, perché le catene si assottigliano con l'aumentare delle velocità."
+      }
+    ],
+    "fr": [
+      {
+        "name": "Nombre de dents",
+        "how": "Gravé sur le plateau, par exemple 50T. Comptez-les s'il s'est effacé, et notez celui de chaque plateau si vous en avez deux."
+      },
+      {
+        "name": "Entraxe de fixation (BCD)",
+        "how": "Le diamètre du cercle passant par les vis, souvent imprimé sur le plateau, par exemple 110 mm. De nombreux pédaliers modernes ont un entraxe propre à leur marque ou un montage direct."
+      },
+      {
+        "name": "Nombre de vis",
+        "how": "Comptez-les : quatre et cinq sont tous deux courants, et ne sont pas interchangeables."
+      },
+      {
+        "name": "Nombre de vitesses",
+        "how": "Utilisez un plateau conçu pour votre nombre de vitesses, car les chaînes s'affinent quand le nombre de vitesses augmente."
+      }
+    ],
+    "de": [
+      {
+        "name": "Zähnezahl",
+        "how": "Auf dem Kettenblatt eingeprägt, etwa 50T. Zähl die Zähne, falls der Wert abgenutzt ist, und notiere jedes Kettenblatt, wenn du zwei hast."
+      },
+      {
+        "name": "Lochkreis (BCD)",
+        "how": "Der Durchmesser des Kreises durch die Schrauben, oft auf dem Kettenblatt aufgedruckt, etwa 110 mm. Viele moderne Kurbeln haben einen markenspezifischen Lochkreis oder Direct Mount."
+      },
+      {
+        "name": "Anzahl der Schrauben",
+        "how": "Zähl sie: Vier und fünf sind beide üblich, und sie sind nicht austauschbar."
+      },
+      {
+        "name": "Gangzahl",
+        "how": "Nimm ein Kettenblatt für deine Gangzahl, denn Ketten werden mit mehr Gängen schmaler."
+      }
+    ],
+    "es": [
+      {
+        "name": "Número de dientes",
+        "how": "Grabado en el plato, como 50T. Cuéntalos si se ha borrado, y anota cada plato si tienes dos."
+      },
+      {
+        "name": "Patrón de tornillos (BCD)",
+        "how": "El diámetro del círculo que pasa por los tornillos, a menudo impreso en el plato, como 110 mm. Muchas bielas modernas tienen un patrón propio de la marca o montaje directo."
+      },
+      {
+        "name": "Número de tornillos",
+        "how": "Cuéntalos: cuatro y cinco son habituales, y no son intercambiables."
+      },
+      {
+        "name": "Número de velocidades",
+        "how": "Usa un plato hecho para tu número de velocidades, porque las cadenas se estrechan a medida que aumentan las velocidades."
+      }
+    ]
+  },
+  "bottom-bracket": {
+    "art": "bb-shell",
+    "en": [
+      {
+        "name": "Shell type",
+        "how": "External threaded cups (such as BSA or T47) show tool notches outside the shell; internal cartridge BSA and internal T47 sit flush inside. Press-fit shells (BB86, PF30) have smooth pressed-in cups or flanges with no threads. Your frame's specs are the best source."
+      },
+      {
+        "name": "Shell width",
+        "how": "Take off the crank and measure the frame's shell from side to side."
+      },
+      {
+        "name": "Crank axle",
+        "how": "Measure or look up your crank's axle, such as 24 mm, 30 mm or DUB. The bottom bracket must suit both the frame and the axle."
+      },
+      {
+        "name": "Thread",
+        "how": "Threaded shells are usually BSA. Some, especially on older Italian bikes, have Italian thread. The two are not interchangeable."
+      }
+    ],
+    "it": [
+      {
+        "name": "Tipo di scatola",
+        "how": "Le calotte filettate esterne (come BSA o T47) mostrano tacche per la chiave fuori dalla scatola; quelle interne a cartuccia o T47 interno stanno a filo. I telai press-fit (BB86, PF30) hanno calotte o flange lisce senza filetto. Le specifiche del telaio sono la fonte migliore."
+      },
+      {
+        "name": "Larghezza della scatola",
+        "how": "Togli la guarnitura e misura la scatola del telaio da lato a lato."
+      },
+      {
+        "name": "Asse della guarnitura",
+        "how": "Misura o cerca l'asse della guarnitura, per esempio 24 mm, 30 mm o DUB. Il movimento deve adattarsi sia al telaio sia all'asse."
+      },
+      {
+        "name": "Filetto",
+        "how": "Le scatole filettate di solito sono BSA. Alcune, soprattutto sulle vecchie bici italiane, hanno il filetto italiano. Non sono intercambiabili."
+      }
+    ],
+    "fr": [
+      {
+        "name": "Type de boîte de pédalier",
+        "how": "Les cuvettes filetées externes (BSA, T47) montrent des crans d'outil à l'extérieur ; les boîtiers à cartouche ou T47 interne affleurent le cadre. Les cadres press-fit (BB86, PF30) ont des cuvettes ou rebords lisses, sans filetage. Les spécifications du cadre restent la meilleure source."
+      },
+      {
+        "name": "Largeur de la boîte de pédalier",
+        "how": "Retirez le pédalier et mesurez la boîte du cadre d'un côté à l'autre."
+      },
+      {
+        "name": "Axe de pédalier",
+        "how": "Mesurez ou cherchez l'axe de votre pédalier, par exemple 24 mm, 30 mm ou DUB. Le boîtier de pédalier doit convenir à la fois au cadre et à l'axe."
+      },
+      {
+        "name": "Filetage",
+        "how": "Les boîtes filetées sont généralement en BSA. Certaines, surtout sur les anciens vélos italiens, ont un filetage italien. Les deux ne sont pas interchangeables."
+      }
+    ],
+    "de": [
+      {
+        "name": "Gehäusetyp",
+        "how": "Außenliegende Gewindeschalen (z. B. BSA oder T47) zeigen Werkzeugaufnahmen außerhalb des Gehäuses; Patronenlager und interne T47 schließen bündig ab. Press-Fit-Gehäuse (BB86, PF30) haben glatte, eingepresste Schalen ohne Gewinde. Die Herstellerangaben des Rahmens sind die sicherste Quelle."
+      },
+      {
+        "name": "Gehäusebreite",
+        "how": "Bau die Kurbel aus und miss das Tretlagergehäuse des Rahmens von Seite zu Seite."
+      },
+      {
+        "name": "Kurbelachse",
+        "how": "Miss die Achse deiner Kurbel oder schlag sie nach, etwa 24 mm, 30 mm oder DUB. Das Tretlager muss zu Rahmen und Achse passen."
+      },
+      {
+        "name": "Gewinde",
+        "how": "Gehäuse mit Gewinde sind meist BSA. Manche, vor allem an älteren italienischen Fahrrädern, haben italienisches Gewinde. Die beiden sind nicht austauschbar."
+      }
+    ],
+    "es": [
+      {
+        "name": "Tipo de caja de pedalier",
+        "how": "Las cazoletas roscadas externas (como BSA o T47) muestran muescas para la llave fuera de la caja; los cartuchos internos y T47 interno quedan al ras. Las cajas press-fit (BB86, PF30) llevan cazoletas o rebordes lisos sin rosca. Las especificaciones del cuadro son la mejor referencia."
+      },
+      {
+        "name": "Ancho de la caja",
+        "how": "Quita las bielas y mide la caja de pedalier del cuadro de lado a lado."
+      },
+      {
+        "name": "Eje de las bielas",
+        "how": "Mide o busca el eje de tus bielas, como 24 mm, 30 mm o DUB. El eje de pedalier debe ser compatible tanto con el cuadro como con ese eje."
+      },
+      {
+        "name": "Rosca",
+        "how": "Las cajas roscadas suelen ser BSA. Algunas, sobre todo en bicis italianas antiguas, tienen rosca italiana. Las dos no son intercambiables."
+      }
+    ]
+  },
+  "chain": {
+    "art": "chain-speeds",
+    "en": [
+      {
+        "name": "Number of speeds",
+        "how": "Count your cogs. An 11-speed drivetrain needs an 11-speed chain, since chains get narrower with more speeds."
+      },
+      {
+        "name": "Brand",
+        "how": "Usually, modern chains can work across brands, but some newer systems are exclusive. Check your drivetrain's compatibility."
+      },
+      {
+        "name": "Length",
+        "how": "New chains are usually long enough for most bikes. For very large cassettes, check that the length is sufficient. You cut it down to fit."
+      },
+      {
+        "name": "Joining link",
+        "how": "Check whether it includes a quick link, which must match its number of speeds."
+      }
+    ],
+    "it": [
+      {
+        "name": "Numero di velocità",
+        "how": "Conta i pignoni. Una trasmissione a 11 velocità richiede una catena a 11 velocità, perché con più velocità le catene sono più strette."
+      },
+      {
+        "name": "Marca",
+        "how": "Di solito le catene moderne funzionano tra marche diverse, ma alcuni sistemi recenti sono esclusivi. Controlla la compatibilità della trasmissione."
+      },
+      {
+        "name": "Lunghezza",
+        "how": "Le catene nuove di solito bastano per la maggior parte delle bici. Con pacchi molto grandi controlla che sia sufficiente. Poi si accorcia a misura."
+      },
+      {
+        "name": "Maglia di giunzione",
+        "how": "Controlla se c'è una falsa maglia, che deve essere adatta al numero di velocità."
+      }
+    ],
+    "fr": [
+      {
+        "name": "Nombre de vitesses",
+        "how": "Comptez vos pignons. Une transmission 11 vitesses nécessite une chaîne 11 vitesses, car les chaînes s'affinent avec le nombre de vitesses."
+      },
+      {
+        "name": "Marque",
+        "how": "En général, les chaînes modernes fonctionnent d'une marque à l'autre, mais certains systèmes récents sont exclusifs. Vérifiez la compatibilité de votre transmission."
+      },
+      {
+        "name": "Longueur",
+        "how": "Les chaînes neuves sont généralement assez longues pour la plupart des vélos. Pour les très grandes cassettes, vérifiez que la longueur suffit. Vous la raccourcissez ensuite à la bonne taille."
+      },
+      {
+        "name": "Maillon de fermeture",
+        "how": "Vérifiez si un maillon rapide est inclus : il doit correspondre à son nombre de vitesses."
+      }
+    ],
+    "de": [
+      {
+        "name": "Gangzahl",
+        "how": "Zähl deine Ritzel. Ein 11-fach-Antrieb braucht eine 11-fach-Kette, denn Ketten werden mit mehr Gängen schmaler."
+      },
+      {
+        "name": "Marke",
+        "how": "Moderne Ketten funktionieren meist markenübergreifend, aber manche neueren Systeme sind exklusiv. Prüfe die Kompatibilität deines Antriebs."
+      },
+      {
+        "name": "Länge",
+        "how": "Neue Ketten sind in der Regel lang genug für die meisten Fahrräder. Prüfe bei sehr großen Kassetten, ob die Länge reicht. Du kürzt sie dann passend."
+      },
+      {
+        "name": "Verbindungsglied",
+        "how": "Prüfe, ob ein Kettenschloss dabei ist. Es muss zur Gangzahl passen."
+      }
+    ],
+    "es": [
+      {
+        "name": "Número de velocidades",
+        "how": "Cuenta tus piñones. Una transmisión de 11 velocidades necesita una cadena de 11 velocidades, porque las cadenas son más estrechas cuantas más velocidades tienen."
+      },
+      {
+        "name": "Marca",
+        "how": "Normalmente, las cadenas modernas funcionan entre marcas, pero algunos sistemas más recientes son exclusivos. Comprueba la compatibilidad de tu transmisión."
+      },
+      {
+        "name": "Longitud",
+        "how": "Las cadenas nuevas suelen ser lo bastante largas para la mayoría de las bicis. Con cassettes muy grandes, comprueba que la longitud sea suficiente. Se corta a la medida."
+      },
+      {
+        "name": "Eslabón de unión",
+        "how": "Comprueba si incluye un eslabón rápido, que debe coincidir con su número de velocidades."
+      }
+    ]
+  },
+  "cassette": {
+    "art": "cassette-teeth",
+    "en": [
+      {
+        "name": "Number of speeds",
+        "how": "Count the cogs. It must match your shifters and chain."
+      },
+      {
+        "name": "Tooth range",
+        "how": "Count the teeth on the smallest and largest cogs, such as 11-32. The numbers are often stamped on each cog. Your rear derailleur has a maximum size, so do not exceed it."
+      },
+      {
+        "name": "Freehub type",
+        "how": "Brands use different freehub bodies: Shimano/SRAM HG, SRAM XDR, Shimano Micro Spline and Campagnolo N3W, among others. The cassette must fit your hub."
+      }
+    ],
+    "it": [
+      {
+        "name": "Numero di velocità",
+        "how": "Conta i pignoni. Deve corrispondere a comandi e catena."
+      },
+      {
+        "name": "Gamma di denti",
+        "how": "Conta i denti del pignone più piccolo e di quello più grande, per esempio 11-32. Spesso sono stampati sui pignoni. Il cambio ha una misura massima da non superare."
+      },
+      {
+        "name": "Tipo di corpetto",
+        "how": "Le marche usano corpetti diversi: Shimano/SRAM HG, SRAM XDR, Shimano Micro Spline e Campagnolo N3W, tra gli altri. Il pacco deve adattarsi al mozzo."
+      }
+    ],
+    "fr": [
+      {
+        "name": "Nombre de vitesses",
+        "how": "Comptez les pignons. Il doit correspondre à vos manettes et à votre chaîne."
+      },
+      {
+        "name": "Plage de dentures",
+        "how": "Comptez les dents du plus petit et du plus grand pignon, par exemple 11-32. Les nombres sont souvent gravés sur chaque pignon. Votre dérailleur arrière a une taille maximale : ne la dépassez pas."
+      },
+      {
+        "name": "Type de corps de roue libre",
+        "how": "Les marques utilisent différents corps de roue libre : Shimano/SRAM HG, SRAM XDR, Shimano Micro Spline et Campagnolo N3W, entre autres. La cassette doit aller sur votre moyeu."
+      }
+    ],
+    "de": [
+      {
+        "name": "Gangzahl",
+        "how": "Zähl die Ritzel. Die Zahl muss zu deinen Schalthebeln und deiner Kette passen."
+      },
+      {
+        "name": "Abstufung",
+        "how": "Zähl die Zähne am kleinsten und größten Ritzel, etwa 11-32. Die Zahlen sind oft auf jedem Ritzel eingeprägt. Dein Schaltwerk hat eine maximale Größe, überschreite sie nicht."
+      },
+      {
+        "name": "Freilauftyp",
+        "how": "Die Marken verwenden unterschiedliche Freilaufkörper: unter anderem Shimano/SRAM HG, SRAM XDR, Shimano Micro Spline und Campagnolo N3W. Die Kassette muss zu deiner Nabe passen."
+      }
+    ],
+    "es": [
+      {
+        "name": "Número de velocidades",
+        "how": "Cuenta los piñones. Debe coincidir con tus mandos de cambio y tu cadena."
+      },
+      {
+        "name": "Rango de dientes",
+        "how": "Cuenta los dientes de los piñones más pequeño y más grande, como 11-32. Los números suelen estar grabados en cada piñón. Tu cambio trasero tiene un tamaño máximo, así que no lo superes."
+      },
+      {
+        "name": "Tipo de núcleo",
+        "how": "Las marcas usan núcleos diferentes: Shimano/SRAM HG, SRAM XDR, Shimano Micro Spline y Campagnolo N3W, entre otros. El cassette debe encajar en tu buje."
+      }
+    ]
+  },
+  "front-derailleur": {
+    "en": [
+      {
+        "name": "Mount type",
+        "how": "A braze-on type bolts to a tab on the frame. A clamp type wraps around the seat tube, so measure its diameter: often 28.6, 31.8 or 34.9 mm."
+      },
+      {
+        "name": "Number of speeds and chainrings",
+        "how": "It must suit your number of speeds, plus your largest chainring and the difference between your rings."
+      },
+      {
+        "name": "Brand and cable pull",
+        "how": "Match the brand and family of your shifters, since their cable pull differs."
+      }
+    ],
+    "it": [
+      {
+        "name": "Tipo di attacco",
+        "how": "Il tipo a saldare si avvita a una linguetta sul telaio. Quello a fascetta abbraccia il tubo sella, quindi misura il diametro: spesso 28,6, 31,8 o 34,9 mm."
+      },
+      {
+        "name": "Velocità e corone",
+        "how": "Deve essere adatto al numero di velocità, alla corona più grande e alla differenza tra le corone."
+      },
+      {
+        "name": "Marca e tiro cavo",
+        "how": "Scegli la stessa marca e famiglia dei comandi, perché il tiro del cavo è diverso."
+      }
+    ],
+    "fr": [
+      {
+        "name": "Type de fixation",
+        "how": "Le type braze-on se visse sur une patte du cadre. Le type à collier entoure le tube de selle : mesurez donc son diamètre, souvent 28,6, 31,8 ou 34,9 mm."
+      },
+      {
+        "name": "Nombre de vitesses et plateaux",
+        "how": "Il doit convenir à votre nombre de vitesses, à votre plus grand plateau et à l'écart entre vos plateaux."
+      },
+      {
+        "name": "Marque et tirage du câble",
+        "how": "Respectez la marque et la famille de vos manettes, car leur tirage de câble diffère."
+      }
+    ],
+    "de": [
+      {
+        "name": "Befestigungsart",
+        "how": "Die Braze-on-Variante wird an einen Anlötsockel am Rahmen geschraubt. Die Schellenvariante umschließt das Sitzrohr, miss also dessen Durchmesser: oft 28,6, 31,8 oder 34,9 mm."
+      },
+      {
+        "name": "Gangzahl und Kettenblätter",
+        "how": "Er muss zu deiner Gangzahl passen, dazu zu deinem größten Kettenblatt und zum Unterschied zwischen deinen Kettenblättern."
+      },
+      {
+        "name": "Marke und Zugübersetzung",
+        "how": "Nimm dieselbe Marke und Gruppe wie bei deinen Schalthebeln, denn die Zugübersetzung ist unterschiedlich."
+      }
+    ],
+    "es": [
+      {
+        "name": "Tipo de anclaje",
+        "how": "El tipo braze-on se atornilla a una pestaña del cuadro. El tipo de abrazadera rodea el tubo de sillín, así que mide su diámetro: a menudo 28,6, 31,8 o 34,9 mm."
+      },
+      {
+        "name": "Número de velocidades y platos",
+        "how": "Debe ser adecuado para tu número de velocidades, además de para tu plato más grande y la diferencia entre tus platos."
+      },
+      {
+        "name": "Marca y tiro del cable",
+        "how": "Elige la misma marca y familia que tus mandos de cambio, porque su tiro del cable es diferente."
+      }
+    ]
+  },
+  "rear-derailleur": {
+    "art": "cassette-teeth",
+    "en": [
+      {
+        "name": "Number of speeds",
+        "how": "Count your cogs. The derailleur must match them and your shifters."
+      },
+      {
+        "name": "Largest cog",
+        "how": "Count the teeth on your largest cog. Every derailleur has a maximum, and going beyond it can cause damage."
+      },
+      {
+        "name": "Cage length",
+        "how": "Short cages suit close gears, and long ones suit wide ranges and double chainrings. Check the total capacity given by the maker."
+      },
+      {
+        "name": "Mount",
+        "how": "Standard derailleurs bolt to a hanger (including UDH hangers). SRAM Transmission (Full Mount) removes the UDH hanger and bolts straight to the frame, while Shimano Direct Mount uses a longer hanger without a B-link."
+      }
+    ],
+    "it": [
+      {
+        "name": "Numero di velocità",
+        "how": "Conta i pignoni. Il cambio deve corrispondere a loro e ai comandi."
+      },
+      {
+        "name": "Pignone più grande",
+        "how": "Conta i denti del pignone più grande. Ogni cambio ha un massimo e superarlo può causare danni."
+      },
+      {
+        "name": "Lunghezza della gabbia",
+        "how": "Le gabbie corte vanno bene con rapporti ravvicinati, quelle lunghe con gamme ampie e doppie corone. Controlla la capacità totale indicata dal produttore."
+      },
+      {
+        "name": "Attacco",
+        "how": "I cambi standard si avvitano a un forcellino (incluso il forcellino UDH). SRAM Transmission (Full Mount) toglie il forcellino UDH e si fissa direttamente al telaio, mentre Shimano Direct Mount usa un forcellino più lungo senza raccordo B-link."
+      }
+    ],
+    "fr": [
+      {
+        "name": "Nombre de vitesses",
+        "how": "Comptez vos pignons. Le dérailleur doit leur correspondre, ainsi qu'à vos manettes."
+      },
+      {
+        "name": "Plus grand pignon",
+        "how": "Comptez les dents de votre plus grand pignon. Chaque dérailleur a un maximum, et le dépasser peut causer des dégâts."
+      },
+      {
+        "name": "Longueur de chape",
+        "how": "Les chapes courtes conviennent aux développements serrés, et les longues aux grandes plages et aux doubles plateaux. Vérifiez la capacité totale indiquée par le fabricant."
+      },
+      {
+        "name": "Fixation",
+        "how": "Les dérailleurs standard se vissent sur une patte (y compris la patte UDH). SRAM Transmission (Full Mount) retire la patte UDH pour se fixer directement au cadre, tandis que Shimano Direct Mount utilise une patte plus longue sans biellette B-link."
+      }
+    ],
+    "de": [
+      {
+        "name": "Gangzahl",
+        "how": "Zähl deine Ritzel. Das Schaltwerk muss dazu und zu deinen Schalthebeln passen."
+      },
+      {
+        "name": "Größtes Ritzel",
+        "how": "Zähl die Zähne an deinem größten Ritzel. Jedes Schaltwerk hat ein Maximum, und wer es überschreitet, riskiert Schäden."
+      },
+      {
+        "name": "Käfiglänge",
+        "how": "Kurze Käfige passen zu enger Abstufung, lange zu großen Bandbreiten und Zweifach-Kettenblättern. Prüfe die Gesamtkapazität, die der Hersteller angibt."
+      },
+      {
+        "name": "Befestigung",
+        "how": "Standard-Schaltwerke werden ans Schaltauge geschraubt (auch an UDH-Schaltaugen). SRAM Transmission (Full Mount) ersetzt das UDH-Auge und sitzt direkt am Rahmen; Shimano Direct Mount nutzt ein längeres Schaltauge ohne B-Link."
+      }
+    ],
+    "es": [
+      {
+        "name": "Número de velocidades",
+        "how": "Cuenta tus piñones. El cambio debe coincidir con ellos y con tus mandos de cambio."
+      },
+      {
+        "name": "Piñón más grande",
+        "how": "Cuenta los dientes de tu piñón más grande. Cada cambio tiene un máximo, y superarlo puede causar daños."
+      },
+      {
+        "name": "Longitud de la jaula",
+        "how": "Las jaulas cortas van bien con desarrollos cerrados, y las largas con rangos amplios y doble plato. Comprueba la capacidad total que indica el fabricante."
+      },
+      {
+        "name": "Anclaje",
+        "how": "Los cambios estándar se atornillan a una patilla (incluida la patilla UDH). SRAM Transmission (Full Mount) quita la patilla UDH y se fija directo al cuadro, mientras que Shimano Direct Mount usa una patilla más larga sin eslabón B-link."
+      }
+    ]
+  },
+  "derailleur-hanger": {
+    "art": "hanger-compare",
+    "en": [
+      {
+        "name": "Exact model",
+        "how": "Search by your bike's brand, model and year. Hangers look alike but usually are not interchangeable, even within a brand."
+      },
+      {
+        "name": "Shape",
+        "how": "Compare the old hanger with photos from a hanger catalog, including its bolt holes and the shape of its tabs. If possible, keep the old one until the new one fits."
+      },
+      {
+        "name": "Axle type",
+        "how": "Thru-axle and quick-release versions of the same bike may differ, so check which you have."
+      },
+      {
+        "name": "Spare",
+        "how": "They are cheap and can be hard to find, so it is worth buying two."
+      }
+    ],
+    "it": [
+      {
+        "name": "Modello esatto",
+        "how": "Cerca per marca, modello e anno della bici. I forcellini si somigliano, ma di solito non sono intercambiabili, nemmeno nella stessa marca."
+      },
+      {
+        "name": "Forma",
+        "how": "Confronta il vecchio forcellino con le foto di un catalogo, compresi i fori delle viti e la forma delle linguette. Se puoi, conserva il vecchio finché il nuovo non è montato."
+      },
+      {
+        "name": "Tipo di asse",
+        "how": "Le versioni con perno passante e con sgancio rapido della stessa bici possono essere diverse, quindi controlla quale hai."
+      },
+      {
+        "name": "Ricambio",
+        "how": "Costano poco e possono essere difficili da trovare, quindi conviene comprarne due."
+      }
+    ],
+    "fr": [
+      {
+        "name": "Modèle exact",
+        "how": "Cherchez avec la marque, le modèle et l'année de votre vélo. Les pattes se ressemblent mais ne sont généralement pas interchangeables, même au sein d'une marque."
+      },
+      {
+        "name": "Forme",
+        "how": "Comparez l'ancienne patte aux photos d'un catalogue de pattes, y compris les trous de vis et la forme des ergots. Si possible, gardez l'ancienne jusqu'à ce que la neuve soit montée."
+      },
+      {
+        "name": "Type d'axe",
+        "how": "Les versions à axe traversant et à blocage rapide d'un même vélo peuvent différer : vérifiez donc laquelle vous avez."
+      },
+      {
+        "name": "Rechange",
+        "how": "Elles sont peu coûteuses et parfois difficiles à trouver : il vaut donc la peine d'en acheter deux."
+      }
+    ],
+    "de": [
+      {
+        "name": "Genaues Modell",
+        "how": "Such nach Marke, Modell und Baujahr deines Fahrrads. Schaltaugen sehen ähnlich aus, sind aber meist nicht austauschbar, selbst innerhalb einer Marke."
+      },
+      {
+        "name": "Form",
+        "how": "Vergleiche das alte Schaltauge mit Fotos aus einem Schaltaugen-Katalog, auch die Schraubenlöcher und die Form der Nasen. Heb das alte möglichst auf, bis das neue passt."
+      },
+      {
+        "name": "Achstyp",
+        "how": "Versionen desselben Fahrrads mit Steckachse und mit Schnellspanner können sich unterscheiden, prüfe also, was du hast."
+      },
+      {
+        "name": "Ersatz",
+        "how": "Sie sind günstig und können schwer zu finden sein, deshalb lohnt es sich, zwei zu kaufen."
+      }
+    ],
+    "es": [
+      {
+        "name": "Modelo exacto",
+        "how": "Busca por la marca, el modelo y el año de tu bici. Las patillas se parecen pero no suelen ser intercambiables, ni siquiera dentro de una misma marca."
+      },
+      {
+        "name": "Forma",
+        "how": "Compara la patilla vieja con las fotos de un catálogo de patillas, incluidos los agujeros de los tornillos y la forma de las pestañas. Si es posible, guarda la vieja hasta que la nueva encaje."
+      },
+      {
+        "name": "Tipo de eje",
+        "how": "Las versiones con eje pasante y con cierre rápido de una misma bici pueden ser distintas, así que comprueba cuál tienes."
+      },
+      {
+        "name": "Repuesto",
+        "how": "Son baratas y pueden ser difíciles de encontrar, así que vale la pena comprar dos."
+      }
+    ]
+  },
+  "shift-cable": {
+    "art": "cable-ends",
+    "en": [
+      {
+        "name": "Shift or brake",
+        "how": "Shift wires are thinner, with a small head. Brake wires have a larger head. They are not interchangeable, and nor is their housing."
+      },
+      {
+        "name": "Head shape",
+        "how": "Most brands use the same shift cable head. Campagnolo uses a different shape, so check this if you have Campagnolo levers."
+      },
+      {
+        "name": "Housing length",
+        "how": "Measure the old pieces, and buy a little extra. Compressionless shift housing is built differently from brake housing."
+      },
+      {
+        "name": "Small parts",
+        "how": "Buy ferrules and end caps too, because they are easily lost."
+      }
+    ],
+    "it": [
+      {
+        "name": "Cambio o freno",
+        "how": "I fili del cambio sono più sottili, con una testina piccola. Quelli dei freni hanno una testina più grande. Non sono intercambiabili, e nemmeno le guaine."
+      },
+      {
+        "name": "Forma della testina",
+        "how": "La maggior parte delle marche usa la stessa testina. Campagnolo ha una forma diversa, quindi controlla se hai comandi Campagnolo."
+      },
+      {
+        "name": "Lunghezza della guaina",
+        "how": "Misura i vecchi pezzi e comprane un po' in più. La guaina del cambio incomprimibile è fatta in modo diverso da quella dei freni."
+      },
+      {
+        "name": "Piccoli pezzi",
+        "how": "Compra anche terminali e puntalini, perché si perdono facilmente."
+      }
+    ],
+    "fr": [
+      {
+        "name": "Dérailleur ou frein",
+        "how": "Les câbles de dérailleur sont plus fins, avec une petite tête. Les câbles de frein ont une tête plus grosse. Ils ne sont pas interchangeables, pas plus que leurs gaines."
+      },
+      {
+        "name": "Forme de la tête",
+        "how": "La plupart des marques utilisent la même tête de câble de dérailleur. Campagnolo utilise une forme différente : vérifiez donc ce point si vous avez des leviers Campagnolo."
+      },
+      {
+        "name": "Longueur de gaine",
+        "how": "Mesurez les anciens morceaux et achetez-en un peu plus. La gaine de dérailleur non compressible n'est pas construite comme la gaine de frein."
+      },
+      {
+        "name": "Petites pièces",
+        "how": "Achetez aussi des embouts de gaine et de câble, car ils se perdent facilement."
+      }
+    ],
+    "de": [
+      {
+        "name": "Schalten oder Bremsen",
+        "how": "Schaltzüge sind dünner und haben einen kleinen Nippel. Bremszüge haben einen größeren Nippel. Sie sind nicht austauschbar, ebenso wenig ihre Außenhüllen."
+      },
+      {
+        "name": "Nippelform",
+        "how": "Die meisten Marken verwenden denselben Schaltzugnippel. Campagnolo hat eine andere Form, prüfe das also, wenn du Campagnolo-Hebel hast."
+      },
+      {
+        "name": "Länge der Außenhülle",
+        "how": "Miss die alten Stücke und kauf etwas mehr. Kompressionsfreie Schaltzughüllen sind anders aufgebaut als Bremszughüllen."
+      },
+      {
+        "name": "Kleinteile",
+        "how": "Kauf auch Endhülsen und Endkappen, denn sie gehen leicht verloren."
+      }
+    ],
+    "es": [
+      {
+        "name": "De cambio o de freno",
+        "how": "Los cables de cambio son más finos, con una cabeza pequeña. Los de freno tienen una cabeza más grande. No son intercambiables, y sus fundas tampoco."
+      },
+      {
+        "name": "Forma de la cabeza",
+        "how": "La mayoría de las marcas usan la misma cabeza de cable de cambio. Campagnolo usa una forma distinta, así que compruébalo si tienes manetas Campagnolo."
+      },
+      {
+        "name": "Longitud de la funda",
+        "how": "Mide los trozos viejos y compra un poco más. La funda de cambio sin compresión está fabricada de otra forma que la funda de freno."
+      },
+      {
+        "name": "Piezas pequeñas",
+        "how": "Compra también casquillos y terminales, porque se pierden con facilidad."
+      }
+    ]
+  },
+  "disc-rotor": {
+    "art": "rotor-diameter",
+    "en": [
+      {
+        "name": "Diameter",
+        "how": "Measure across the disc, or check the number stamped on it, such as 140 or 160 mm. Your frame and fork have a maximum size."
+      },
+      {
+        "name": "Mount type",
+        "how": "Center Lock rotors use a single splined ring, and 6-bolt rotors use six small bolts. Look at your hub. Adapters exist, but they are not always suitable."
+      },
+      {
+        "name": "Thickness",
+        "how": "Check the stamped minimum. Rotor thickness varies by brand, and it must suit your caliper."
+      },
+      {
+        "name": "Pad compatibility",
+        "how": "Some rotors are designed only for resin pads, and it usually says so on the disc."
+      }
+    ],
+    "it": [
+      {
+        "name": "Diametro",
+        "how": "Misura il disco da lato a lato o controlla il numero stampato, per esempio 140 o 160 mm. Telaio e forcella hanno una misura massima."
+      },
+      {
+        "name": "Tipo di attacco",
+        "how": "I dischi Center Lock usano una sola ghiera scanalata, quelli a 6 fori sei piccole viti. Guarda il mozzo. Esistono adattatori, ma non sempre sono adatti."
+      },
+      {
+        "name": "Spessore",
+        "how": "Controlla il minimo stampato. Lo spessore varia da marca a marca e deve essere adatto alla pinza."
+      },
+      {
+        "name": "Compatibilità pastiglie",
+        "how": "Alcuni dischi sono fatti solo per pastiglie in resina e di solito è scritto sul disco."
+      }
+    ],
+    "fr": [
+      {
+        "name": "Diamètre",
+        "how": "Mesurez le disque d'un bord à l'autre, ou lisez le nombre qui y est gravé, par exemple 140 ou 160 mm. Votre cadre et votre fourche ont une taille maximale."
+      },
+      {
+        "name": "Type de fixation",
+        "how": "Les disques Center Lock utilisent une seule bague cannelée, et les disques 6 vis utilisent six petites vis. Regardez votre moyeu. Il existe des adaptateurs, mais ils ne conviennent pas toujours."
+      },
+      {
+        "name": "Épaisseur",
+        "how": "Vérifiez le minimum gravé. L'épaisseur des disques varie selon les marques et doit convenir à votre étrier."
+      },
+      {
+        "name": "Compatibilité des plaquettes",
+        "how": "Certains disques sont conçus uniquement pour les plaquettes résine, et c'est généralement indiqué sur le disque."
+      }
+    ],
+    "de": [
+      {
+        "name": "Durchmesser",
+        "how": "Miss quer über die Scheibe oder lies die eingeprägte Zahl ab, etwa 140 oder 160 mm. Rahmen und Gabel haben eine maximale Größe."
+      },
+      {
+        "name": "Befestigungsart",
+        "how": "Center-Lock-Bremsscheiben haben einen einzelnen Verschlussring mit Verzahnung, 6-Loch-Bremsscheiben sechs kleine Schrauben. Schau dir deine Nabe an. Es gibt Adapter, aber sie eignen sich nicht immer."
+      },
+      {
+        "name": "Dicke",
+        "how": "Prüfe das eingeprägte Mindestmaß. Die Dicke der Bremsscheibe hängt von der Marke ab und muss zu deinem Bremssattel passen."
+      },
+      {
+        "name": "Belagkompatibilität",
+        "how": "Manche Bremsscheiben sind nur für organische Bremsbeläge ausgelegt, und das steht meist auf der Scheibe."
+      }
+    ],
+    "es": [
+      {
+        "name": "Diámetro",
+        "how": "Mide el disco de lado a lado, o mira el número grabado en él, como 140 o 160 mm. Tu cuadro y tu horquilla tienen un tamaño máximo."
+      },
+      {
+        "name": "Tipo de anclaje",
+        "how": "Los discos Center Lock usan un único anillo estriado, y los de 6 tornillos usan seis tornillos pequeños. Mira tu buje. Existen adaptadores, pero no siempre son adecuados."
+      },
+      {
+        "name": "Grosor",
+        "how": "Comprueba el mínimo grabado. El grosor del disco varía según la marca, y debe ser compatible con tu pinza."
+      },
+      {
+        "name": "Compatibilidad con pastillas",
+        "how": "Algunos discos están diseñados solo para pastillas de resina, y normalmente lo indican en el propio disco."
+      }
+    ]
+  },
+  "brake-caliper": {
+    "art": "rotor-diameter",
+    "en": [
+      {
+        "name": "Mount type",
+        "how": "Road bikes usually use flat mount, and mountain bikes use post mount. Look at how the caliper bolts on. Adapters change the mount or allow a larger rotor."
+      },
+      {
+        "name": "Hydraulic or mechanical",
+        "how": "Match it to your lever. Hydraulic calipers generally need a lever from the same brand, with the same fluid."
+      },
+      {
+        "name": "Rotor size",
+        "how": "A caliper must be positioned for your rotor size, which may require an adapter or spacer."
+      }
+    ],
+    "it": [
+      {
+        "name": "Tipo di attacco",
+        "how": "Le bici da strada usano di solito il flat mount e le MTB il post mount. Guarda come è fissata la pinza. Gli adattatori cambiano l'attacco o permettono un disco più grande."
+      },
+      {
+        "name": "Idraulica o meccanica",
+        "how": "Scegli in base alla leva. Le pinze idrauliche richiedono di solito una leva della stessa marca, con lo stesso fluido."
+      },
+      {
+        "name": "Misura del disco",
+        "how": "La pinza deve essere posizionata per il tuo disco, e può servire un adattatore o uno spessore."
+      }
+    ],
+    "fr": [
+      {
+        "name": "Type de fixation",
+        "how": "Les vélos de route utilisent généralement le flat mount, et les VTT le post mount. Regardez comment l'étrier est vissé. Des adaptateurs changent la fixation ou permettent un disque plus grand."
+      },
+      {
+        "name": "Hydraulique ou mécanique",
+        "how": "Choisissez-le selon votre levier. Les étriers hydrauliques demandent généralement un levier de la même marque, avec le même liquide."
+      },
+      {
+        "name": "Taille du disque",
+        "how": "Un étrier doit être positionné selon la taille de votre disque, ce qui peut nécessiter un adaptateur ou une entretoise."
+      }
+    ],
+    "de": [
+      {
+        "name": "Befestigungsart",
+        "how": "Rennräder nutzen meist Flat Mount, Mountainbikes Post Mount. Schau dir an, wie der Bremssattel verschraubt ist. Adapter ändern die Aufnahme oder ermöglichen eine größere Bremsscheibe."
+      },
+      {
+        "name": "Hydraulisch oder mechanisch",
+        "how": "Stimm ihn auf deinen Hebel ab. Hydraulische Bremssättel brauchen meist einen Hebel derselben Marke mit derselben Flüssigkeit."
+      },
+      {
+        "name": "Scheibengröße",
+        "how": "Ein Bremssattel muss passend zu deiner Scheibengröße sitzen, dafür ist eventuell ein Adapter oder eine Distanzscheibe nötig."
+      }
+    ],
+    "es": [
+      {
+        "name": "Tipo de anclaje",
+        "how": "Las bicis de carretera suelen usar flat mount, y las de montaña, post mount. Mira cómo se atornilla la pinza. Los adaptadores cambian el anclaje o permiten un disco más grande."
+      },
+      {
+        "name": "Hidráulica o mecánica",
+        "how": "Elígela según tu maneta. Las pinzas hidráulicas suelen necesitar una maneta de la misma marca, con el mismo líquido."
+      },
+      {
+        "name": "Tamaño del disco",
+        "how": "La pinza debe quedar colocada para tu tamaño de disco, lo que puede requerir un adaptador o un espaciador."
+      }
+    ]
+  },
+  "brake-pads": {
+    "art": "pad-shape",
+    "en": [
+      {
+        "name": "Exact shape",
+        "how": "Each caliper has its own shape. Find your caliper's brand and model, then look for pads listed for it. Also compare with the old ones."
+      },
+      {
+        "name": "Compound",
+        "how": "Resin or organic pads are quiet and bite well. Metallic or sintered pads last longer and handle wet and heat better. Check that your rotor allows the type you choose."
+      },
+      {
+        "name": "In the box",
+        "how": "Check that the spring and retaining clip are included, as they are easy to lose."
+      }
+    ],
+    "it": [
+      {
+        "name": "Forma esatta",
+        "how": "Ogni pinza ha la sua forma. Cerca marca e modello della pinza e poi le pastiglie indicate per quella. Confrontale anche con le vecchie."
+      },
+      {
+        "name": "Mescola",
+        "how": "Le pastiglie in resina o organiche sono silenziose e mordono bene. Quelle metalliche o sinterizzate durano di più e reggono meglio bagnato e calore. Verifica che il disco ammetta il tipo scelto."
+      },
+      {
+        "name": "Nella confezione",
+        "how": "Controlla che ci siano molletta e copiglia, perché si perdono facilmente."
+      }
+    ],
+    "fr": [
+      {
+        "name": "Forme exacte",
+        "how": "Chaque étrier a sa propre forme. Repérez la marque et le modèle de votre étrier, puis cherchez les plaquettes indiquées pour lui. Comparez aussi avec les anciennes."
+      },
+      {
+        "name": "Composition",
+        "how": "Les plaquettes résine ou organiques sont silencieuses et mordantes. Les plaquettes métalliques ou frittées durent plus longtemps et supportent mieux l'humidité et la chaleur. Vérifiez que votre disque accepte le type choisi."
+      },
+      {
+        "name": "Contenu de la boîte",
+        "how": "Vérifiez que le ressort et le clip de maintien sont inclus, car ils se perdent facilement."
+      }
+    ],
+    "de": [
+      {
+        "name": "Genaue Form",
+        "how": "Jeder Bremssattel hat seine eigene Form. Finde Marke und Modell deines Bremssattels heraus und such dann nach Belägen, die dafür gelistet sind. Vergleiche auch mit den alten."
+      },
+      {
+        "name": "Belagmischung",
+        "how": "Organische Beläge sind leise und greifen gut. Metallische oder gesinterte Beläge halten länger und kommen mit Nässe und Hitze besser zurecht. Prüfe, ob deine Bremsscheibe die gewählte Art erlaubt."
+      },
+      {
+        "name": "Lieferumfang",
+        "how": "Prüfe, ob Feder und Sicherungsklammer dabei sind, denn sie gehen leicht verloren."
+      }
+    ],
+    "es": [
+      {
+        "name": "Forma exacta",
+        "how": "Cada pinza tiene su propia forma. Averigua la marca y el modelo de tu pinza y busca pastillas indicadas para ella. Compáralas también con las viejas."
+      },
+      {
+        "name": "Compuesto",
+        "how": "Las pastillas de resina u orgánicas son silenciosas y muerden bien. Las metálicas o sinterizadas duran más y soportan mejor la humedad y el calor. Comprueba que tu disco admite el tipo que elijas."
+      },
+      {
+        "name": "Qué trae la caja",
+        "how": "Comprueba que se incluyen el muelle y el clip de retención, porque son fáciles de perder."
+      }
+    ]
+  },
+  "brake-line": {
+    "en": [
+      {
+        "name": "Hose or cable",
+        "how": "Hydraulic brakes use a hose, which must suit your brand. Mechanical brakes use a cable and housing."
+      },
+      {
+        "name": "Fittings and fluid",
+        "how": "For hydraulic brakes, check the fittings for your lever and caliper, and use the specified fluid. A hose change also requires a bleed."
+      },
+      {
+        "name": "Length",
+        "how": "Measure the old one and keep the same route, with a little extra for turning the handlebar."
+      }
+    ],
+    "it": [
+      {
+        "name": "Tubo o cavo",
+        "how": "I freni idraulici usano un tubo adatto alla marca. Quelli meccanici usano cavo e guaina."
+      },
+      {
+        "name": "Raccordi e fluido",
+        "how": "Per gli idraulici controlla i raccordi di leva e pinza e usa il fluido indicato. Sostituire il tubo richiede anche uno spurgo."
+      },
+      {
+        "name": "Lunghezza",
+        "how": "Misura il vecchio e mantieni lo stesso percorso, con un po' di margine per girare il manubrio."
+      }
+    ],
+    "fr": [
+      {
+        "name": "Durite ou câble",
+        "how": "Les freins hydrauliques utilisent une durite, qui doit convenir à votre marque. Les freins mécaniques utilisent un câble et une gaine."
+      },
+      {
+        "name": "Raccords et liquide",
+        "how": "Pour les freins hydrauliques, vérifiez les raccords de votre levier et de votre étrier, et utilisez le liquide indiqué. Un changement de durite nécessite aussi une purge."
+      },
+      {
+        "name": "Longueur",
+        "how": "Mesurez l'ancienne et gardez le même cheminement, avec un peu de marge pour tourner le guidon."
+      }
+    ],
+    "de": [
+      {
+        "name": "Leitung oder Zug",
+        "how": "Hydraulische Bremsen haben eine Bremsleitung, die zu deiner Marke passen muss. Mechanische Bremsen haben einen Zug und eine Außenhülle."
+      },
+      {
+        "name": "Anschlüsse und Flüssigkeit",
+        "how": "Prüfe bei hydraulischen Bremsen die Anschlüsse für Hebel und Bremssattel und nimm die vorgeschriebene Flüssigkeit. Nach einem Leitungswechsel musst du auch entlüften."
+      },
+      {
+        "name": "Länge",
+        "how": "Miss die alte und behalte den Verlauf bei, mit etwas Reserve für das Drehen des Lenkers."
+      }
+    ],
+    "es": [
+      {
+        "name": "Latiguillo o cable",
+        "how": "Los frenos hidráulicos usan un latiguillo, que debe ser adecuado para tu marca. Los frenos mecánicos usan cable y funda."
+      },
+      {
+        "name": "Racores y líquido",
+        "how": "En frenos hidráulicos, comprueba los racores para tu maneta y tu pinza, y usa el líquido especificado. Cambiar el latiguillo también obliga a purgar."
+      },
+      {
+        "name": "Longitud",
+        "how": "Mide el viejo y mantén el mismo recorrido, con un poco de margen para girar el manillar."
+      }
+    ]
+  },
+  "tire": {
+    "art": "tire-sidewall",
+    "en": [
+      {
+        "name": "Size",
+        "how": "Printed on the sidewall, in two forms. The ISO size, such as 28-622, is the most reliable: 28 mm wide on a 622 mm rim. The same rim is commonly called 700c."
+      },
+      {
+        "name": "Width that fits",
+        "how": "Measure the room in your frame and fork, not just the width of your old tire. Your rim's width also limits the choice."
+      },
+      {
+        "name": "Tube or tubeless",
+        "how": "Check whether you have an inner tube or a tubeless setup. For tubeless, both the tire and the rim must be tubeless-ready, usually marked TLR, TL or UST. Also check the maximum pressure on your rim, as hookless rims have lower limits."
+      },
+      {
+        "name": "Use",
+        "how": "Slick tires are fast on roads, while knobby ones grip on trails. Puncture protection adds some weight, but many riders find it worthwhile."
+      }
+    ],
+    "it": [
+      {
+        "name": "Misura",
+        "how": "È stampata sul fianco in due forme. Quella ISO, come 28-622, è la più affidabile: largo 28 mm su un cerchio da 622 mm. Lo stesso cerchio è comunemente detto 700c."
+      },
+      {
+        "name": "Larghezza adatta",
+        "how": "Misura lo spazio in telaio e forcella, non solo la larghezza del vecchio copertone. Anche la larghezza del cerchio limita la scelta."
+      },
+      {
+        "name": "Camera d'aria o tubeless",
+        "how": "Controlla se hai la camera d'aria o un sistema tubeless. Per il tubeless sia il copertone sia il cerchio devono essere tubeless-ready, di solito marcati TLR, TL o UST. Controlla anche la pressione massima del cerchio, perché i cerchi hookless hanno limiti più bassi."
+      },
+      {
+        "name": "Uso",
+        "how": "I copertoni lisci sono veloci su strada, quelli tassellati fanno presa sui sentieri. La protezione antiforatura pesa un po' di più, ma per molti ne vale la pena."
+      }
+    ],
+    "fr": [
+      {
+        "name": "Taille",
+        "how": "Imprimée sur le flanc, sous deux formes. La taille ISO, par exemple 28-622, est la plus fiable : 28 mm de large sur une jante de 622 mm. Cette même jante est couramment appelée 700c."
+      },
+      {
+        "name": "Largeur compatible",
+        "how": "Mesurez la place disponible dans votre cadre et votre fourche, pas seulement la largeur de votre ancien pneu. La largeur de votre jante limite aussi le choix."
+      },
+      {
+        "name": "Chambre à air ou tubeless",
+        "how": "Vérifiez si vous avez une chambre à air ou un montage tubeless. En tubeless, le pneu et la jante doivent tous deux être compatibles tubeless, généralement marqués TLR, TL ou UST. Vérifiez aussi la pression maximale de votre jante, car les jantes hookless ont des limites plus basses."
+      },
+      {
+        "name": "Usage",
+        "how": "Les pneus slicks sont rapides sur route, tandis que les pneus à crampons accrochent sur les sentiers. La protection anti-crevaison ajoute un peu de poids, mais beaucoup de cyclistes estiment qu'elle en vaut la peine."
+      }
+    ],
+    "de": [
+      {
+        "name": "Größe",
+        "how": "Steht auf der Reifenflanke, in zwei Formen. Die ISO-Größe, etwa 28-622, ist am zuverlässigsten: 28 mm breit auf einer 622-mm-Felge. Dieselbe Felge wird häufig als 700c bezeichnet."
+      },
+      {
+        "name": "Passende Breite",
+        "how": "Miss den Platz in Rahmen und Gabel, nicht nur die Breite deines alten Reifens. Auch die Felgenbreite schränkt die Auswahl ein."
+      },
+      {
+        "name": "Schlauch oder Tubeless",
+        "how": "Prüfe, ob du einen Schlauch oder ein Tubeless-System hast. Für Tubeless müssen Reifen und Felge beide tubeless-tauglich sein, meist mit TLR, TL oder UST gekennzeichnet. Prüfe auch den Höchstdruck deiner Felge, denn Hookless-Felgen haben niedrigere Grenzen."
+      },
+      {
+        "name": "Einsatzzweck",
+        "how": "Slicks sind auf der Straße schnell, Stollenreifen haben auf Trails Grip. Pannenschutz bringt etwas Gewicht mit, aber viele finden ihn lohnenswert."
+      }
+    ],
+    "es": [
+      {
+        "name": "Tamaño",
+        "how": "Impreso en el flanco, de dos formas. El tamaño ISO, como 28-622, es el más fiable: 28 mm de ancho en una llanta de 622 mm. Esa misma llanta se suele llamar 700c."
+      },
+      {
+        "name": "Ancho que cabe",
+        "how": "Mide el espacio en tu cuadro y tu horquilla, no solo el ancho de tu cubierta vieja. El ancho de tu llanta también limita la elección."
+      },
+      {
+        "name": "Con cámara o tubeless",
+        "how": "Comprueba si tienes cámara o un montaje tubeless. Para tubeless, tanto la cubierta como la llanta deben ser tubeless-ready, normalmente con la marca TLR, TL o UST. Comprueba también la presión máxima de tu llanta, porque las llantas hookless tienen límites más bajos."
+      },
+      {
+        "name": "Uso",
+        "how": "Las cubiertas lisas son rápidas en carretera, y las de tacos agarran en senderos. La protección antipinchazos añade algo de peso, pero a muchos ciclistas les compensa."
+      }
+    ]
+  },
+  "inner-tube": {
+    "art": "valve-length",
+    "en": [
+      {
+        "name": "Tire size",
+        "how": "Read it from your tire. Tubes cover a range, such as 700x25-32c, so check that your tire falls inside it."
+      },
+      {
+        "name": "Valve type",
+        "how": "Presta is thin with a small top nut, Schrader is wider as on a car, and Dunlop is common on city bikes. The rim hole must suit it."
+      },
+      {
+        "name": "Valve length",
+        "how": "Measure your rim's depth. The valve needs to stick out about 1 to 2 cm beyond it: deep rims need longer valves."
+      }
+    ],
+    "it": [
+      {
+        "name": "Misura del copertone",
+        "how": "Leggila sul copertone. Le camere coprono un intervallo, per esempio 700x25-32c, quindi controlla che il copertone rientri."
+      },
+      {
+        "name": "Tipo di valvola",
+        "how": "La Presta è sottile con un piccolo dado in cima, la Schrader è più larga come sulle auto e la Dunlop è diffusa sulle bici da città. Il foro del cerchio deve corrispondere."
+      },
+      {
+        "name": "Lunghezza della valvola",
+        "how": "Misura l'altezza del cerchio. La valvola deve sporgere di circa 1-2 cm: i cerchi alti richiedono valvole più lunghe."
+      }
+    ],
+    "fr": [
+      {
+        "name": "Taille du pneu",
+        "how": "Lisez-la sur votre pneu. Les chambres à air couvrent une plage, par exemple 700x25-32c : vérifiez que votre pneu s'y trouve."
+      },
+      {
+        "name": "Type de valve",
+        "how": "La Presta est fine avec un petit écrou en haut, la Schrader est plus large comme sur une voiture et la Dunlop est courante sur les vélos de ville. Le trou de jante doit convenir."
+      },
+      {
+        "name": "Longueur de valve",
+        "how": "Mesurez la hauteur de votre jante. La valve doit dépasser d'environ 1 à 2 cm : les jantes hautes demandent des valves plus longues."
+      }
+    ],
+    "de": [
+      {
+        "name": "Reifengröße",
+        "how": "Lies sie von deinem Reifen ab. Schläuche decken einen Bereich ab, etwa 700x25-32c, prüfe also, ob dein Reifen in diesen Bereich fällt."
+      },
+      {
+        "name": "Ventiltyp",
+        "how": "Presta ist dünn mit kleiner Mutter oben, Schrader breiter wie beim Auto und Dunlop an Stadträdern verbreitet. Das Felgenloch muss dazu passen."
+      },
+      {
+        "name": "Ventillänge",
+        "how": "Miss die Höhe deiner Felge. Das Ventil muss etwa 1 bis 2 cm darüber hinausragen: Hohe Felgen brauchen längere Ventile."
+      }
+    ],
+    "es": [
+      {
+        "name": "Tamaño de cubierta",
+        "how": "Léelo en tu cubierta. Las cámaras cubren un rango, como 700x25-32c, así que comprueba que tu cubierta entra en él."
+      },
+      {
+        "name": "Tipo de válvula",
+        "how": "La Presta es fina con una tuerquita arriba, la Schrader más ancha como en los coches y la Dunlop habitual en bicis de ciudad. El agujero de la llanta debe coincidir."
+      },
+      {
+        "name": "Longitud de la válvula",
+        "how": "Mide la altura de tu llanta. La válvula debe sobresalir de 1 a 2 cm: las llantas altas necesitan válvulas más largas."
+      }
+    ]
+  },
+  "rim": {
+    "art": "tire-sidewall",
+    "en": [
+      {
+        "name": "Wheel size",
+        "how": "Common sizes are 622 mm (700c or 29\"), 584 mm (650b or 27.5\") and 559 mm (26\"). It is often printed on the rim or tire sidewall."
+      },
+      {
+        "name": "Spoke holes",
+        "how": "Count them, as 24, 28 and 32 are common. The rim must match your hub, and usually needs new spokes too."
+      },
+      {
+        "name": "Brake type",
+        "how": "Rim-brake rims have a dedicated braking surface (usually machined on alloy rims). Disc-only rims do not, so check this."
+      },
+      {
+        "name": "Tubeless and width",
+        "how": "Check whether it is tubeless-ready and whether the internal width suits your tire. A wheel shop can often advise."
+      }
+    ],
+    "it": [
+      {
+        "name": "Misura della ruota",
+        "how": "Le misure comuni sono 622 mm (700c o 29\"), 584 mm (650b o 27,5\") e 559 mm (26\"). Spesso è stampata sul cerchio o sul fianco del copertone."
+      },
+      {
+        "name": "Fori per i raggi",
+        "how": "Contali: 24, 28 e 32 sono comuni. Il cerchio deve corrispondere al mozzo e di solito servono anche raggi nuovi."
+      },
+      {
+        "name": "Tipo di freno",
+        "how": "I cerchi per freni sul cerchio hanno una pista frenante dedicata (di solito lavorata su quelli in alluminio). Quelli solo per disco non l'hanno, quindi controlla."
+      },
+      {
+        "name": "Tubeless e larghezza",
+        "how": "Controlla se è tubeless-ready e se la larghezza interna è adatta al copertone. Spesso un negozio di ruote può consigliarti."
+      }
+    ],
+    "fr": [
+      {
+        "name": "Taille de roue",
+        "how": "Les tailles courantes sont 622 mm (700c ou 29\"), 584 mm (650b ou 27,5\") et 559 mm (26\"). Elle est souvent imprimée sur la jante ou le flanc du pneu."
+      },
+      {
+        "name": "Trous de rayons",
+        "how": "Comptez-les : 24, 28 et 32 sont courants. La jante doit correspondre à votre moyeu, et demande généralement aussi des rayons neufs."
+      },
+      {
+        "name": "Type de frein",
+        "how": "Les jantes pour freins sur jante ont une piste de freinage dédiée (en général usinée sur l'alu). Les jantes disque seules n'en ont pas : vérifiez."
+      },
+      {
+        "name": "Tubeless et largeur",
+        "how": "Vérifiez si elle est compatible tubeless et si sa largeur interne convient à votre pneu. Un atelier spécialisé dans les roues peut souvent vous conseiller."
+      }
+    ],
+    "de": [
+      {
+        "name": "Laufradgröße",
+        "how": "Gängige Größen sind 622 mm (700c oder 29\"), 584 mm (650b oder 27,5\") und 559 mm (26\"). Sie steht oft auf der Felge oder der Reifenflanke."
+      },
+      {
+        "name": "Speichenlöcher",
+        "how": "Zähl sie, üblich sind 24, 28 und 32. Die Felge muss zu deiner Nabe passen und braucht meist auch neue Speichen."
+      },
+      {
+        "name": "Bremsart",
+        "how": "Felgen für Felgenbremsen haben eine eigene Bremsflanke (bei Alufelgen meist abgedreht). Reine Scheibenbremsfelgen nicht, prüfe das also."
+      },
+      {
+        "name": "Tubeless und Breite",
+        "how": "Prüfe, ob sie tubeless-tauglich ist und ob die Innenbreite zu deinem Reifen passt. Eine Laufradwerkstatt kann oft beraten."
+      }
+    ],
+    "es": [
+      {
+        "name": "Tamaño de rueda",
+        "how": "Las medidas habituales son 622 mm (700c o 29\"), 584 mm (650b o 27,5\") y 559 mm (26\"). Suele venir impresa en la llanta o en el flanco de la cubierta."
+      },
+      {
+        "name": "Agujeros de radios",
+        "how": "Cuéntalos: 24, 28 y 32 son habituales. La llanta debe coincidir con tu buje y normalmente también necesita radios nuevos."
+      },
+      {
+        "name": "Tipo de freno",
+        "how": "Las llantas para freno de llanta tienen una pista de frenado dedicada (normalmente mecanizada en aluminio). Las de solo disco no, así que compruébalo."
+      },
+      {
+        "name": "Tubeless y ancho",
+        "how": "Comprueba si es tubeless-ready y si el ancho interior es adecuado para tu cubierta. Un taller especializado en ruedas suele poder aconsejarte."
+      }
+    ]
+  },
+  "spokes": {
+    "art": "spoke-length",
+    "en": [
+      {
+        "name": "Length",
+        "how": "Measure from the inside of the bend to the end of the thread, to the millimeter. Front and rear, and left and right, may differ. Take an old one along if you can."
+      },
+      {
+        "name": "Type",
+        "how": "Note whether it is straight-pull or J-bend, its thickness, and whether it is round or bladed."
+      },
+      {
+        "name": "Nipples",
+        "how": "Check their size, and buy a few spares in the right color and material."
+      }
+    ],
+    "it": [
+      {
+        "name": "Lunghezza",
+        "how": "Misura dall'interno della curva alla fine del filetto, al millimetro. Davanti e dietro, destra e sinistra possono essere diversi. Se puoi, porta con te un raggio vecchio."
+      },
+      {
+        "name": "Tipo",
+        "how": "Annota se è a testa dritta o con curva a J, lo spessore e se è tondo o a lama."
+      },
+      {
+        "name": "Nippli",
+        "how": "Controlla la misura e comprane qualcuno in più, del colore e del materiale giusti."
+      }
+    ],
+    "fr": [
+      {
+        "name": "Longueur",
+        "how": "Mesurez de l'intérieur du coude à l'extrémité du filetage, au millimètre près. L'avant et l'arrière, la gauche et la droite peuvent différer. Emportez un ancien rayon si vous le pouvez."
+      },
+      {
+        "name": "Type",
+        "how": "Notez s'il est droit ou à tête coudée, son épaisseur, et s'il est rond ou plat."
+      },
+      {
+        "name": "Écrous",
+        "how": "Vérifiez leur taille, et achetez-en quelques-uns de rechange dans la bonne couleur et le bon matériau."
+      }
+    ],
+    "de": [
+      {
+        "name": "Länge",
+        "how": "Miss millimetergenau von der Innenseite des Bogens bis zum Gewindeende. Vorn und hinten sowie links und rechts können sich unterscheiden. Nimm wenn möglich eine alte Speiche mit."
+      },
+      {
+        "name": "Art",
+        "how": "Notiere, ob es eine Straightpull- oder J-Bogen-Speiche ist, ihre Dicke und ob sie rund oder flach ist."
+      },
+      {
+        "name": "Speichennippel",
+        "how": "Prüfe ihre Größe und kauf ein paar Ersatznippel in der richtigen Farbe und aus dem richtigen Material."
+      }
+    ],
+    "es": [
+      {
+        "name": "Longitud",
+        "how": "Mide desde el interior del codo hasta el final de la rosca, al milímetro. Los delanteros y los traseros, y los izquierdos y los derechos, pueden ser distintos. Si puedes, lleva uno viejo contigo."
+      },
+      {
+        "name": "Tipo",
+        "how": "Fíjate en si es de tracción directa o de codo, en su grosor y en si es redondo o plano."
+      },
+      {
+        "name": "Cabecillas",
+        "how": "Comprueba su tamaño y compra unas cuantas de repuesto del color y el material adecuados."
+      }
+    ]
+  },
+  "hub": {
+    "art": "hub-spacing",
+    "en": [
+      {
+        "name": "Axle standard",
+        "how": "Measure the width between the dropouts: commonly 100 or 110 mm (Boost) at the front, and 130, 135, 142 or 148 mm (Boost) at the rear. Also check whether it uses a quick release, axle nuts or a thru-axle."
+      },
+      {
+        "name": "Spoke holes",
+        "how": "Count them, since the hub must match your rim."
+      },
+      {
+        "name": "Rotor mount",
+        "how": "Check whether it is Center Lock, 6-bolt, or none for rim brakes."
+      },
+      {
+        "name": "Freehub",
+        "how": "For a rear hub, check the freehub type, which must fit your cassette."
+      }
+    ],
+    "it": [
+      {
+        "name": "Standard dell'asse",
+        "how": "Misura la larghezza tra i forcellini: spesso 100 o 110 mm (Boost) davanti e 130, 135, 142 o 148 mm (Boost) dietro. Controlla anche se usa sgancio rapido, dadi o perno passante."
+      },
+      {
+        "name": "Fori per i raggi",
+        "how": "Contali, perché il mozzo deve corrispondere al cerchio."
+      },
+      {
+        "name": "Attacco del disco",
+        "how": "Controlla se è Center Lock, a 6 fori o assente per i freni sul cerchio."
+      },
+      {
+        "name": "Corpetto",
+        "how": "Per un mozzo posteriore controlla il tipo di corpetto, che deve adattarsi al pacco pignoni."
+      }
+    ],
+    "fr": [
+      {
+        "name": "Standard d'axe",
+        "how": "Mesurez la largeur entre les pattes : souvent 100 ou 110 mm (Boost) à l'avant, et 130, 135, 142 ou 148 mm (Boost) à l'arrière. Vérifiez aussi s'il s'agit d'un blocage rapide, d'écrous ou d'un axe traversant."
+      },
+      {
+        "name": "Trous de rayons",
+        "how": "Comptez-les, car le moyeu doit correspondre à votre jante."
+      },
+      {
+        "name": "Fixation du disque",
+        "how": "Vérifiez s'il s'agit de Center Lock, de 6 vis, ou d'aucune pour les freins sur jante."
+      },
+      {
+        "name": "Corps de roue libre",
+        "how": "Pour un moyeu arrière, vérifiez le type de corps de roue libre, qui doit aller avec votre cassette."
+      }
+    ],
+    "de": [
+      {
+        "name": "Achsstandard",
+        "how": "Miss die Einbaubreite zwischen den Ausfallenden: meist 100 oder 110 mm (Boost) vorn und 130, 135, 142 oder 148 mm (Boost) hinten. Prüfe auch, ob Schnellspanner, Achsmuttern oder Steckachse verbaut sind."
+      },
+      {
+        "name": "Speichenlöcher",
+        "how": "Zähl sie, denn die Nabe muss zu deiner Felge passen."
+      },
+      {
+        "name": "Scheibenaufnahme",
+        "how": "Prüfe, ob sie Center Lock oder 6-Loch hat oder bei Felgenbremsen gar keine."
+      },
+      {
+        "name": "Freilaufkörper",
+        "how": "Prüfe bei einer Hinterradnabe den Freilauftyp, der zu deiner Kassette passen muss."
+      }
+    ],
+    "es": [
+      {
+        "name": "Estándar de eje",
+        "how": "Mide el ancho entre las punteras: suele ser 100 o 110 mm (Boost) delante y 130, 135, 142 o 148 mm (Boost) detrás. Comprueba también si usa cierre rápido, tuercas o eje pasante."
+      },
+      {
+        "name": "Agujeros de radios",
+        "how": "Cuéntalos, porque el buje debe coincidir con tu llanta."
+      },
+      {
+        "name": "Anclaje del disco",
+        "how": "Comprueba si es Center Lock, de 6 tornillos o ninguno, para frenos de llanta."
+      },
+      {
+        "name": "Núcleo",
+        "how": "En un buje trasero, comprueba el tipo de núcleo, que debe ser compatible con tu cassette."
+      }
+    ]
+  },
+  "suspension-fork": {
+    "art": "steerer-size",
+    "en": [
+      {
+        "name": "Wheel size and travel",
+        "how": "Check the size, such as 29\", and the frame's recommended travel. Going much beyond it can affect handling and may void the frame's warranty."
+      },
+      {
+        "name": "Steerer",
+        "how": "Usually tapered. Check your head tube, and measure the old steerer length."
+      },
+      {
+        "name": "Axle",
+        "how": "Often 15x110 mm Boost or 15x100 mm thru-axle. It must match your front hub."
+      },
+      {
+        "name": "Brake",
+        "how": "Check the mount and maximum rotor size."
+      }
+    ],
+    "it": [
+      {
+        "name": "Misura ruota ed escursione",
+        "how": "Controlla la misura, per esempio 29\", e l'escursione consigliata per il telaio. Superarla di molto può influire sulla guida e invalidare la garanzia del telaio."
+      },
+      {
+        "name": "Cannotto",
+        "how": "Di solito è conico. Controlla il tubo sterzo e misura la lunghezza del vecchio cannotto."
+      },
+      {
+        "name": "Asse",
+        "how": "Spesso un perno passante da 15x110 mm Boost o 15x100 mm. Deve corrispondere al mozzo anteriore."
+      },
+      {
+        "name": "Freno",
+        "how": "Controlla l'attacco e il diametro massimo del disco."
+      }
+    ],
+    "fr": [
+      {
+        "name": "Taille de roue et débattement",
+        "how": "Vérifiez la taille, par exemple 29\", et le débattement recommandé pour le cadre. Le dépasser nettement peut modifier le comportement du vélo et annuler la garantie du cadre."
+      },
+      {
+        "name": "Pivot",
+        "how": "Généralement conique. Vérifiez votre tube de direction, et mesurez la longueur de l'ancien pivot."
+      },
+      {
+        "name": "Axe",
+        "how": "Souvent un axe traversant 15x110 mm Boost ou 15x100 mm. Il doit correspondre à votre moyeu avant."
+      },
+      {
+        "name": "Frein",
+        "how": "Vérifiez la fixation et la taille maximale du disque."
+      }
+    ],
+    "de": [
+      {
+        "name": "Laufradgröße und Federweg",
+        "how": "Prüfe die Größe, etwa 29\", und den für den Rahmen empfohlenen Federweg. Gehst du deutlich darüber hinaus, kann das das Fahrverhalten beeinflussen und die Rahmengarantie erlöschen lassen."
+      },
+      {
+        "name": "Gabelschaft",
+        "how": "Meist konisch. Prüfe dein Steuerrohr und miss die Länge des alten Gabelschafts."
+      },
+      {
+        "name": "Achse",
+        "how": "Oft eine 15x110-mm-Boost- oder 15x100-mm-Steckachse. Sie muss zu deiner Vorderradnabe passen."
+      },
+      {
+        "name": "Bremse",
+        "how": "Prüfe die Aufnahme und die maximale Bremsscheibengröße."
+      }
+    ],
+    "es": [
+      {
+        "name": "Tamaño de rueda y recorrido",
+        "how": "Comprueba el tamaño, como 29\", y el recorrido recomendado para el cuadro. Superarlo con creces puede afectar al manejo y anular la garantía del cuadro."
+      },
+      {
+        "name": "Caña",
+        "how": "Suele ser cónica. Comprueba el tubo de dirección y mide la longitud de la caña vieja."
+      },
+      {
+        "name": "Eje",
+        "how": "A menudo, eje pasante de 15x110 mm Boost o de 15x100 mm. Debe coincidir con tu buje delantero."
+      },
+      {
+        "name": "Freno",
+        "how": "Comprueba el anclaje y el tamaño máximo de disco."
+      }
+    ]
+  },
+  "rear-shock": {
+    "art": "shock-eye",
+    "en": [
+      {
+        "name": "Eye-to-eye and stroke",
+        "how": "These two numbers define a shock, such as 210x55 mm. They are printed on the shock or in your frame's specifications. Measure between the centers of the mount bolts for the first."
+      },
+      {
+        "name": "Mount type",
+        "how": "Standard and trunnion mounts are different, so check your frame."
+      },
+      {
+        "name": "Hardware",
+        "how": "Mounting hardware has its own sizes, and is often sold separately."
+      }
+    ],
+    "it": [
+      {
+        "name": "Interasse e corsa",
+        "how": "Questi due numeri definiscono un ammortizzatore, per esempio 210x55 mm. Sono stampati sull'ammortizzatore o nella scheda del telaio. Per il primo, misura tra i centri delle viti di fissaggio."
+      },
+      {
+        "name": "Tipo di attacco",
+        "how": "Gli attacchi standard e trunnion sono diversi, quindi controlla il telaio."
+      },
+      {
+        "name": "Minuteria",
+        "how": "La minuteria di montaggio ha misure proprie e spesso si vende a parte."
+      }
+    ],
+    "fr": [
+      {
+        "name": "Entraxe et course",
+        "how": "Ces deux nombres définissent un amortisseur, par exemple 210x55 mm. Ils sont imprimés sur l'amortisseur ou figurent dans les caractéristiques de votre cadre. Pour le premier, mesurez entre les centres des vis de fixation."
+      },
+      {
+        "name": "Type de fixation",
+        "how": "Les fixations standard et trunnion sont différentes : vérifiez donc votre cadre."
+      },
+      {
+        "name": "Entretoises et visserie",
+        "how": "Les entretoises et la visserie de fixation ont leurs propres dimensions, et sont souvent vendues séparément."
+      }
+    ],
+    "de": [
+      {
+        "name": "Einbaulänge und Hub",
+        "how": "Diese beiden Zahlen definieren einen Dämpfer, etwa 210x55 mm. Sie stehen auf dem Dämpfer oder in den technischen Daten deines Rahmens. Für die erste misst du zwischen den Mitten der Befestigungsschrauben."
+      },
+      {
+        "name": "Befestigungsart",
+        "how": "Standard- und Trunnion-Aufnahmen unterscheiden sich, prüfe also deinen Rahmen."
+      },
+      {
+        "name": "Montageteile",
+        "how": "Die Montageteile haben eigene Größen und werden oft separat verkauft."
+      }
+    ],
+    "es": [
+      {
+        "name": "Distancia entre ojos y carrera",
+        "how": "Estos dos números definen un amortiguador, como 210x55 mm. Van impresos en el amortiguador o en las especificaciones de tu cuadro. Para el primero, mide entre los centros de los tornillos de anclaje."
+      },
+      {
+        "name": "Tipo de anclaje",
+        "how": "Los anclajes estándar y trunnion son diferentes, así que comprueba tu cuadro."
+      },
+      {
+        "name": "Casquillos y tornillería",
+        "how": "Los casquillos y la tornillería de anclaje tienen sus propias medidas y a menudo se venden por separado."
+      }
+    ]
+  },
+  "dropper-post": {
+    "art": "seatpost-diameter",
+    "en": [
+      {
+        "name": "Diameter",
+        "how": "Must match your seat tube exactly, often 30.9 or 31.6 mm. It may be stamped on the old post."
+      },
+      {
+        "name": "Insertion and drop",
+        "how": "Measure how far a post can go into your frame, then your saddle height. The longest drop that fits is generally the best."
+      },
+      {
+        "name": "Routing",
+        "how": "Internal routing passes inside the frame, and external goes outside. Check what your frame has."
+      },
+      {
+        "name": "Lever",
+        "how": "Check whether the lever is included, and whether it is cable or hydraulic."
+      }
+    ],
+    "it": [
+      {
+        "name": "Diametro",
+        "how": "Deve corrispondere esattamente al tubo sella, spesso 30,9 o 31,6 mm. Può essere stampato sul vecchio reggisella."
+      },
+      {
+        "name": "Inserimento ed escursione",
+        "how": "Misura quanto può entrare nel telaio, poi l'altezza della sella. In genere conviene l'escursione più lunga che ci sta."
+      },
+      {
+        "name": "Passaggio cavo",
+        "how": "Il passaggio interno corre dentro il telaio, quello esterno fuori. Controlla quale ha il tuo telaio."
+      },
+      {
+        "name": "Comando",
+        "how": "Controlla se il comando è incluso e se è a cavo o idraulico."
+      }
+    ],
+    "fr": [
+      {
+        "name": "Diamètre",
+        "how": "Doit correspondre exactement à votre tube de selle, souvent 30,9 ou 31,6 mm. Il peut être gravé sur l'ancienne tige."
+      },
+      {
+        "name": "Insertion et débattement",
+        "how": "Mesurez la profondeur à laquelle une tige peut entrer dans votre cadre, puis votre hauteur de selle. Le plus grand débattement compatible est généralement le meilleur."
+      },
+      {
+        "name": "Passage",
+        "how": "Le passage interne se fait dans le cadre, et le passage externe à l'extérieur. Vérifiez ce que permet votre cadre."
+      },
+      {
+        "name": "Commande",
+        "how": "Vérifiez si la commande est incluse, et si elle est à câble ou hydraulique."
+      }
+    ],
+    "de": [
+      {
+        "name": "Durchmesser",
+        "how": "Muss genau zu deinem Sitzrohr passen, oft 30,9 oder 31,6 mm. Er ist eventuell auf der alten Stütze eingeprägt."
+      },
+      {
+        "name": "Einstecktiefe und Hub",
+        "how": "Miss, wie weit eine Stütze in deinen Rahmen passt, und dann deine Sattelhöhe. Der längste Hub, der passt, ist meist der beste."
+      },
+      {
+        "name": "Zugverlegung",
+        "how": "Bei interner Verlegung läuft der Zug im Rahmen, bei externer außen daran. Prüfe, was dein Rahmen hat."
+      },
+      {
+        "name": "Hebel",
+        "how": "Prüfe, ob der Hebel dabei ist und ob er mit Zug oder hydraulisch arbeitet."
+      }
+    ],
+    "es": [
+      {
+        "name": "Diámetro",
+        "how": "Debe coincidir exactamente con tu tubo de sillín, a menudo 30,9 o 31,6 mm. Puede estar grabado en la tija vieja."
+      },
+      {
+        "name": "Inserción y recorrido",
+        "how": "Mide cuánto puede entrar una tija en tu cuadro y luego la altura de tu sillín. Por lo general, lo mejor es el mayor recorrido que quepa."
+      },
+      {
+        "name": "Guiado del cable",
+        "how": "El guiado interno pasa por dentro del cuadro y el externo, por fuera. Comprueba cuál tiene tu cuadro."
+      },
+      {
+        "name": "Mando",
+        "how": "Comprueba si el mando viene incluido y si es de cable o hidráulico."
+      }
+    ]
+  },
+  "grips": {
+    "art": "grip-diameter",
+    "en": [
+      {
+        "name": "Bar diameter",
+        "how": "Nearly all flat bars take 22.2 mm grips. Very old or some city bars may differ slightly."
+      },
+      {
+        "name": "Length",
+        "how": "Measure the space from the end of the bar to your controls. Twist shifters need shorter grips."
+      },
+      {
+        "name": "Type",
+        "how": "Lock-on grips clamp with a small bolt and stay put, and push-on grips are cheaper."
+      }
+    ],
+    "it": [
+      {
+        "name": "Diametro del manubrio",
+        "how": "Quasi tutti i manubri dritti usano manopole da 22,2 mm. Quelli molto vecchi o alcuni da città possono essere un po' diversi."
+      },
+      {
+        "name": "Lunghezza",
+        "how": "Misura lo spazio dall'estremità del manubrio ai comandi. I comandi a rotazione richiedono manopole più corte."
+      },
+      {
+        "name": "Tipo",
+        "how": "Le lock-on si fissano con una piccola vite e non si muovono, quelle a infilare costano meno."
+      }
+    ],
+    "fr": [
+      {
+        "name": "Diamètre du guidon",
+        "how": "Presque tous les guidons plats acceptent des poignées de 22,2 mm. Les guidons très anciens ou certains guidons de ville peuvent différer légèrement."
+      },
+      {
+        "name": "Longueur",
+        "how": "Mesurez l'espace entre l'extrémité du guidon et vos commandes. Les manettes rotatives demandent des poignées plus courtes."
+      },
+      {
+        "name": "Type",
+        "how": "Les poignées à serrage (lock-on) se fixent avec une petite vis et ne bougent pas, et les poignées à enfiler sont moins chères."
+      }
+    ],
+    "de": [
+      {
+        "name": "Lenkerdurchmesser",
+        "how": "Fast alle geraden Lenker nehmen 22,2-mm-Griffe auf. Sehr alte oder manche Stadtrad-Lenker können leicht abweichen."
+      },
+      {
+        "name": "Länge",
+        "how": "Miss den Platz vom Lenkerende bis zu deinen Bedienelementen. Drehgriffschalter brauchen kürzere Griffe."
+      },
+      {
+        "name": "Art",
+        "how": "Lock-on-Griffe klemmen mit einer kleinen Schraube und bleiben an ihrem Platz, Aufsteckgriffe sind günstiger."
+      }
+    ],
+    "es": [
+      {
+        "name": "Diámetro del manillar",
+        "how": "Casi todos los manillares planos admiten puños de 22,2 mm. Los muy antiguos o algunos de ciudad pueden variar ligeramente."
+      },
+      {
+        "name": "Longitud",
+        "how": "Mide el espacio desde el extremo del manillar hasta tus mandos. Los mandos de cambio de puño necesitan puños más cortos."
+      },
+      {
+        "name": "Tipo",
+        "how": "Los puños de abrazadera se fijan con un tornillo pequeño y no se mueven, y los de presión son más baratos."
+      }
+    ]
+  },
+  "brake-lever": {
+    "en": [
+      {
+        "name": "Brake type",
+        "how": "V-brake and MTB mechanical disc levers pull more cable (long pull) than caliper, cantilever or road mechanical disc levers (short pull). Hydraulic levers need a matching hydraulic caliper."
+      },
+      {
+        "name": "Bar diameter",
+        "how": "Flat-bar levers normally fit 22.2 mm bars."
+      },
+      {
+        "name": "Left or right",
+        "how": "Often sold individually. Check which side you need, and whether the clamp is shared with your shifter."
+      }
+    ],
+    "it": [
+      {
+        "name": "Tipo di freno",
+        "how": "Le leve per V-brake e freni a disco meccanici da MTB tirano più cavo (tiro lungo) di quelle per caliper, cantilever o disco meccanico da strada (tiro corto). Le leve idrauliche richiedono una pinza idraulica compatibile."
+      },
+      {
+        "name": "Diametro del manubrio",
+        "how": "Le leve per manubri dritti vanno normalmente su manubri da 22,2 mm."
+      },
+      {
+        "name": "Destra o sinistra",
+        "how": "Spesso si vendono singolarmente. Controlla quale lato ti serve e se il morsetto è in comune con il comando del cambio."
+      }
+    ],
+    "fr": [
+      {
+        "name": "Type de frein",
+        "how": "Les leviers pour V-brake et disque mécanique VTT tirent plus de câble (tirage long) que ceux pour étriers route, cantilever ou disque mécanique route (tirage court). Les leviers hydrauliques demandent un étrier hydraulique compatible."
+      },
+      {
+        "name": "Diamètre du guidon",
+        "how": "Les leviers de guidon plat conviennent normalement aux guidons de 22,2 mm."
+      },
+      {
+        "name": "Gauche ou droite",
+        "how": "Souvent vendus à l'unité. Vérifiez le côté qu'il vous faut, et si le collier est partagé avec votre manette."
+      }
+    ],
+    "de": [
+      {
+        "name": "Bremsart",
+        "how": "Hebel für V-Brakes und mechanische MTB-Scheibenbremsen ziehen mehr Zug (Long Pull) als Hebel für Rennrad-, Cantilever- oder mechanische Rennrad-Scheibenbremsen (Short Pull). Hydraulische Hebel brauchen einen passenden Bremssattel."
+      },
+      {
+        "name": "Lenkerdurchmesser",
+        "how": "Hebel für gerade Lenker passen normalerweise an Lenker mit 22,2 mm."
+      },
+      {
+        "name": "Links oder rechts",
+        "how": "Oft einzeln verkauft. Prüfe, welche Seite du brauchst und ob sich die Klemme den Platz mit deinem Schalthebel teilt."
+      }
+    ],
+    "es": [
+      {
+        "name": "Tipo de freno",
+        "how": "Las manetas para V-brake y disco mecánico de montaña tiran más cable (tiro largo) que las de puente, cantilever o disco mecánico de carretera (tiro corto). Las hidráulicas necesitan una pinza hidráulica compatible."
+      },
+      {
+        "name": "Diámetro del manillar",
+        "how": "Las manetas para manillar plano normalmente sirven para manillares de 22,2 mm."
+      },
+      {
+        "name": "Izquierda o derecha",
+        "how": "A menudo se venden por separado. Comprueba qué lado necesitas y si la abrazadera se comparte con tu mando de cambio."
+      }
+    ]
+  },
+  "shifter": {
+    "art": "chain-speeds",
+    "en": [
+      {
+        "name": "Number of speeds",
+        "how": "Count your cogs or check your hub gear. The shifter must match that number."
+      },
+      {
+        "name": "Brand",
+        "how": "Shifters must match your derailleur or hub brand, because cable pull differs."
+      },
+      {
+        "name": "Style and side",
+        "how": "Choose trigger or twist, and the correct side. Order both if you have two derailleurs."
+      }
+    ],
+    "it": [
+      {
+        "name": "Numero di velocità",
+        "how": "Conta i pignoni o controlla il cambio al mozzo. Il comando deve corrispondere a quel numero."
+      },
+      {
+        "name": "Marca",
+        "how": "I comandi devono corrispondere alla marca del cambio o del mozzo, perché il tiro del cavo è diverso."
+      },
+      {
+        "name": "Tipo e lato",
+        "how": "Scegli levette o rotazione e il lato giusto. Ordinali entrambi se hai due cambi."
+      }
+    ],
+    "fr": [
+      {
+        "name": "Nombre de vitesses",
+        "how": "Comptez vos pignons ou vérifiez votre moyeu à vitesses intégrées. La manette doit correspondre à ce nombre."
+      },
+      {
+        "name": "Marque",
+        "how": "Les manettes doivent correspondre à la marque de votre dérailleur ou de votre moyeu, car le tirage du câble diffère."
+      },
+      {
+        "name": "Style et côté",
+        "how": "Choisissez à gâchettes ou rotative, et le bon côté. Commandez les deux si vous avez deux dérailleurs."
+      }
+    ],
+    "de": [
+      {
+        "name": "Gangzahl",
+        "how": "Zähl deine Ritzel oder prüfe deine Nabenschaltung. Der Schalthebel muss zu dieser Zahl passen."
+      },
+      {
+        "name": "Marke",
+        "how": "Schalthebel müssen zur Marke deines Schaltwerks oder deiner Nabe passen, denn die Zugübersetzung ist unterschiedlich."
+      },
+      {
+        "name": "Bauart und Seite",
+        "how": "Wähle Trigger oder Drehgriff und die richtige Seite. Bestell beide, wenn du Schaltwerk und Umwerfer hast."
+      }
+    ],
+    "es": [
+      {
+        "name": "Número de velocidades",
+        "how": "Cuenta tus piñones o comprueba tu buje de cambios interno. El mando de cambio debe coincidir con ese número."
+      },
+      {
+        "name": "Marca",
+        "how": "Los mandos de cambio deben coincidir con la marca de tu cambio o tu buje, porque el tiro del cable es diferente."
+      },
+      {
+        "name": "Estilo y lado",
+        "how": "Elige de gatillo o de puño, y el lado correcto. Pide los dos si tienes cambio trasero y desviador."
+      }
+    ]
+  },
+  "rim-brake": {
+    "en": [
+      {
+        "name": "Type",
+        "how": "V-brakes, road calipers and cantilevers all look different, and they need compatible levers. Look at how yours mounts on the frame."
+      },
+      {
+        "name": "Mount and reach",
+        "how": "V-brakes bolt to two posts on the frame. For a caliper, measure the reach from the bolt to the rim's braking surface."
+      }
+    ],
+    "it": [
+      {
+        "name": "Tipo",
+        "how": "V-brake, pinze da corsa e cantilever hanno un aspetto diverso e richiedono leve compatibili. Guarda come il tuo è fissato al telaio."
+      },
+      {
+        "name": "Attacco e profondità",
+        "how": "I V-brake si avvitano a due perni sul telaio. Per una pinza misura la distanza dalla vite al fianco frenante del cerchio."
+      }
+    ],
+    "fr": [
+      {
+        "name": "Type",
+        "how": "Les V-brakes, les étriers route et les cantilevers ont tous un aspect différent et demandent des leviers compatibles. Regardez comment le vôtre se fixe sur le cadre."
+      },
+      {
+        "name": "Fixation et portée",
+        "how": "Les V-brakes se vissent sur deux tétons du cadre. Pour un étrier, mesurez la portée entre la vis et la piste de freinage de la jante."
+      }
+    ],
+    "de": [
+      {
+        "name": "Bauart",
+        "how": "V-Brakes, Seitenzugbremsen für Rennräder und Cantilever-Bremsen sehen alle unterschiedlich aus und brauchen kompatible Hebel. Schau dir an, wie deine am Rahmen befestigt ist."
+      },
+      {
+        "name": "Befestigung und Schenkelmaß",
+        "how": "V-Brakes werden an zwei Sockel am Rahmen geschraubt. Bei einer Seitenzugbremse misst du das Schenkelmaß von der Schraube bis zur Bremsflanke der Felge."
+      }
+    ],
+    "es": [
+      {
+        "name": "Tipo",
+        "how": "Los V-brakes, los frenos de herradura de carretera y los cantilever tienen un aspecto distinto y necesitan manetas compatibles. Mira cómo va montado el tuyo en el cuadro."
+      },
+      {
+        "name": "Anclaje y alcance",
+        "how": "Los V-brakes se atornillan a dos postes del cuadro. En un freno de herradura, mide el alcance desde el tornillo hasta la superficie de frenado de la llanta."
+      }
+    ]
+  },
+  "rim-brake-pads": {
+    "art": "rim-pad-type",
+    "en": [
+      {
+        "name": "Brake type",
+        "how": "V-brake pads usually have a threaded post, and road calipers use a different shoe. Check how the old one is mounted, and compare them."
+      },
+      {
+        "name": "Rim type",
+        "how": "Carbon rims need pads made for carbon. Most alloy rims use standard pads."
+      },
+      {
+        "name": "Length and direction",
+        "how": "Measure the old pad's length. Many pads are marked for left and right, so keep them that way."
+      }
+    ],
+    "it": [
+      {
+        "name": "Tipo di freno",
+        "how": "I pattini V-brake hanno di solito un perno filettato, le pinze da corsa un portapattino diverso. Guarda come è montato il vecchio e confrontali."
+      },
+      {
+        "name": "Tipo di cerchio",
+        "how": "I cerchi in carbonio richiedono pattini per carbonio. La maggior parte dei cerchi in alluminio usa quelli standard."
+      },
+      {
+        "name": "Lunghezza e direzione",
+        "how": "Misura la lunghezza del vecchio pattino. Molti sono marcati destra e sinistra, quindi rispettali."
+      }
+    ],
+    "fr": [
+      {
+        "name": "Type de frein",
+        "how": "Les patins de V-brake ont généralement une tige filetée, et les étriers route utilisent un porte-patin différent. Regardez comment l'ancien est monté, et comparez."
+      },
+      {
+        "name": "Type de jante",
+        "how": "Les jantes carbone demandent des patins conçus pour le carbone. La plupart des jantes en alliage utilisent des patins standard."
+      },
+      {
+        "name": "Longueur et sens",
+        "how": "Mesurez la longueur de l'ancien patin. De nombreux patins portent un repère gauche et droite : respectez-le."
+      }
+    ],
+    "de": [
+      {
+        "name": "Bremsart",
+        "how": "Bremsschuhe für V-Brakes haben meist einen Gewindestift, Seitenzugbremsen für Rennräder nutzen eine andere Halterung. Prüfe, wie der alte befestigt ist, und vergleiche sie."
+      },
+      {
+        "name": "Felgenart",
+        "how": "Carbonfelgen brauchen Bremsschuhe für Carbon. Für die meisten Alufelgen passen Standard-Bremsschuhe."
+      },
+      {
+        "name": "Länge und Richtung",
+        "how": "Miss die Länge des alten Bremsschuhs. Viele sind für links und rechts gekennzeichnet, halte dich also daran."
+      }
+    ],
+    "es": [
+      {
+        "name": "Tipo de freno",
+        "how": "Las zapatas de V-brake suelen tener un espárrago roscado, y los frenos de herradura de carretera usan otro tipo de portazapatas. Mira cómo va montada la vieja y compáralas."
+      },
+      {
+        "name": "Tipo de llanta",
+        "how": "Las llantas de carbono necesitan zapatas hechas para carbono. La mayoría de las llantas de aluminio usan zapatas estándar."
+      },
+      {
+        "name": "Longitud y dirección",
+        "how": "Mide la longitud de la zapata vieja. Muchas zapatas están marcadas para izquierda y derecha, así que respeta esa marca."
+      }
+    ]
+  },
+  "hub-gear": {
+    "art": "hub-spacing",
+    "en": [
+      {
+        "name": "Brand and model",
+        "how": "Read the marking on the hub shell. Internal parts and shifters are specific to each model."
+      },
+      {
+        "name": "Number of speeds",
+        "how": "Check your shifter. It must match the hub, as must the cable unit."
+      },
+      {
+        "name": "Sprocket",
+        "how": "Count its teeth, and measure the chain width, usually 1/8\" or 3/32\". The sprocket is a separate part, and usually the first to wear."
+      },
+      {
+        "name": "Whole wheel",
+        "how": "If the hub itself is faulty, a shop can often service it, so ask before replacing it."
+      }
+    ],
+    "it": [
+      {
+        "name": "Marca e modello",
+        "how": "Leggi la scritta sul corpo del mozzo. Le parti interne e i comandi sono specifici per ogni modello."
+      },
+      {
+        "name": "Numero di velocità",
+        "how": "Controlla il comando. Deve corrispondere al mozzo, così come l'unità del cavo."
+      },
+      {
+        "name": "Pignone",
+        "how": "Conta i denti e misura la larghezza della catena, di solito 1/8\" o 3/32\". Il pignone è un pezzo a parte e di solito è il primo a consumarsi."
+      },
+      {
+        "name": "Ruota intera",
+        "how": "Se il mozzo è guasto, spesso un negozio può revisionarlo, quindi chiedi prima di sostituirlo."
+      }
+    ],
+    "fr": [
+      {
+        "name": "Marque et modèle",
+        "how": "Lisez l'inscription sur le corps du moyeu. Les pièces internes et les manettes sont propres à chaque modèle."
+      },
+      {
+        "name": "Nombre de vitesses",
+        "how": "Vérifiez votre manette. Elle doit correspondre au moyeu, tout comme le boîtier de câble."
+      },
+      {
+        "name": "Pignon",
+        "how": "Comptez ses dents, et mesurez la largeur de la chaîne, généralement 1/8\" ou 3/32\". Le pignon est une pièce séparée, et souvent la première à s'user."
+      },
+      {
+        "name": "Roue complète",
+        "how": "Si le moyeu lui-même est défectueux, un atelier peut souvent le réviser : renseignez-vous avant de le remplacer."
+      }
+    ],
+    "de": [
+      {
+        "name": "Marke und Modell",
+        "how": "Lies die Kennzeichnung auf dem Nabengehäuse. Innenteile und Schalthebel sind modellspezifisch."
+      },
+      {
+        "name": "Gangzahl",
+        "how": "Prüfe deinen Schalthebel. Er muss zur Nabe passen, genau wie die Schaltzugeinheit."
+      },
+      {
+        "name": "Ritzel",
+        "how": "Zähl die Zähne und miss die Kettenbreite, meist 1/8\" oder 3/32\". Das Ritzel ist ein eigenes Teil und verschleißt meist zuerst."
+      },
+      {
+        "name": "Ganzes Laufrad",
+        "how": "Ist die Nabe selbst defekt, kann eine Werkstatt sie oft warten, frag also, bevor du sie ersetzt."
+      }
+    ],
+    "es": [
+      {
+        "name": "Marca y modelo",
+        "how": "Lee la marca en la carcasa del buje. Las piezas internas y los mandos de cambio son específicos de cada modelo."
+      },
+      {
+        "name": "Número de velocidades",
+        "how": "Comprueba tu mando de cambio. Debe coincidir con el buje, igual que la unidad del cable."
+      },
+      {
+        "name": "Piñón",
+        "how": "Cuenta sus dientes y mide el ancho de la cadena, normalmente 1/8\" o 3/32\". El piñón es una pieza aparte y suele ser la primera en gastarse."
+      },
+      {
+        "name": "Rueda completa",
+        "how": "Si el propio buje está averiado, en un taller a menudo pueden repararlo, así que pregunta antes de cambiarlo."
+      }
+    ]
+  },
+  "mudguards": {
+    "en": [
+      {
+        "name": "Wheel size and width",
+        "how": "Match your wheel size. The mudguard should be roughly 10 mm wider than your tire, and sold for that width."
+      },
+      {
+        "name": "Frame clearance",
+        "how": "Check that there is room between the tire and frame, and look for mounting eyelets near the axles."
+      }
+    ],
+    "it": [
+      {
+        "name": "Misura ruota e larghezza",
+        "how": "Scegli in base alla misura della ruota. Il parafango deve essere circa 10 mm più largo del copertone e venduto per quella larghezza."
+      },
+      {
+        "name": "Spazio nel telaio",
+        "how": "Controlla che ci sia spazio tra copertone e telaio e cerca gli occhielli di fissaggio vicino agli assi."
+      }
+    ],
+    "fr": [
+      {
+        "name": "Taille de roue et largeur",
+        "how": "Respectez votre taille de roue. Le garde-boue doit faire environ 10 mm de plus que votre pneu, et être vendu pour cette largeur."
+      },
+      {
+        "name": "Passage dans le cadre",
+        "how": "Vérifiez qu'il y a de la place entre le pneu et le cadre, et cherchez des œillets de fixation près des axes."
+      }
+    ],
+    "de": [
+      {
+        "name": "Laufradgröße und Breite",
+        "how": "Richte dich nach deiner Laufradgröße. Das Schutzblech sollte etwa 10 mm breiter als dein Reifen sein und für diese Breite angeboten werden."
+      },
+      {
+        "name": "Platz am Rahmen",
+        "how": "Prüfe, ob zwischen Reifen und Rahmen Platz ist, und such nach Befestigungsösen nahe den Achsen."
+      }
+    ],
+    "es": [
+      {
+        "name": "Tamaño de rueda y ancho",
+        "how": "Elige según tu tamaño de rueda. El guardabarros debe ser unos 10 mm más ancho que tu cubierta, y venderse para ese ancho."
+      },
+      {
+        "name": "Espacio en el cuadro",
+        "how": "Comprueba que hay espacio entre la cubierta y el cuadro, y busca ojales de montaje cerca de los ejes."
+      }
+    ]
+  },
+  "rack": {
+    "en": [
+      {
+        "name": "Frame mounts",
+        "how": "Look for threaded eyelets near the rear axle and on the seat stays. Adapters exist if you have none."
+      },
+      {
+        "name": "Wheel size and load",
+        "how": "Check your wheel size and the maximum load, and whether you have disc brakes, which can get in the way."
+      }
+    ],
+    "it": [
+      {
+        "name": "Attacchi sul telaio",
+        "how": "Cerca gli occhielli filettati vicino all'asse posteriore e sui foderi verticali. Se mancano esistono adattatori."
+      },
+      {
+        "name": "Misura ruota e carico",
+        "how": "Controlla misura della ruota e carico massimo e se hai freni a disco, che possono dare fastidio."
+      }
+    ],
+    "fr": [
+      {
+        "name": "Fixations du cadre",
+        "how": "Cherchez des œillets filetés près de l'axe arrière et sur les haubans. Il existe des adaptateurs si vous n'en avez pas."
+      },
+      {
+        "name": "Taille de roue et charge",
+        "how": "Vérifiez votre taille de roue et la charge maximale, et si vous avez des freins à disque, qui peuvent gêner."
+      }
+    ],
+    "de": [
+      {
+        "name": "Aufnahmen am Rahmen",
+        "how": "Such nach Gewindeösen nahe der Hinterachse und an den Sitzstreben. Hast du keine, gibt es Adapter."
+      },
+      {
+        "name": "Laufradgröße und Zuladung",
+        "how": "Prüfe deine Laufradgröße und die maximale Zuladung und ob du Scheibenbremsen hast, die im Weg sein können."
+      }
+    ],
+    "es": [
+      {
+        "name": "Anclajes del cuadro",
+        "how": "Busca ojales roscados cerca del eje trasero y en los tirantes. Si no los tienes, existen adaptadores."
+      },
+      {
+        "name": "Tamaño de rueda y carga",
+        "how": "Comprueba tu tamaño de rueda y la carga máxima, y si tienes frenos de disco, que pueden estorbar."
+      }
+    ]
+  },
+  "kickstand": {
+    "en": [
+      {
+        "name": "Mount",
+        "how": "A center kickstand plate behind the bottom bracket uses one central bolt. Rear direct-mount stands bolt onto the left chainstay with two bolts, typically 40 mm (KSA 40) or 18 mm apart. Look at your frame before choosing."
+      },
+      {
+        "name": "Height",
+        "how": "Check your wheel size, and whether the length can be adjusted."
+      }
+    ],
+    "it": [
+      {
+        "name": "Attacco",
+        "how": "La piastra centrale dietro il movimento centrale usa un solo bullone. I cavalletti posteriori ad attacco diretto si fissano al fodero sinistro con due viti, di solito a 40 mm (KSA 40) o 18 mm di distanza. Controlla il telaio prima di scegliere."
+      },
+      {
+        "name": "Altezza",
+        "how": "Controlla la misura della ruota e se la lunghezza è regolabile."
+      }
+    ],
+    "fr": [
+      {
+        "name": "Fixation",
+        "how": "Une plaque centrale derrière le boîtier de pédalier utilise un seul boulon. Les béquilles arrière à fixation directe se vissent sur la base gauche avec deux vis espacées de 40 mm (KSA 40) ou 18 mm. Regardez votre cadre avant de choisir."
+      },
+      {
+        "name": "Hauteur",
+        "how": "Vérifiez votre taille de roue, et si la longueur est réglable."
+      }
+    ],
+    "de": [
+      {
+        "name": "Befestigung",
+        "how": "Eine Mittelbauplatte hinter dem Tretlager nutzt eine einzelne Zentralschraube. Hinterbauständer mit Direktaufnahme werden mit zwei Schrauben an der linken Kettenstrebe montiert, meist mit 40 mm (KSA 40) oder 18 mm Abstand. Schau dir vorher deinen Rahmen an."
+      },
+      {
+        "name": "Höhe",
+        "how": "Prüfe deine Laufradgröße und ob sich die Länge einstellen lässt."
+      }
+    ],
+    "es": [
+      {
+        "name": "Anclaje",
+        "how": "Una placa central tras el eje de pedalier usa un solo tornillo central. Las patas traseras de montaje directo se atornillan a la vaina izquierda con dos tornillos, normalmente a 40 mm (KSA 40) o 18 mm. Mira tu cuadro antes de elegir."
+      },
+      {
+        "name": "Altura",
+        "how": "Comprueba tu tamaño de rueda y si se puede ajustar la longitud."
+      }
+    ]
+  },
+  "chain-guard": {
+    "en": [
+      {
+        "name": "Chainring and frame",
+        "how": "Guards are often sold for a range of chainring sizes, so count your teeth. Check how yours attaches, and that it clears the frame."
+      }
+    ],
+    "it": [
+      {
+        "name": "Corona e telaio",
+        "how": "I carter si vendono spesso per una gamma di corone, quindi conta i denti. Controlla come è fissato il tuo e che non tocchi il telaio."
+      }
+    ],
+    "fr": [
+      {
+        "name": "Plateau et cadre",
+        "how": "Les carters sont souvent vendus pour une plage de tailles de plateaux : comptez donc vos dents. Vérifiez comment le vôtre se fixe, et qu'il ne touche pas le cadre."
+      }
+    ],
+    "de": [
+      {
+        "name": "Kettenblatt und Rahmen",
+        "how": "Kettenschutze werden oft für einen Bereich von Kettenblattgrößen verkauft, zähl also deine Zähne. Prüfe, wie deiner befestigt wird und ob er am Rahmen vorbeipasst."
+      }
+    ],
+    "es": [
+      {
+        "name": "Plato y cuadro",
+        "how": "Los cubrecadenas suelen venderse para un rango de tamaños de plato, así que cuenta tus dientes. Comprueba cómo se sujeta el tuyo y que no toca el cuadro."
+      }
+    ]
+  },
+  "lights": {
+    "en": [
+      {
+        "name": "Power source",
+        "how": "Choose batteries or USB, or a dynamo with lights to match. Dynamo lights need a matching voltage, usually 6 V."
+      },
+      {
+        "name": "Brightness and legal rules",
+        "how": "Brightness is given in lumens or lux. Rules for road use differ by country, so check yours."
+      },
+      {
+        "name": "Mount",
+        "how": "Check that the bracket fits your bar, fork or rack."
+      }
+    ],
+    "it": [
+      {
+        "name": "Alimentazione",
+        "how": "Scegli batterie o USB oppure una dinamo con luci adatte. Le luci a dinamo richiedono la tensione giusta, di solito 6 V."
+      },
+      {
+        "name": "Luminosità e norme",
+        "how": "La luminosità si indica in lumen o lux. Le norme per la strada cambiano da paese a paese, quindi controlla le tue."
+      },
+      {
+        "name": "Attacco",
+        "how": "Controlla che il supporto si adatti a manubrio, forcella o portapacchi."
+      }
+    ],
+    "fr": [
+      {
+        "name": "Source d'énergie",
+        "how": "Choisissez des piles ou une recharge USB, ou une dynamo avec un éclairage assorti. Un éclairage à dynamo demande une tension adaptée, généralement 6 V."
+      },
+      {
+        "name": "Puissance et réglementation",
+        "how": "La puissance lumineuse s'exprime en lumens ou en lux. La réglementation sur route varie selon les pays : vérifiez donc celle du vôtre."
+      },
+      {
+        "name": "Fixation",
+        "how": "Vérifiez que le support convient à votre guidon, votre fourche ou votre porte-bagages."
+      }
+    ],
+    "de": [
+      {
+        "name": "Stromquelle",
+        "how": "Wähle Batterien oder USB oder einen Dynamo mit passenden Leuchten. Dynamoleuchten brauchen die passende Spannung, meist 6 V."
+      },
+      {
+        "name": "Helligkeit und gesetzliche Vorschriften",
+        "how": "Die Helligkeit wird in Lumen oder Lux angegeben. Die Vorschriften für den Straßenverkehr unterscheiden sich je nach Land, informiere dich also über deine."
+      },
+      {
+        "name": "Befestigung",
+        "how": "Prüfe, ob die Halterung an Lenker, Gabel oder Gepäckträger passt."
+      }
+    ],
+    "es": [
+      {
+        "name": "Fuente de alimentación",
+        "how": "Elige baterías o USB, o una dinamo con luces compatibles. Las luces de dinamo necesitan un voltaje compatible, normalmente 6 V."
+      },
+      {
+        "name": "Potencia lumínica y normativa",
+        "how": "La potencia lumínica se indica en lúmenes o lux. Las normas para circular varían según el país, así que consulta las del tuyo."
+      },
+      {
+        "name": "Soporte",
+        "how": "Comprueba que el soporte sirve para tu manillar, tu horquilla o tu portaequipajes."
+      }
+    ]
+  },
+  "valve": {
+    "art": "valve-length",
+    "en": [
+      {
+        "name": "Type",
+        "how": "Identify Presta, Schrader or Dunlop by its shape. Look at the rim hole too: Presta holes are narrower."
+      },
+      {
+        "name": "Length",
+        "how": "Measure your rim's depth. It needs to stick out about 1 to 2 cm beyond it. Most valves come as part of the tube, so you choose this when buying one."
+      },
+      {
+        "name": "Tubeless valves",
+        "how": "Tubeless needs a separate valve with a rubber base, sold in pairs. Match its length to your rim's depth, and check the base's shape suits your rim."
+      }
+    ],
+    "it": [
+      {
+        "name": "Tipo",
+        "how": "Riconosci Presta, Schrader o Dunlop dalla forma. Guarda anche il foro del cerchio: quello per Presta è più stretto."
+      },
+      {
+        "name": "Lunghezza",
+        "how": "Misura l'altezza del cerchio. Deve sporgere di circa 1-2 cm. Di solito la valvola fa parte della camera, quindi la scegli comprando quella."
+      },
+      {
+        "name": "Valvole tubeless",
+        "how": "Il tubeless richiede una valvola a parte con base in gomma, venduta in coppia. Scegli la lunghezza in base all'altezza del cerchio e controlla che la base sia adatta."
+      }
+    ],
+    "fr": [
+      {
+        "name": "Type",
+        "how": "Identifiez une valve Presta, Schrader ou Dunlop à sa forme. Regardez aussi le trou de la jante : les trous Presta sont plus étroits."
+      },
+      {
+        "name": "Longueur",
+        "how": "Mesurez la hauteur de votre jante. La valve doit dépasser d'environ 1 à 2 cm. La plupart des valves font partie de la chambre à air : vous choisissez donc cette longueur en l'achetant."
+      },
+      {
+        "name": "Valves tubeless",
+        "how": "Le tubeless demande une valve séparée à base en caoutchouc, vendue par paire. Choisissez sa longueur selon la hauteur de votre jante, et vérifiez que la forme de la base convient à votre jante."
+      }
+    ],
+    "de": [
+      {
+        "name": "Art",
+        "how": "Erkenne Presta (Sclaverand), Schrader (Autoventil) oder Dunlop (Blitzventil) an der Form. Schau dir auch das Felgenloch an: Presta-Löcher sind enger."
+      },
+      {
+        "name": "Länge",
+        "how": "Miss die Höhe deiner Felge. Das Ventil muss etwa 1 bis 2 cm darüber hinausragen. Die meisten Ventile gehören zum Schlauch, du wählst die Länge also beim Schlauchkauf."
+      },
+      {
+        "name": "Tubeless-Ventile",
+        "how": "Tubeless braucht ein separates Ventil mit Gummifuß, das paarweise verkauft wird. Richte seine Länge nach der Felgenhöhe und prüfe, ob die Form des Fußes zu deiner Felge passt."
+      }
+    ],
+    "es": [
+      {
+        "name": "Tipo",
+        "how": "Identifica la Presta, la Schrader o la Dunlop por su forma. Mira también el agujero de la llanta: el de Presta es más estrecho."
+      },
+      {
+        "name": "Longitud",
+        "how": "Mide la altura de tu llanta. La válvula debe sobresalir de 1 a 2 cm. La mayoría de las válvulas vienen con la cámara, así que esto se elige al comprarla."
+      },
+      {
+        "name": "Válvulas tubeless",
+        "how": "El tubeless necesita una válvula aparte con base de goma, que se vende por parejas. Elige su longitud según la altura de tu llanta y comprueba que la forma de la base encaja con ella."
+      }
+    ]
+  },
+  "rim-tape": {
+    "en": [
+      {
+        "name": "Width",
+        "how": "Measure the inside width of your rim in millimeters. Tubeless tape should be 2 to 4 mm wider so it seats into the rim well; standard rim strips for tubes should match or sit slightly narrower so they do not interfere with the tire bead."
+      },
+      {
+        "name": "Type",
+        "how": "Tubeless setups need airtight tape. Plain rubber strips suit only low pressures, so cloth or plastic tape is better for narrow, high-pressure tires."
+      }
+    ],
+    "it": [
+      {
+        "name": "Larghezza",
+        "how": "Misura la larghezza interna del cerchio in millimetri. Il nastro tubeless va 2-4 mm più largo per seguire la gola del cerchio; i flap standard per camera devono avere la stessa larghezza o poco meno per non interferire con il tallone."
+      },
+      {
+        "name": "Tipo",
+        "how": "I sistemi tubeless richiedono nastro a tenuta d'aria. Le semplici strisce di gomma vanno bene solo a basse pressioni, quindi per copertoni stretti ad alta pressione è meglio il nastro in tela o plastica."
+      }
+    ],
+    "fr": [
+      {
+        "name": "Largeur",
+        "how": "Mesurez la largeur interne de votre jante en millimètres. Un ruban tubeless doit faire 2 à 4 mm de plus pour épouser le creux ; un fond de jante classique pour chambre doit être de la même largeur ou un peu moins pour ne pas gêner le talon."
+      },
+      {
+        "name": "Type",
+        "how": "Les montages tubeless demandent un ruban étanche à l'air. Les simples bandes de caoutchouc ne conviennent qu'aux basses pressions : un ruban en tissu ou en plastique est donc préférable pour les pneus étroits à haute pression."
+      }
+    ],
+    "de": [
+      {
+        "name": "Breite",
+        "how": "Miss die Innenweite deiner Felge in Millimetern. Tubeless-Band sollte 2 bis 4 mm breiter sein, damit es im Felgenbett anliegt; normale Felgenbänder für Schläuche sollten gleich breit oder minimal schmaler sein, um den Reifenwulst nicht zu stören."
+      },
+      {
+        "name": "Art",
+        "how": "Tubeless-Aufbauten brauchen luftdichtes Band. Einfache Gummibänder eignen sich nur für niedrige Drücke, daher ist Gewebe- oder Kunststoffband für schmale Reifen mit hohem Druck besser."
+      }
+    ],
+    "es": [
+      {
+        "name": "Ancho",
+        "how": "Mide el ancho interior de tu llanta en milímetros. La cinta tubeless debe ser 2 a 4 mm más ancha para adaptarse al fondo; los fondos de llanta para cámara deben igualar ese ancho o ser algo más estrechos para no molestar al talón."
+      },
+      {
+        "name": "Tipo",
+        "how": "Los montajes tubeless necesitan cinta hermética. Las tiras de goma sencillas solo sirven para presiones bajas, así que la cinta de tela o de plástico es mejor para cubiertas estrechas de alta presión."
+      }
+    ]
+  },
+  "spoke-nipples": {
+    "art": "spoke-length",
+    "en": [
+      {
+        "name": "Thread and gauge",
+        "how": "Match your spoke's thickness, which is often 14 or 15 gauge. Your wrench size must fit too."
+      },
+      {
+        "name": "Length and material",
+        "how": "Common lengths are 12 to 14 mm, with brass being more durable and alloy lighter. Deep rims may need longer ones."
+      }
+    ],
+    "it": [
+      {
+        "name": "Filetto e sezione",
+        "how": "Scegli in base allo spessore del raggio, spesso calibro 14 o 15. Anche la misura del tiraraggi deve corrispondere."
+      },
+      {
+        "name": "Lunghezza e materiale",
+        "how": "Le lunghezze comuni sono da 12 a 14 mm: l'ottone è più resistente, l'alluminio più leggero. I cerchi alti possono richiederne di più lunghi."
+      }
+    ],
+    "fr": [
+      {
+        "name": "Filetage et calibre",
+        "how": "Choisissez selon l'épaisseur de votre rayon, souvent de calibre 14 ou 15. Votre clé doit aussi être à la bonne taille."
+      },
+      {
+        "name": "Longueur et matériau",
+        "how": "Les longueurs courantes vont de 12 à 14 mm, le laiton étant plus durable et l'alliage plus léger. Les jantes hautes peuvent en demander de plus longs."
+      }
+    ],
+    "de": [
+      {
+        "name": "Gewinde und Stärke",
+        "how": "Richte dich nach der Speichendicke, oft 14 oder 15 Gauge. Auch dein Speichenschlüssel muss passen."
+      },
+      {
+        "name": "Länge und Material",
+        "how": "Übliche Längen sind 12 bis 14 mm, Messing ist haltbarer und Aluminium leichter. Hohe Felgen brauchen eventuell längere."
+      }
+    ],
+    "es": [
+      {
+        "name": "Rosca y calibre",
+        "how": "Deben coincidir con el grosor de tu radio, que suele ser de calibre 14 o 15. El tamaño de tu llave de radios también debe encajar."
+      },
+      {
+        "name": "Longitud y material",
+        "how": "Las longitudes habituales son de 12 a 14 mm; el latón es más duradero y el aluminio, más ligero. Las llantas altas pueden necesitarlas más largas."
+      }
+    ]
+  },
+  "thru-axle": {
+    "art": "axle-length",
+    "en": [
+      {
+        "name": "Diameter, length and thread",
+        "how": "Measure overall length, diameter and thread pitch, or read the markings on the axle, such as M12x1.5x165. Note that overall length is longer than hub spacing (a 142 mm rear hub typically needs a 160 to 172 mm axle). Also check flat vs. conical head shape and thread length."
+      },
+      {
+        "name": "Front or rear",
+        "how": "They differ in length, so make sure you order the correct one. Quick releases also come in front and rear widths."
+      }
+    ],
+    "it": [
+      {
+        "name": "Diametro, lunghezza e filetto",
+        "how": "Misura lunghezza totale, diametro e passo del filetto, oppure leggi la sigla sul perno, come M12x1,5x165. La lunghezza totale supera la battuta del mozzo (un mozzo da 142 mm usa di solito un perno da 160-172 mm). Controlla anche testa piatta o conica e lunghezza del filetto."
+      },
+      {
+        "name": "Anteriore o posteriore",
+        "how": "Hanno lunghezze diverse, quindi ordina quello giusto. Anche gli sganci rapidi hanno larghezze diverse per davanti e dietro."
+      }
+    ],
+    "fr": [
+      {
+        "name": "Diamètre, longueur et filetage",
+        "how": "Mesurez la longueur totale, le diamètre et le pas de filetage, ou lisez le marquage sur l'axe, par exemple M12x1,5x165. La longueur totale dépasse la largeur du moyeu (un moyeu de 142 mm demande souvent un axe de 160 à 172 mm). Vérifiez aussi la tête plate ou conique et la longueur filetée."
+      },
+      {
+        "name": "Avant ou arrière",
+        "how": "Ils n'ont pas la même longueur : veillez donc à commander le bon. Les blocages rapides existent aussi en largeurs avant et arrière."
+      }
+    ],
+    "de": [
+      {
+        "name": "Durchmesser, Länge und Gewinde",
+        "how": "Miss Gesamtlänge, Durchmesser und Gewindesteigung oder lies die Beschriftung ab, etwa M12x1,5x165. Die Gesamtlänge ist länger als die Nabenbreite (eine 142-mm-Nabe braucht meist eine 160-172 mm lange Achse). Prüfe auch flachen vs. konischen Kopf und Gewindelänge."
+      },
+      {
+        "name": "Vorn oder hinten",
+        "how": "Die Längen unterscheiden sich, bestell also die richtige. Auch Schnellspanner gibt es in Breiten für vorn und hinten."
+      }
+    ],
+    "es": [
+      {
+        "name": "Diámetro, longitud y rosca",
+        "how": "Mide longitud total, diámetro y paso de rosca, o lee el marcado del eje, como M12x1,5x165. La longitud total es mayor que el ancho del buje (un buje de 142 mm suele llevar un eje de 160-172 mm). Comprueba también cabeza plana o cónica y longitud de rosca."
+      },
+      {
+        "name": "Delantero o trasero",
+        "how": "Tienen longitudes distintas, así que asegúrate de pedir el correcto. Los cierres rápidos también vienen en anchos delantero y trasero."
+      }
+    ]
+  },
+  "seatpost-clamp": {
+    "art": "seatpost-clamp",
+    "en": [
+      {
+        "name": "Diameter",
+        "how": "This is the outer size of your seat tube, not of your post, such as 31.8 or 34.9 mm. Measure the tube, or read the old clamp."
+      },
+      {
+        "name": "Bolt or lever",
+        "how": "Choose a bolt for security or a quick release for frequent changes. Some frames use a hidden or frame-specific clamp."
+      }
+    ],
+    "it": [
+      {
+        "name": "Diametro",
+        "how": "È la misura esterna del tubo sella, non del reggisella, per esempio 31,8 o 34,9 mm. Misura il tubo o leggi il vecchio collarino."
+      },
+      {
+        "name": "Vite o leva",
+        "how": "Scegli una vite per sicurezza o uno sgancio rapido per cambi frequenti. Alcuni telai usano un collarino nascosto o specifico."
+      }
+    ],
+    "fr": [
+      {
+        "name": "Diamètre",
+        "how": "Il s'agit du diamètre extérieur de votre tube de selle, pas de votre tige, par exemple 31,8 ou 34,9 mm. Mesurez le tube, ou lisez l'ancien collier."
+      },
+      {
+        "name": "Vis ou levier",
+        "how": "Choisissez une vis pour la sécurité ou un blocage rapide pour les réglages fréquents. Certains cadres utilisent un collier caché ou propre au cadre."
+      }
+    ],
+    "de": [
+      {
+        "name": "Durchmesser",
+        "how": "Das ist das Außenmaß deines Sitzrohrs, nicht deiner Stütze, etwa 31,8 oder 34,9 mm. Miss das Rohr oder lies den Wert an der alten Klemme ab."
+      },
+      {
+        "name": "Schraube oder Hebel",
+        "how": "Nimm eine Schraube für mehr Sicherheit oder einen Schnellspanner für häufige Änderungen. Manche Rahmen haben eine verdeckte oder rahmenspezifische Klemme."
+      }
+    ],
+    "es": [
+      {
+        "name": "Diámetro",
+        "how": "Es la medida exterior de tu tubo de sillín, no la de tu tija, como 31,8 o 34,9 mm. Mide el tubo o lee la abrazadera vieja."
+      },
+      {
+        "name": "Tornillo o palanca",
+        "how": "Elige un tornillo por seguridad o un cierre rápido para cambios frecuentes. Algunos cuadros usan una abrazadera oculta o específica del cuadro."
+      }
+    ]
+  },
+  "bottle-cage": {
+    "en": [
+      {
+        "name": "Bolts and mounts",
+        "how": "Most cages use two M5 bolts, about 64 mm apart. Check that your frame has the holes, as adapters are available if not."
+      },
+      {
+        "name": "Room in the frame",
+        "how": "On small or full-suspension frames, a side-entry cage may fit when a normal one does not. Check your bottle's height too."
+      }
+    ],
+    "it": [
+      {
+        "name": "Viti e attacchi",
+        "how": "La maggior parte usa due viti M5 a circa 64 mm. Controlla che il telaio abbia i fori; in caso contrario esistono adattatori."
+      },
+      {
+        "name": "Spazio nel telaio",
+        "how": "Su telai piccoli o biammortizzati un portaborraccia a ingresso laterale può entrare dove uno normale non entra. Controlla anche l'altezza della borraccia."
+      }
+    ],
+    "fr": [
+      {
+        "name": "Vis et fixations",
+        "how": "La plupart des porte-bidons utilisent deux vis M5, espacées d'environ 64 mm. Vérifiez que votre cadre a les trous : il existe des adaptateurs dans le cas contraire."
+      },
+      {
+        "name": "Place dans le cadre",
+        "how": "Sur les petits cadres ou les tout-suspendus, un porte-bidon à entrée latérale peut convenir quand un modèle normal ne passe pas. Vérifiez aussi la hauteur de votre bidon."
+      }
+    ],
+    "de": [
+      {
+        "name": "Schrauben und Aufnahmen",
+        "how": "Die meisten Flaschenhalter nutzen zwei M5-Schrauben im Abstand von etwa 64 mm. Prüfe, ob dein Rahmen die Löcher hat, sonst gibt es Adapter."
+      },
+      {
+        "name": "Platz im Rahmen",
+        "how": "An kleinen Rahmen oder Fullys passt manchmal ein seitlich beladbarer Flaschenhalter, wo ein normaler nicht passt. Prüfe auch die Höhe deiner Flasche."
+      }
+    ],
+    "es": [
+      {
+        "name": "Tornillos y anclajes",
+        "how": "La mayoría de los portabidones usan dos tornillos M5, separados unos 64 mm. Comprueba que tu cuadro tiene los agujeros; si no, hay adaptadores."
+      },
+      {
+        "name": "Espacio en el cuadro",
+        "how": "En cuadros pequeños o de doble suspensión, un portabidón de entrada lateral puede caber donde uno normal no cabe. Comprueba también la altura de tu bidón."
+      }
+    ]
+  },
+  "jockey-wheels": {
+    "art": "pulley-teeth",
+    "en": [
+      {
+        "name": "Tooth count",
+        "how": "Count the teeth on each wheel, commonly 11, 12 or 13 teeth on road bikes and more on some mountain bikes. They may differ between top and bottom."
+      },
+      {
+        "name": "Derailleur model",
+        "how": "The model number is usually on the derailleur. Choose wheels listed for it, as their width and bearings vary, and check the number of speeds."
+      }
+    ],
+    "it": [
+      {
+        "name": "Numero di denti",
+        "how": "Conta i denti di ogni rotellina, comunemente 11, 12 o 13 sulle bici da strada e di più su alcune MTB. Possono essere diversi tra sopra e sotto."
+      },
+      {
+        "name": "Modello del cambio",
+        "how": "Il codice del modello di solito è sul cambio. Scegli rotelline indicate per quello, perché larghezza e cuscinetti variano, e controlla il numero di velocità."
+      }
+    ],
+    "fr": [
+      {
+        "name": "Nombre de dents",
+        "how": "Comptez les dents de chaque galet, couramment 11, 12 ou 13 dents sur les vélos de route et davantage sur certains VTT. Elles peuvent différer entre le haut et le bas."
+      },
+      {
+        "name": "Modèle de dérailleur",
+        "how": "Le numéro de modèle figure généralement sur le dérailleur. Choisissez des galets indiqués pour ce modèle, car leur largeur et leurs roulements varient, et vérifiez le nombre de vitesses."
+      }
+    ],
+    "de": [
+      {
+        "name": "Zähnezahl",
+        "how": "Zähl die Zähne an jedem Röllchen, üblich sind 11, 12 oder 13 Zähne an Rennrädern und mehr an manchen Mountainbikes. Oben und unten können sie sich unterscheiden."
+      },
+      {
+        "name": "Schaltwerkmodell",
+        "how": "Die Modellnummer steht meist auf dem Schaltwerk. Wähle Röllchen, die dafür gelistet sind, denn Breite und Lager sind unterschiedlich, und prüfe die Gangzahl."
+      }
+    ],
+    "es": [
+      {
+        "name": "Número de dientes",
+        "how": "Cuenta los dientes de cada roldana, habitualmente 11, 12 o 13 en bicis de carretera y más en algunas de montaña. Pueden ser distintas arriba y abajo."
+      },
+      {
+        "name": "Modelo del cambio",
+        "how": "El número de modelo suele estar en el cambio. Elige roldanas indicadas para él, porque su ancho y sus rodamientos varían, y comprueba el número de velocidades."
+      }
+    ]
+  },
+  "barrel-adjuster": {
+    "art": "cable-ends",
+    "en": [
+      {
+        "name": "Usually not sold alone",
+        "how": "It often comes with the derailleur or shifter. If it is broken, look for your derailleur's spare part, or an inline adjuster that goes in the housing."
+      },
+      {
+        "name": "Housing or thread size",
+        "how": "Inline adjusters must match your housing diameter: typically 4 mm for shifting and 5 mm for brakes. Threaded adjusters on levers, calipers or derailleurs vary by thread (commonly M5, M6, M7 or M10)."
+      }
+    ],
+    "it": [
+      {
+        "name": "Di solito non si vende da solo",
+        "how": "Spesso è compreso nel cambio o nel comando. Se è rotto, cerca il ricambio del tuo cambio o un registro in linea da inserire nella guaina."
+      },
+      {
+        "name": "Misura di guaina o filetto",
+        "how": "I registri in linea devono corrispondere al diametro della guaina: di solito 4 mm per il cambio e 5 mm per i freni. Quelli filettati su leve, pinze o cambi variano per filetto (spesso M5, M6, M7 o M10)."
+      }
+    ],
+    "fr": [
+      {
+        "name": "Rarement vendue seule",
+        "how": "Elle est souvent fournie avec le dérailleur ou la manette. Si elle est cassée, cherchez la pièce de rechange de votre dérailleur, ou une molette en ligne qui se place sur la gaine."
+      },
+      {
+        "name": "Taille de gaine ou de filetage",
+        "how": "Les molettes en ligne doivent correspondre au diamètre de la gaine : souvent 4 mm pour les vitesses et 5 mm pour les freins. Celles vissées sur leviers, étriers ou dérailleurs varient selon le filetage (M5, M6, M7 ou M10)."
+      }
+    ],
+    "de": [
+      {
+        "name": "Meist nicht einzeln erhältlich",
+        "how": "Er gehört oft zum Schaltwerk oder Schalthebel. Ist er defekt, such nach dem Ersatzteil für dein Schaltwerk oder nach einem Inline-Zugeinsteller, der in die Außenhülle kommt."
+      },
+      {
+        "name": "Hüllen- oder Gewindegröße",
+        "how": "Inline-Einsteller müssen zur Außenhülle passen: meist 4 mm bei der Schaltung und 5 mm bei der Bremse. Geschraubte Einsteller an Hebeln, Bremsen oder Schaltwerken nutzen verschiedene Gewinde (häufig M5, M6, M7 oder M10)."
+      }
+    ],
+    "es": [
+      {
+        "name": "No suele venderse solo",
+        "how": "A menudo viene con el cambio o con el mando de cambio. Si está roto, busca el repuesto para tu cambio, o un tensor en línea que va en la funda."
+      },
+      {
+        "name": "Medida de funda o rosca",
+        "how": "Los tensores en línea deben coincidir con el diámetro de la funda: normalmente 4 mm para cambio y 5 mm para frenos. Los roscados en manetas, pinzas o cambios varían de rosca (a menudo M5, M6, M7 o M10)."
+      }
+    ]
+  },
+  "bell": {
+    "en": [
+      {
+        "name": "Clamp size",
+        "how": "Check your handlebar's diameter where the bell will go, often 22.2 mm near the grip. Some are made for the wider center, at 31.8 mm."
+      },
+      {
+        "name": "Local rules",
+        "how": "Check what is required where you ride. In some countries, a bell is required by law."
+      }
+    ],
+    "it": [
+      {
+        "name": "Misura della fascetta",
+        "how": "Controlla il diametro del manubrio dove andrà il campanello, spesso 22,2 mm vicino alla manopola. Alcuni sono fatti per il centro più largo, da 31,8 mm."
+      },
+      {
+        "name": "Norme locali",
+        "how": "Controlla cosa è richiesto dove pedali. In alcuni paesi il campanello è obbligatorio per legge."
+      }
+    ],
+    "fr": [
+      {
+        "name": "Taille du collier",
+        "how": "Vérifiez le diamètre de votre guidon à l'endroit où ira la sonnette, souvent 22,2 mm près de la poignée. Certaines sont prévues pour le centre, plus large, en 31,8 mm."
+      },
+      {
+        "name": "Réglementation locale",
+        "how": "Vérifiez ce qui est exigé là où vous roulez. Dans certains pays, la sonnette est obligatoire."
+      }
+    ],
+    "de": [
+      {
+        "name": "Klemmgröße",
+        "how": "Prüfe den Lenkerdurchmesser an der Stelle für die Klingel, oft 22,2 mm nahe am Griff. Manche sind für die breitere Mitte mit 31,8 mm gemacht."
+      },
+      {
+        "name": "Lokale Vorschriften",
+        "how": "Prüfe, was dort vorgeschrieben ist, wo du fährst. In manchen Ländern ist eine Klingel gesetzlich vorgeschrieben."
+      }
+    ],
+    "es": [
+      {
+        "name": "Medida de la abrazadera",
+        "how": "Comprueba el diámetro de tu manillar donde irá el timbre, a menudo 22,2 mm cerca del puño. Algunos están hechos para la zona central más ancha, de 31,8 mm."
+      },
+      {
+        "name": "Normativa local",
+        "how": "Comprueba qué se exige donde circulas. En algunos países, el timbre es obligatorio por ley."
+      }
+    ]
+  },
+  "dynamo-hub": {
+    "art": "hub-spacing",
+    "en": [
+      {
+        "name": "Axle and spacing",
+        "how": "Match your fork, such as 100 mm with a quick release or 12x100 mm with a thru-axle."
+      },
+      {
+        "name": "Spoke holes and brake",
+        "how": "The hub's number of holes must match your rim, and it must suit your brakes: disc or rim. Usually this means building a new wheel, so ask a shop for a price."
+      },
+      {
+        "name": "Output and lights",
+        "how": "Most hubs give 6 V and 3 W. Choose lights made for a dynamo with that rating, because ordinary battery lights will not work with it."
+      }
+    ],
+    "it": [
+      {
+        "name": "Asse e larghezza",
+        "how": "Scegli in base alla forcella, per esempio 100 mm con sgancio rapido o 12x100 mm con perno passante."
+      },
+      {
+        "name": "Fori e freno",
+        "how": "Il numero di fori del mozzo deve corrispondere al cerchio e il mozzo deve essere adatto ai freni: a disco o sul cerchio. Di solito serve costruire una ruota nuova, quindi chiedi un preventivo a un negozio."
+      },
+      {
+        "name": "Potenza e luci",
+        "how": "La maggior parte dei mozzi eroga 6 V e 3 W. Scegli luci fatte per dinamo con questi valori, perché le normali luci a batteria non funzionano."
+      }
+    ],
+    "fr": [
+      {
+        "name": "Axe et largeur",
+        "how": "Choisissez selon votre fourche, par exemple 100 mm avec un blocage rapide ou 12x100 mm avec un axe traversant."
+      },
+      {
+        "name": "Trous de rayons et frein",
+        "how": "Le nombre de trous du moyeu doit correspondre à votre jante, et le moyeu doit convenir à vos freins : à disque ou sur jante. Cela implique généralement de monter une nouvelle roue : demandez donc un prix à un atelier."
+      },
+      {
+        "name": "Puissance et éclairage",
+        "how": "La plupart des moyeux fournissent 6 V et 3 W. Choisissez un éclairage conçu pour une dynamo de cette puissance, car un éclairage ordinaire à piles ne fonctionne pas avec."
+      }
+    ],
+    "de": [
+      {
+        "name": "Achse und Einbaubreite",
+        "how": "Richte dich nach deiner Gabel, etwa 100 mm mit Schnellspanner oder 12x100 mm mit Steckachse."
+      },
+      {
+        "name": "Speichenlöcher und Bremse",
+        "how": "Die Lochzahl der Nabe muss zu deiner Felge passen und die Nabe zu deinen Bremsen: Scheibe oder Felge. Meist heißt das, dass ein neues Laufrad aufgebaut wird, frag also in einer Werkstatt nach dem Preis."
+      },
+      {
+        "name": "Leistung und Leuchten",
+        "how": "Die meisten Naben liefern 6 V und 3 W. Wähle Leuchten, die für einen Dynamo mit diesen Werten gemacht sind, denn normale Batterieleuchten funktionieren damit nicht."
+      }
+    ],
+    "es": [
+      {
+        "name": "Eje y separación",
+        "how": "Debe coincidir con tu horquilla, como 100 mm con cierre rápido o 12x100 mm con eje pasante."
+      },
+      {
+        "name": "Agujeros de radios y freno",
+        "how": "El número de agujeros del buje debe coincidir con tu llanta, y debe ser adecuado para tus frenos: de disco o de llanta. Normalmente esto supone montar una rueda nueva, así que pide precio en un taller."
+      },
+      {
+        "name": "Potencia y luces",
+        "how": "La mayoría de los bujes dan 6 V y 3 W. Elige luces hechas para dinamo con esos valores, porque las luces normales de batería no funcionan con él."
+      }
+    ]
+  }
+}

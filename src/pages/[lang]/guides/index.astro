@@ -1,0 +1,45 @@
+---
+import Base from '../../../layouts/Base.astro';
+import { GuideDrawing } from '../../../art/guides';
+import { guides } from '../../../data/catalog';
+import { areaIds } from '../../../data/schema';
+import { areaNames, guideHref, langPaths, strings, type Locale } from '../../../i18n';
+
+export const getStaticPaths = langPaths;
+const lang = Astro.params.lang as Locale;
+const t = strings[lang];
+const topics = areaIds.filter((topic) => guides.some((guide) => guide.topic === topic));
+const difficulty = { easy: t.guideEasy, medium: t.guideMedium, hard: t.guideHard };
+---
+
+<Base lang={lang} title={t.guidesTitle} description={t.guidesIntro} preview="guides">
+  <div class="hero">
+    <h1>{t.guidesTitle}</h1>
+    <p>{t.guidesIntro}</p>
+  </div>
+  {topics.map((topic) => (
+    <section class="tool-level">
+      <h2>{areaNames[lang][topic]}</h2>
+      <ul class="tool-grid">
+        {guides
+          .filter((guide) => guide.topic === topic)
+          .map((guide) => (
+            <li>
+              <a class="tool-card" href={guideHref(lang, guide.id)} data-guide={guide.id}>
+                <GuideDrawing id={guide.cover} lang={lang} />
+                <div>
+                  <h3>{guide.text[lang].title}</h3>
+                  <p class="guide-meta">
+                    <span>{difficulty[guide.difficulty]}</span>
+                    <span>{t.guideMinutes.replace('{n}', String(guide.minutes))}</span>
+                  </p>
+                  <p class="guide-meta guide-bikes">{guide.bikes.map((b) => t.bikes[b].name).join(' · ')}</p>
+                  <p>{guide.text[lang].summary}</p>
+                </div>
+              </a>
+            </li>
+          ))}
+      </ul>
+    </section>
+  ))}
+</Base>

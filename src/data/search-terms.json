@@ -1,0 +1,2434 @@
+{
+  "frame": {
+    "en": [
+      "main triangle",
+      "big tubes in the middle",
+      "top tube",
+      "down tube",
+      "seat tube",
+      "chain stay",
+      "seat stay",
+      "crack in the bike"
+    ],
+    "it": [
+      "triangolo principale",
+      "tubi grandi al centro",
+      "tubo orizzontale",
+      "tubo obliquo",
+      "tubo sella",
+      "fodero",
+      "crepa nella bici"
+    ],
+    "fr": [
+      "triangle principal",
+      "gros tubes au milieu du vélo",
+      "tube horizontal",
+      "tube diagonal",
+      "tube oblique",
+      "tube de selle",
+      "base",
+      "hauban",
+      "fissure sur le vélo"
+    ],
+    "de": [
+      "Rahmendreieck",
+      "dicke Rohre in der Mitte",
+      "Oberrohr",
+      "Unterrohr",
+      "Sitzrohr",
+      "Kettenstrebe",
+      "Sitzstrebe",
+      "Riss im Fahrrad",
+      "Riss im Rahmen"
+    ],
+    "es": [
+      "triángulo principal",
+      "tubos grandes del centro",
+      "tubo superior",
+      "tubo diagonal",
+      "tubo del sillín",
+      "vainas",
+      "tirantes",
+      "grieta en el cuadro",
+      "bici rajada"
+    ]
+  },
+  "fork": {
+    "en": ["holds the front wheel", "two legs around the front wheel", "front wheel holder", "steerer tube"],
+    "it": ["tiene la ruota anteriore", "due steli attorno alla ruota davanti", "cannotto"],
+    "fr": [
+      "ce qui tient la roue avant",
+      "deux bras autour de la roue avant",
+      "support de roue avant",
+      "pivot de fourche"
+    ],
+    "de": ["hält das Vorderrad", "zwei Beine am Vorderrad", "Halterung fürs Vorderrad", "Gabelschaft"],
+    "es": [
+      "lo que sujeta la rueda delantera",
+      "dos patas a los lados de la rueda delantera",
+      "soporte de la rueda de delante",
+      "tubo de la horquilla",
+      "caña de la horquilla"
+    ]
+  },
+  "headset": {
+    "en": [
+      "steering feels loose",
+      "handlebar knocks or wobbles",
+      "bearings in the head tube",
+      "spacers under the stem",
+      "steering sticks"
+    ],
+    "it": [
+      "sterzo lento",
+      "gioco dello sterzo",
+      "manubrio che balla",
+      "cuscinetti nel tubo sterzo",
+      "spessori sotto l'attacco",
+      "sterzo che si blocca"
+    ],
+    "fr": [
+      "direction qui a du jeu",
+      "guidon qui claque",
+      "guidon qui bouge",
+      "roulements dans la douille de direction",
+      "entretoises sous la potence",
+      "bagues sous la potence",
+      "direction qui accroche",
+      "direction dure"
+    ],
+    "de": [
+      "Lenkung hat Spiel",
+      "Lenker klackert",
+      "Lenker wackelt",
+      "Lager im Steuerrohr",
+      "Spacer unter dem Vorbau",
+      "Lenkung klemmt"
+    ],
+    "es": [
+      "dirección floja",
+      "la dirección tiene holgura",
+      "el manillar golpea o baila",
+      "rodamientos de la dirección",
+      "espaciadores debajo de la potencia",
+      "la dirección se agarrota"
+    ]
+  },
+  "seatpost": {
+    "en": [
+      "holds the saddle",
+      "saddle height",
+      "saddle slips down",
+      "tube under the seat",
+      "raise the seat",
+      "seatpost diameter",
+      "what size seatpost"
+    ],
+    "it": [
+      "tiene la sella",
+      "altezza della sella",
+      "sella che scende",
+      "sella che scivola",
+      "tubo sotto la sella",
+      "alzare la sella",
+      "diametro del reggisella",
+      "che misura di reggisella"
+    ],
+    "fr": [
+      "ce qui tient la selle",
+      "hauteur de selle",
+      "la selle descend toute seule",
+      "tube sous la selle",
+      "monter la selle",
+      "diamètre tige de selle",
+      "quelle taille de tige de selle"
+    ],
+    "de": [
+      "hält den Sattel",
+      "Sattelhöhe",
+      "Sattel rutscht runter",
+      "Rohr unter dem Sattel",
+      "Sattel höher stellen",
+      "Durchmesser Sattelstütze",
+      "welche Größe Sattelstütze"
+    ],
+    "es": [
+      "lo que sujeta el sillín",
+      "altura del sillín",
+      "el sillín se baja solo",
+      "tubo debajo del asiento",
+      "subir el sillín",
+      "diámetro de la tija",
+      "qué medida de tija"
+    ]
+  },
+  "saddle": {
+    "en": ["where you sit", "seat", "uncomfortable seat", "rails under the seat"],
+    "it": ["dove ti siedi", "sedile", "sella scomoda", "binari"],
+    "fr": ["là où on s'assoit", "siège", "selle inconfortable", "mal aux fesses", "rails sous la selle"],
+    "de": ["worauf man sitzt", "Sitz", "unbequemer Sattel", "Hintern tut weh", "Streben unter dem Sattel"],
+    "es": [
+      "donde te sientas",
+      "asiento",
+      "sillín incómodo",
+      "me duele al sentarme",
+      "raíles del sillín",
+      "rieles debajo del asiento"
+    ]
+  },
+  "stem": {
+    "en": [
+      "connects the handlebar to the fork",
+      "short arm holding the handlebar",
+      "handlebar height",
+      "handlebar reach"
+    ],
+    "it": ["collega il manubrio alla forcella", "braccio corto che tiene il manubrio", "altezza del manubrio"],
+    "fr": ["relie le guidon à la fourche", "petit bras qui tient le guidon", "hauteur du guidon", "distance du guidon"],
+    "de": ["verbindet Lenker und Gabel", "kurzer Arm am Lenker", "Lenkerhöhe", "Lenker näher heranholen"],
+    "es": [
+      "une el manillar con la horquilla",
+      "pieza corta que sujeta el manillar",
+      "altura del manillar",
+      "alcance del manillar",
+      "avance del manillar"
+    ]
+  },
+  "handlebar": {
+    "en": ["what you hold to steer", "curved bars", "steering bar"],
+    "it": ["quello che impugni per sterzare", "barra curva", "piega curva"],
+    "fr": ["ce qu'on tient pour tourner", "guidon courbé", "barre pour diriger", "cintre route"],
+    "de": ["woran man lenkt", "gebogener Lenker", "Lenkstange"],
+    "es": ["lo que agarras para girar", "manubrio", "manillar curvo", "barra para dirigir la bici"]
+  },
+  "bar-tape": {
+    "en": ["wrap on the handlebar", "padding on the bars", "grip on the handlebar", "sticky handlebar cover"],
+    "it": ["rivestimento del manubrio", "imbottitura del manubrio", "presa sul manubrio"],
+    "fr": [
+      "ruban sur le guidon",
+      "guidoline",
+      "rembourrage du cintre",
+      "prise en main du guidon",
+      "ruban collant sur le guidon"
+    ],
+    "de": ["Band am Lenker", "Polster am Lenker", "Griff am Rennlenker", "Lenker klebt"],
+    "es": [
+      "forro del manillar",
+      "acolchado del manillar",
+      "agarre del manillar",
+      "cinta pegajosa del manillar",
+      "encintado"
+    ]
+  },
+  "shift-brake-lever": {
+    "en": ["brake lever", "shifter", "gear lever", "change gears", "lever on the handlebar", "lever reaches the bar"],
+    "it": ["leva del freno", "leva del cambio", "levette", "cambiare marcia", "leva sul manubrio", "manettino"],
+    "fr": [
+      "levier de frein",
+      "manette de vitesses",
+      "levier de vitesses",
+      "changer de vitesse",
+      "levier sur le guidon",
+      "le levier touche le guidon",
+      "cocotte"
+    ],
+    "de": [
+      "Bremshebel Rennrad",
+      "Schalthebel Rennrad",
+      "Hebel zum Schalten",
+      "schalten und bremsen",
+      "Hebel am Lenker",
+      "Hebel geht bis zum Lenker durch"
+    ],
+    "es": [
+      "maneta de freno",
+      "palanca de cambio",
+      "cambiar de marcha",
+      "palanca en el manillar",
+      "la maneta llega al manillar",
+      "sti"
+    ]
+  },
+  "pedals": {
+    "en": ["where your feet go", "foot platform", "cleats", "clip in shoes"],
+    "it": ["dove vanno i piedi", "tacchette", "agganciare le scarpe"],
+    "fr": ["où on met les pieds", "appui pour les pieds", "cales", "s'attacher aux pédales", "chaussures automatiques"],
+    "de": ["wo die Füße draufkommen", "Trittfläche", "Cleats", "Schuhplatten", "einklicken"],
+    "es": ["donde van los pies", "plataforma para el pie", "calas", "zapatillas con calas", "pedales automáticos"]
+  },
+  "crankset": {
+    "en": ["arms the pedals attach to", "pedal arms", "clicking when pedaling", "crank arm"],
+    "it": ["bracci dei pedali", "leve dei pedali", "clic quando pedali", "pedivella"],
+    "fr": [
+      "bras où sont fixées les pédales",
+      "bras des pédales",
+      "clic en pédalant",
+      "cliquetis en pédalant",
+      "manivelle"
+    ],
+    "de": ["Arme, an denen die Pedale sitzen", "Pedalarme", "Klicken beim Treten", "Kurbelarm", "Kurbel"],
+    "es": [
+      "brazos de los pedales",
+      "donde se enroscan los pedales",
+      "clic al pedalear",
+      "ruido al pedalear",
+      "biela",
+      "manivela"
+    ]
+  },
+  "chainrings": {
+    "en": ["big front gears", "large toothed wheels at the front", "front cogs", "worn teeth at the front"],
+    "it": ["ingranaggi grandi davanti", "ruote dentate anteriori", "denti consumati davanti"],
+    "fr": ["gros pignons à l'avant", "grandes roues dentées à l'avant", "vitesses à l'avant", "dents usées à l'avant"],
+    "de": [
+      "große Zahnräder vorne",
+      "große Zahnkränze vorne",
+      "vordere Zahnräder",
+      "abgenutzte Zähne vorne",
+      "Kettenblatt"
+    ],
+    "es": [
+      "engranajes grandes de delante",
+      "ruedas dentadas grandes delante",
+      "platos de delante",
+      "catalina",
+      "dientes gastados delante"
+    ]
+  },
+  "bottom-bracket": {
+    "en": [
+      "creaking when pedaling",
+      "bearings inside the frame",
+      "cranks wobble",
+      "what the cranks spin on",
+      "creak under load",
+      "which bottom bracket",
+      "bottom bracket standard"
+    ],
+    "it": [
+      "scricchiolio quando pedali",
+      "scricchiolii pedalando",
+      "cuscinetti dentro il telaio",
+      "pedivelle con gioco",
+      "quale movimento centrale",
+      "standard del movimento"
+    ],
+    "fr": [
+      "craquement en pédalant",
+      "ça grince quand je pédale",
+      "roulements dans le cadre",
+      "manivelles qui ont du jeu",
+      "ce qui fait tourner les manivelles",
+      "craque quand j'appuie fort",
+      "quel boîtier de pédalier",
+      "standard boîtier de pédalier"
+    ],
+    "de": [
+      "Knarzen beim Treten",
+      "Knacken beim Treten",
+      "Lager im Rahmen",
+      "Kurbel wackelt",
+      "worauf sich die Kurbel dreht",
+      "knarzt unter Last",
+      "welches Tretlager",
+      "Tretlager Standard",
+      "Innenlager"
+    ],
+    "es": [
+      "crujido al pedalear",
+      "cruje al pedalear fuerte",
+      "rodamientos dentro del cuadro",
+      "las bielas bailan",
+      "sobre qué giran las bielas",
+      "qué eje de pedalier",
+      "tipos de pedalier",
+      "bsa",
+      "press fit"
+    ]
+  },
+  "chain": {
+    "en": [
+      "metal links",
+      "skipping gears",
+      "chain skips",
+      "chain stretch",
+      "chain fell off",
+      "rusty chain",
+      "which chain to buy",
+      "number of speeds",
+      "chain keeps skipping"
+    ],
+    "it": [
+      "maglie metalliche",
+      "catena che salta",
+      "catena allungata",
+      "catena caduta",
+      "catena arrugginita",
+      "quale catena comprare",
+      "numero di velocità"
+    ],
+    "fr": [
+      "maillons en métal",
+      "les vitesses sautent",
+      "la chaîne saute",
+      "chaîne qui saute",
+      "chaîne allongée",
+      "chaîne tombée",
+      "déraillé",
+      "chaîne rouillée",
+      "quelle chaîne acheter",
+      "nombre de vitesses"
+    ],
+    "de": [
+      "Metallglieder",
+      "Kette springt",
+      "Gänge springen",
+      "Kette längt sich",
+      "Kette abgesprungen",
+      "Kette rostig",
+      "welche Kette kaufen",
+      "Anzahl Gänge",
+      "wie viel fach"
+    ],
+    "es": [
+      "eslabones de metal",
+      "saltan las marchas",
+      "la cadena salta",
+      "cadena estirada",
+      "se sale la cadena",
+      "se ha caído la cadena",
+      "cadena oxidada",
+      "qué cadena comprar",
+      "número de velocidades"
+    ]
+  },
+  "cassette": {
+    "en": [
+      "rear gears",
+      "cogs on the back wheel",
+      "gears on the rear wheel",
+      "toothed wheels at the back",
+      "chain skips",
+      "stack of sprockets",
+      "which cassette",
+      "tooth range",
+      "chain keeps skipping"
+    ],
+    "it": [
+      "ingranaggi posteriori",
+      "ruote dentate dietro",
+      "rapporti sulla ruota posteriore",
+      "catena che salta",
+      "quale pacco pignoni",
+      "gamma di denti"
+    ],
+    "fr": [
+      "vitesses arrière",
+      "pignons sur la roue arrière",
+      "vitesses sur la roue arrière",
+      "roues dentées à l'arrière",
+      "la chaîne saute",
+      "chaîne qui saute",
+      "empilement de pignons",
+      "quelle cassette",
+      "nombre de dents"
+    ],
+    "de": [
+      "hintere Gänge",
+      "Ritzel am Hinterrad",
+      "Gänge am Hinterrad",
+      "Zahnräder hinten",
+      "Kette springt",
+      "Ritzelpaket",
+      "welche Kassette",
+      "Zähnezahl",
+      "Abstufung"
+    ],
+    "es": [
+      "marchas de atrás",
+      "piñones de la rueda trasera",
+      "piñonera",
+      "ruedas dentadas de atrás",
+      "la cadena salta",
+      "conjunto de piñones",
+      "qué cassette comprar",
+      "cuántos dientes",
+      "casete"
+    ]
+  },
+  "front-derailleur": {
+    "en": ["moves the chain at the front", "cage around the chain", "chain rubs at the front", "front shifting"],
+    "it": ["sposta la catena davanti", "gabbia intorno alla catena", "catena che sfrega davanti"],
+    "fr": [
+      "déplace la chaîne à l'avant",
+      "fourchette autour de la chaîne",
+      "la chaîne frotte à l'avant",
+      "changer de plateau"
+    ],
+    "de": ["bewegt die Kette vorne", "Käfig um die Kette", "Kette schleift vorne", "vorne schalten"],
+    "es": [
+      "mueve la cadena delante",
+      "jaula alrededor de la cadena",
+      "la cadena roza delante",
+      "cambio de delante",
+      "no entra el plato grande"
+    ]
+  },
+  "rear-derailleur": {
+    "en": ["rear shifting", "moves the chain at the back", "spring arm that keeps the chain tight"],
+    "it": ["sposta la catena dietro", "braccio a molla che tiene tesa la catena"],
+    "fr": ["changement de vitesse à l'arrière", "déplace la chaîne à l'arrière", "bras à ressort qui tend la chaîne"],
+    "de": ["hinten schalten", "bewegt die Kette hinten", "Federarm, der die Kette spannt", "Kettenspanner"],
+    "es": [
+      "cambio de atrás",
+      "mueve la cadena atrás",
+      "brazo con muelle que tensa la cadena",
+      "descarrilador trasero",
+      "no cambian bien las marchas"
+    ]
+  },
+  "derailleur-hanger": {
+    "en": [
+      "hanger",
+      "bent hanger",
+      "small plate holding the derailleur",
+      "bent after a crash",
+      "bike fell on the right side",
+      "shifting bad after a fall",
+      "part that bends to protect the frame",
+      "find the right hanger",
+      "which hanger"
+    ],
+    "it": [
+      "forcellino",
+      "forcellino piegato",
+      "piastrina che tiene il cambio",
+      "piegato dopo una caduta",
+      "bici caduta sul lato destro",
+      "cambia male dopo una caduta",
+      "trovare il forcellino giusto",
+      "quale forcellino"
+    ],
+    "fr": [
+      "patte",
+      "patte tordue",
+      "petite plaque qui tient le dérailleur",
+      "tordu après une chute",
+      "vélo tombé côté droit",
+      "vitesses qui passent mal après une chute",
+      "pièce qui plie pour protéger le cadre",
+      "trouver la bonne patte",
+      "quelle patte de dérailleur"
+    ],
+    "de": [
+      "Schaltauge verbogen",
+      "verbogenes Schaltauge",
+      "kleine Platte am Schaltwerk",
+      "nach Sturz verbogen",
+      "Fahrrad auf die rechte Seite gefallen",
+      "schaltet schlecht nach Sturz",
+      "Teil, das sich verbiegt und den Rahmen schützt",
+      "passendes Schaltauge finden",
+      "welches Schaltauge"
+    ],
+    "es": [
+      "patilla",
+      "patilla doblada",
+      "plaquita que sujeta el cambio",
+      "doblado tras una caída",
+      "la bici cayó sobre el lado derecho",
+      "cambia mal después de una caída",
+      "pieza que se dobla para proteger el cuadro",
+      "encontrar la patilla correcta",
+      "qué patilla necesito",
+      "colgador del cambio"
+    ]
+  },
+  "shift-cable": {
+    "en": ["gear wire", "slow shifting", "frayed wire", "cable for the gears", "sluggish gears"],
+    "it": ["filo del cambio", "cambiata lenta", "cavo sfilacciato", "cavo per i rapporti", "cambio pigro"],
+    "fr": [
+      "fil des vitesses",
+      "vitesses lentes",
+      "câble effiloché",
+      "câble pour les vitesses",
+      "les vitesses passent mal"
+    ],
+    "de": [
+      "Draht für die Schaltung",
+      "schaltet langsam",
+      "ausgefranster Zug",
+      "Kabel für die Gänge",
+      "Schaltung träge",
+      "Schaltkabel"
+    ],
+    "es": [
+      "cable de las marchas",
+      "cambia lento",
+      "cable deshilachado",
+      "cable del cambio",
+      "las marchas van perezosas",
+      "funda rota"
+    ]
+  },
+  "disc-rotor": {
+    "en": [
+      "metal disc on the wheel",
+      "shiny disc at the hub",
+      "brake disc",
+      "warped disc",
+      "brake rub",
+      "what the pads grip",
+      "measure rotor",
+      "rotor size"
+    ],
+    "it": [
+      "disco metallico sulla ruota",
+      "disco al centro della ruota",
+      "disco storto",
+      "disco che sfrega",
+      "misura del disco",
+      "misurare il disco"
+    ],
+    "fr": [
+      "disque en métal sur la roue",
+      "disque brillant sur le moyeu",
+      "disque de frein",
+      "disque voilé",
+      "le frein frotte",
+      "ce que pincent les plaquettes",
+      "mesurer le disque",
+      "taille du disque"
+    ],
+    "de": [
+      "Metallscheibe am Laufrad",
+      "glänzende Scheibe an der Nabe",
+      "Bremsscheibe",
+      "Scheibe verzogen",
+      "Bremse schleift",
+      "Scheibe schleift",
+      "was die Beläge greifen",
+      "Bremsscheibe messen",
+      "Scheibengröße"
+    ],
+    "es": [
+      "disco de metal en la rueda",
+      "disco brillante en el buje",
+      "disco de freno",
+      "disco torcido",
+      "disco alabeado",
+      "el freno roza",
+      "lo que aprietan las pastillas",
+      "medir el disco",
+      "tamaño del disco"
+    ]
+  },
+  "brake-caliper": {
+    "en": [
+      "box that holds the pads",
+      "block near the disc",
+      "brake housing",
+      "stuck pistons",
+      "pistons",
+      "brake rubbing"
+    ],
+    "it": ["scatola che contiene le pastiglie", "blocco vicino al disco", "pistoncini bloccati", "freno che sfrega"],
+    "fr": [
+      "boîtier qui tient les plaquettes",
+      "bloc près du disque",
+      "corps du frein",
+      "pistons bloqués",
+      "pistons",
+      "le frein frotte"
+    ],
+    "de": [
+      "Gehäuse für die Beläge",
+      "Klotz an der Scheibe",
+      "Bremsengehäuse",
+      "Kolben klemmen",
+      "Kolben",
+      "Bremse schleift"
+    ],
+    "es": [
+      "caja que sujeta las pastillas",
+      "bloque junto al disco",
+      "cuerpo del freno",
+      "pistones atascados",
+      "pistones",
+      "el freno roza",
+      "mordaza del freno",
+      "cáliper"
+    ]
+  },
+  "brake-pads": {
+    "en": [
+      "what grips the rotor",
+      "squeaky brakes",
+      "squealing brakes",
+      "worn brakes",
+      "friction blocks",
+      "brakes are noisy",
+      "brakes not stopping"
+    ],
+    "it": [
+      "cosa stringe il disco",
+      "freni che fischiano",
+      "freni rumorosi",
+      "freni consumati",
+      "freni che non frenano",
+      "blocchetti"
+    ],
+    "fr": [
+      "ce qui pince le disque",
+      "frein qui couine",
+      "frein qui siffle",
+      "freins usés",
+      "blocs de friction",
+      "freins bruyants",
+      "ça ne freine plus",
+      "le vélo ne freine plus"
+    ],
+    "de": [
+      "was die Scheibe greift",
+      "Bremse quietscht",
+      "Bremsen quietschen",
+      "Bremsen abgenutzt",
+      "Bremsklötze Scheibenbremse",
+      "Bremsen machen Geräusche",
+      "Bremse bremst nicht mehr"
+    ],
+    "es": [
+      "lo que aprieta el disco",
+      "los frenos chirrían",
+      "ruido al frenar",
+      "frenos gastados",
+      "bloques de fricción",
+      "frenos ruidosos",
+      "la bici no frena",
+      "zapatas del disco"
+    ]
+  },
+  "brake-line": {
+    "en": ["spongy brakes", "soft brake lever", "hose to the brake", "oil leak from the brake", "brake fluid"],
+    "it": ["freno spugnoso", "leva morbida", "tubo verso il freno", "perdita d'olio dal freno", "fluido freni"],
+    "fr": [
+      "freins spongieux",
+      "freins mous",
+      "levier de frein mou",
+      "tuyau du frein",
+      "fuite d'huile au frein",
+      "liquide de frein"
+    ],
+    "de": [
+      "schwammige Bremse",
+      "Bremse schwammig",
+      "weicher Bremshebel",
+      "Schlauch zur Bremse",
+      "Öl tritt an der Bremse aus",
+      "Bremsflüssigkeit"
+    ],
+    "es": [
+      "frenos esponjosos",
+      "maneta de freno blanda",
+      "manguera del freno",
+      "tubo del freno",
+      "fuga de aceite en el freno",
+      "líquido de frenos"
+    ]
+  },
+  "tire": {
+    "en": [
+      "rubber around the wheel",
+      "tyre",
+      "outer rubber",
+      "flat tire",
+      "tire size",
+      "grip on the road",
+      "worn rubber",
+      "what size tire",
+      "which tire to buy"
+    ],
+    "it": [
+      "gomma intorno alla ruota",
+      "gomma a terra",
+      "misura della gomma",
+      "gomma consumata",
+      "pneumatico bucato",
+      "che misura di copertone",
+      "quale copertone comprare"
+    ],
+    "fr": [
+      "caoutchouc autour de la roue",
+      "pneumatique",
+      "caoutchouc extérieur",
+      "pneu à plat",
+      "pneu crevé",
+      "taille de pneu",
+      "adhérence sur la route",
+      "caoutchouc usé",
+      "quelle taille de pneu",
+      "quel pneu acheter"
+    ],
+    "de": [
+      "Gummi ums Laufrad",
+      "Mantel",
+      "äußeres Gummi",
+      "Platten",
+      "Reifengröße",
+      "Grip auf der Straße",
+      "Profil abgefahren",
+      "welche Reifengröße",
+      "welchen Reifen kaufen",
+      "Reifenbreite"
+    ],
+    "es": [
+      "goma de la rueda",
+      "neumático",
+      "llanta",
+      "goma exterior",
+      "rueda pinchada",
+      "medida de la cubierta",
+      "agarre en la carretera",
+      "goma gastada",
+      "qué medida de cubierta",
+      "qué cubierta comprar",
+      "700x28c"
+    ]
+  },
+  "inner-tube": {
+    "en": [
+      "flat tire",
+      "puncture",
+      "flat",
+      "air inside the tire",
+      "valve",
+      "losing air",
+      "tyre goes flat",
+      "which tube to buy",
+      "valve length"
+    ],
+    "it": [
+      "gomma a terra",
+      "foratura",
+      "bucato",
+      "bucata",
+      "aria dentro la gomma",
+      "valvola",
+      "perde aria",
+      "quale camera comprare",
+      "lunghezza valvola"
+    ],
+    "fr": [
+      "pneu à plat",
+      "crevaison",
+      "crevé",
+      "air dans le pneu",
+      "valve",
+      "perd de l'air",
+      "pneu qui se dégonfle",
+      "quelle chambre à air acheter",
+      "longueur de valve"
+    ],
+    "de": [
+      "Platten",
+      "Reifen platt",
+      "Loch im Reifen",
+      "Luft im Reifen",
+      "Ventil",
+      "verliert Luft",
+      "Reifen verliert Luft",
+      "welchen Schlauch kaufen",
+      "Ventillänge"
+    ],
+    "es": [
+      "pinchazo",
+      "rueda pinchada",
+      "se me ha pinchado la rueda",
+      "llanta ponchada",
+      "aire dentro de la cubierta",
+      "válvula",
+      "pierde aire",
+      "la rueda se desinfla",
+      "qué cámara comprar",
+      "largo de la válvula",
+      "tubo"
+    ]
+  },
+  "rim": {
+    "en": ["metal hoop of the wheel", "outer ring of the wheel", "wheel dent", "wobbly wheel"],
+    "it": ["anello metallico della ruota", "ammaccatura della ruota", "ruota storta"],
+    "fr": ["cercle en métal de la roue", "anneau extérieur de la roue", "roue cabossée", "roue voilée"],
+    "de": ["Metallring am Laufrad", "äußerer Ring am Laufrad", "Delle im Laufrad", "Laufrad eiert", "Felgenflanke"],
+    "es": [
+      "aro de metal de la rueda",
+      "aro",
+      "rin",
+      "borde exterior de la rueda",
+      "abolladura en la rueda",
+      "rueda torcida"
+    ]
+  },
+  "spokes": {
+    "en": ["thin wires in the wheel", "wheel wires", "wobbly wheel", "broken wire in the wheel", "wheel out of true"],
+    "it": ["fili sottili nella ruota", "fili della ruota", "ruota storta", "ruota che sbanda", "raggio rotto"],
+    "fr": [
+      "fils fins dans la roue",
+      "fils de la roue",
+      "roue voilée",
+      "fil cassé dans la roue",
+      "rayon cassé",
+      "voile dans la roue"
+    ],
+    "de": [
+      "dünne Drähte im Laufrad",
+      "Drähte im Rad",
+      "Laufrad eiert",
+      "Draht im Laufrad gebrochen",
+      "Laufrad hat einen Schlag",
+      "Acht im Rad"
+    ],
+    "es": [
+      "varillas finas de la rueda",
+      "alambres de la rueda",
+      "rayos",
+      "rueda descentrada",
+      "radio roto",
+      "se ha roto un alambre de la rueda",
+      "rueda que baila"
+    ]
+  },
+  "hub": {
+    "en": [
+      "center of the wheel",
+      "middle of the wheel",
+      "wheel bearings",
+      "axle",
+      "wheel does not spin freely",
+      "coasting",
+      "rear wheel engagement"
+    ],
+    "it": ["centro della ruota", "cuscinetti della ruota", "asse", "perno", "ruota che non gira bene"],
+    "fr": [
+      "centre de la roue",
+      "milieu de la roue",
+      "roulements de roue",
+      "axe",
+      "la roue tourne mal",
+      "roue libre",
+      "la roue arrière n'accroche pas"
+    ],
+    "de": [
+      "Mitte vom Laufrad",
+      "Radmitte",
+      "Radlager",
+      "Achse",
+      "Laufrad dreht nicht frei",
+      "rollen ohne Treten",
+      "Freilauf greift nicht"
+    ],
+    "es": [
+      "centro de la rueda",
+      "parte central de la rueda",
+      "rodamientos de la rueda",
+      "eje de la rueda",
+      "la rueda no gira bien",
+      "rueda libre",
+      "maza",
+      "la rueda trasera no engrana"
+    ]
+  },
+  "hex-keys": {
+    "en": ["allen key", "six sided bolt", "l shaped key", "hexagon bolt", "tighten bolts"],
+    "it": ["brugola", "vite a sei lati", "chiave a L", "vite esagonale", "stringere le viti"],
+    "fr": ["clé Allen", "clé six pans", "clé BTR", "vis à six pans", "clé en L", "vis hexagonale", "serrer les vis"],
+    "de": [
+      "Inbusschlüssel",
+      "Imbusschlüssel",
+      "Inbus",
+      "Schraube mit sechs Kanten",
+      "Sechskantschraube",
+      "L-förmiger Schlüssel",
+      "Schrauben festziehen"
+    ],
+    "es": [
+      "llave Allen",
+      "allen",
+      "tornillo de seis lados",
+      "llave en L",
+      "tornillo hexagonal",
+      "llave hexagonal",
+      "apretar tornillos"
+    ]
+  },
+  "multi-tool": {
+    "en": ["tool to carry on a ride", "pocket tool", "folding tool", "roadside repair"],
+    "it": ["attrezzo da portare in bici", "attrezzo tascabile", "riparazione in strada"],
+    "fr": ["outil à emporter en sortie", "outil de poche", "outil pliant", "réparer en route"],
+    "de": ["Werkzeug für unterwegs", "Taschenwerkzeug", "Klappwerkzeug", "Reparatur unterwegs", "Panne unterwegs"],
+    "es": [
+      "herramienta para llevar en ruta",
+      "herramienta de bolsillo",
+      "herramienta plegable",
+      "arreglo en plena ruta",
+      "multiherramienta"
+    ]
+  },
+  "tire-levers": {
+    "en": ["take off a tire", "remove a tire", "get the tire off the rim", "plastic levers", "fix a flat"],
+    "it": ["togliere il copertone", "smontare la gomma", "leve di plastica", "riparare una foratura"],
+    "fr": [
+      "enlever un pneu",
+      "retirer un pneu",
+      "sortir le pneu de la jante",
+      "leviers en plastique",
+      "réparer une crevaison"
+    ],
+    "de": ["Reifen abnehmen", "Reifen runterbekommen", "Reifen von der Felge lösen", "Plastikhebel", "Platten flicken"],
+    "es": [
+      "quitar una cubierta",
+      "sacar la cubierta",
+      "sacar la cubierta de la llanta",
+      "palancas de plástico",
+      "arreglar un pinchazo",
+      "espátulas para cubierta"
+    ]
+  },
+  "floor-pump": {
+    "en": ["pump", "inflate tires", "pump up a tire", "pressure gauge", "air pump", "tire pressure"],
+    "it": ["pompa", "gonfiare le gomme", "pompa per gonfiare", "manometro", "pressione delle gomme"],
+    "fr": ["pompe", "gonfler les pneus", "gonfler un pneu", "manomètre", "pompe à vélo", "pression des pneus"],
+    "de": ["Pumpe", "Reifen aufpumpen", "Luft aufpumpen", "Manometer", "Luftpumpe", "Reifendruck", "Fahrradpumpe"],
+    "es": [
+      "bomba",
+      "inflar las ruedas",
+      "hinchar las ruedas",
+      "manómetro",
+      "bomba de aire",
+      "presión de las ruedas",
+      "inflador"
+    ]
+  },
+  "patch-kit": {
+    "en": ["fix a puncture", "repair a flat", "patches", "glue for a tube", "hole in the tube"],
+    "it": ["riparare una foratura", "toppe", "mastice", "buco nella camera d'aria"],
+    "fr": [
+      "réparer une crevaison",
+      "réparer un pneu crevé",
+      "rustines",
+      "colle pour chambre à air",
+      "trou dans la chambre à air"
+    ],
+    "de": ["Loch flicken", "Platten reparieren", "Flicken", "Kleber für Schlauch", "Loch im Schlauch"],
+    "es": [
+      "arreglar un pinchazo",
+      "reparar un pinchazo",
+      "parches",
+      "cola para la cámara",
+      "agujero en la cámara",
+      "parchear la cámara"
+    ]
+  },
+  "chain-checker": {
+    "en": ["measure chain wear", "is my chain worn", "when to replace the chain", "chain gauge"],
+    "it": ["misurare l'usura della catena", "catena usurata", "quando cambiare la catena"],
+    "fr": ["mesurer l'usure de la chaîne", "ma chaîne est-elle usée", "quand changer la chaîne", "jauge de chaîne"],
+    "de": ["Kettenverschleiß messen", "ist meine Kette verschlissen", "wann Kette wechseln", "Kettenlehre"],
+    "es": ["medir el desgaste de la cadena", "mi cadena está gastada", "cuándo cambiar la cadena", "galga de cadena"]
+  },
+  "screwdrivers": {
+    "en": ["adjust limit screws", "small screws on the derailleur", "cross head", "phillips"],
+    "it": ["regolare le viti di fine corsa", "viti piccole del cambio", "a croce", "a taglio"],
+    "fr": ["régler les vis de butée", "petites vis sur le dérailleur", "cruciforme", "phillips"],
+    "de": [
+      "Begrenzungsschrauben einstellen",
+      "kleine Schrauben am Schaltwerk",
+      "Kreuzschlitz",
+      "Phillips",
+      "Schraubenzieher"
+    ],
+    "es": [
+      "ajustar tornillos de límite",
+      "tornillitos del cambio",
+      "destornillador de estrella",
+      "phillips",
+      "desarmador"
+    ]
+  },
+  "scissors": {
+    "en": ["cut bar tape", "trim the tape"],
+    "it": ["tagliare il nastro", "rifinire il nastro"],
+    "fr": ["couper le ruban de cintre", "couper la guidoline"],
+    "de": ["Lenkerband schneiden", "Band kürzen"],
+    "es": ["cortar la cinta de manillar", "recortar la cinta"]
+  },
+  "torque-wrench": {
+    "en": ["tighten to newton metres", "how tight should a bolt be", "avoid overtightening", "carbon bolts", "Nm"],
+    "it": ["stringere ai newton metro", "quanto stringere una vite", "non stringere troppo", "viti su carbonio", "Nm"],
+    "fr": ["serrer en newton-mètres", "à quel couple serrer", "éviter de trop serrer", "vis carbone", "Nm"],
+    "de": [
+      "mit Newtonmeter anziehen",
+      "wie fest muss die Schraube",
+      "Schraube nicht überdrehen",
+      "Carbon Schrauben",
+      "Nm"
+    ],
+    "es": [
+      "apretar a newton metro",
+      "cuánto apretar un tornillo",
+      "evitar apretar de más",
+      "tornillos en carbono",
+      "Nm",
+      "par de apriete"
+    ]
+  },
+  "torx-keys": {
+    "en": ["star bolt", "star shaped key", "T25", "T30", "six pointed bolt"],
+    "it": ["vite a stella", "chiave a stella", "T25", "T30"],
+    "fr": ["vis étoile", "clé en étoile", "T25", "T30", "vis à six branches"],
+    "de": ["Sternschraube", "Stern-Schlüssel", "T25", "T30", "Schraube mit sechs Zacken"],
+    "es": ["tornillo de estrella", "llave de estrella", "T25", "T30", "tornillo de seis puntas"]
+  },
+  "bike-stand": {
+    "en": ["hold the bike while working", "bike holder", "lift the wheels off the ground", "work stand"],
+    "it": ["tenere la bici mentre lavori", "sollevare le ruote", "supporto per la bici"],
+    "fr": [
+      "tenir le vélo pendant les réparations",
+      "support de vélo",
+      "décoller les roues du sol",
+      "support de réparation"
+    ],
+    "de": ["Fahrrad beim Schrauben festhalten", "Fahrradhalter", "Laufräder in der Luft", "Arbeitsständer"],
+    "es": [
+      "sujetar la bici mientras trabajas",
+      "soporte para la bici",
+      "levantar las ruedas del suelo",
+      "soporte de taller",
+      "colgar la bici para repararla"
+    ]
+  },
+  "pedal-wrench": {
+    "en": ["remove pedals", "take off the pedals", "15 mm wrench", "stuck pedal"],
+    "it": ["togliere i pedali", "smontare i pedali", "chiave da 15", "pedale bloccato"],
+    "fr": ["enlever les pédales", "démonter les pédales", "clé de 15", "pédale bloquée"],
+    "de": ["Pedale abbauen", "Pedale abschrauben", "15-mm-Schlüssel", "Pedal sitzt fest"],
+    "es": ["quitar los pedales", "sacar los pedales", "llave de 15 mm", "pedal atascado"]
+  },
+  "chain-tool": {
+    "en": ["shorten a chain", "break a chain", "remove a chain link", "push out a chain pin", "make the chain shorter"],
+    "it": ["accorciare la catena", "aprire la catena", "togliere una maglia", "spingere il perno della catena"],
+    "fr": [
+      "raccourcir une chaîne",
+      "casser une chaîne",
+      "enlever un maillon",
+      "sortir l'axe d'un maillon",
+      "chaîne trop longue"
+    ],
+    "de": [
+      "Kette kürzen",
+      "Kette trennen",
+      "Kettenglied entfernen",
+      "Kettenbolzen herausdrücken",
+      "Kette kürzer machen",
+      "Kette öffnen"
+    ],
+    "es": [
+      "acortar la cadena",
+      "romper la cadena",
+      "quitar un eslabón",
+      "sacar un pasador de la cadena",
+      "dejar la cadena más corta",
+      "cortacadenas"
+    ]
+  },
+  "quick-link-pliers": {
+    "en": ["open a quick link", "remove the chain", "master link tool", "take off the chain"],
+    "it": ["aprire la falsa maglia", "togliere la catena", "smontare la catena"],
+    "fr": ["ouvrir un maillon rapide", "retirer la chaîne", "outil maillon rapide", "enlever la chaîne"],
+    "de": ["Kettenschloss öffnen", "Kette abnehmen", "Werkzeug für Kettenschloss", "Kette runternehmen"],
+    "es": [
+      "abrir un eslabón rápido",
+      "quitar la cadena",
+      "herramienta para eslabón maestro",
+      "sacar la cadena",
+      "power link"
+    ]
+  },
+  "chain-whip": {
+    "en": ["hold the cassette still", "stop the cassette spinning", "remove cassette", "chain on a handle"],
+    "it": ["tenere fermo il pacco pignoni", "bloccare i pignoni", "togliere i pignoni"],
+    "fr": ["bloquer la cassette", "empêcher la cassette de tourner", "démonter la cassette", "chaîne sur un manche"],
+    "de": ["Kassette festhalten", "Kassette dreht sich mit", "Kassette abbauen", "Kette am Griff"],
+    "es": ["sujetar el cassette", "que no gire el cassette", "quitar el cassette", "cadena con mango"]
+  },
+  "lockring-tool": {
+    "en": [
+      "tool to remove cassette",
+      "remove the cassette",
+      "take off rear gears",
+      "undo the lockring",
+      "center lock rotor",
+      "remove cogs"
+    ],
+    "it": [
+      "togliere i pignoni",
+      "smontare il pacco pignoni",
+      "svitare la ghiera",
+      "estrattore pignoni",
+      "disco center lock"
+    ],
+    "fr": [
+      "outil pour enlever la cassette",
+      "démonter la cassette",
+      "enlever les pignons arrière",
+      "dévisser l'écrou de cassette",
+      "disque center lock",
+      "retirer les pignons"
+    ],
+    "de": [
+      "Werkzeug zum Kassette abbauen",
+      "Kassette abnehmen",
+      "hintere Gänge abbauen",
+      "Verschlussring lösen",
+      "Center-Lock-Scheibe",
+      "Ritzel abnehmen"
+    ],
+    "es": [
+      "herramienta para quitar el cassette",
+      "quitar el cassette",
+      "sacar los piñones",
+      "aflojar el anillo de cierre",
+      "disco center lock",
+      "desmontar piñones"
+    ]
+  },
+  "adjustable-wrench": {
+    "en": ["spanner", "wrench with a sliding jaw", "wrench that fits any size", "turn a tool"],
+    "it": ["chiave con ganascia", "chiave per qualsiasi misura"],
+    "fr": ["clé anglaise", "clé à mâchoire réglable", "clé toutes tailles", "tourner un outil"],
+    "de": [
+      "Engländer",
+      "Schlüssel mit verstellbarer Backe",
+      "Schlüssel für alle Größen",
+      "Werkzeug drehen",
+      "Maulschlüssel verstellbar"
+    ],
+    "es": [
+      "llave ajustable",
+      "llave con mordaza móvil",
+      "llave para cualquier medida",
+      "girar una herramienta",
+      "perico"
+    ]
+  },
+  "cable-cutters": {
+    "en": ["cut cable", "cut housing", "cut a wire", "trim a cable"],
+    "it": ["tagliare il cavo", "tagliare la guaina", "tagliare il filo"],
+    "fr": ["couper un câble", "couper une gaine", "couper un fil", "raccourcir un câble"],
+    "de": ["Zug schneiden", "Außenhülle schneiden", "Draht schneiden", "Zug kürzen", "Kabel abschneiden"],
+    "es": ["cortar el cable", "cortar la funda", "cortar un alambre", "recortar un cable"]
+  },
+  "pad-spreader": {
+    "en": ["push pistons back", "make room for new pads", "new pads do not fit", "reset pistons"],
+    "it": ["spingere indietro i pistoncini", "spazio per le pastiglie nuove", "pastiglie nuove non entrano"],
+    "fr": [
+      "repousser les pistons",
+      "faire de la place pour les plaquettes",
+      "les plaquettes neuves ne rentrent pas",
+      "écarter les pistons"
+    ],
+    "de": ["Kolben zurückdrücken", "Platz für neue Beläge", "neue Beläge passen nicht", "Kolben zurückstellen"],
+    "es": [
+      "empujar los pistones",
+      "hacer sitio para pastillas nuevas",
+      "las pastillas nuevas no entran",
+      "retraer los pistones"
+    ]
+  },
+  "spoke-wrench": {
+    "en": ["fix a wobbly wheel", "tighten a spoke", "adjust spokes", "true a wheel", "straighten a wheel"],
+    "it": ["sistemare una ruota storta", "stringere un raggio", "regolare i raggi", "centrare la ruota"],
+    "fr": [
+      "réparer une roue voilée",
+      "tendre un rayon",
+      "régler les rayons",
+      "dévoiler une roue",
+      "redresser une roue"
+    ],
+    "de": ["Laufrad eiert", "Speiche nachziehen", "Speichen einstellen", "Laufrad zentrieren", "Acht im Rad beheben"],
+    "es": [
+      "arreglar una rueda que baila",
+      "apretar un radio",
+      "ajustar los radios",
+      "centrar una rueda",
+      "enderezar una rueda"
+    ]
+  },
+  "bottom-bracket-tool": {
+    "en": ["remove the bottom bracket", "replace bb cups", "tool for cups"],
+    "it": ["togliere il movimento centrale", "smontare le calotte"],
+    "fr": ["démonter le boîtier de pédalier", "changer les cuvettes", "outil pour cuvettes"],
+    "de": ["Tretlager ausbauen", "Lagerschalen tauschen", "Werkzeug für Lagerschalen"],
+    "es": ["quitar el eje de pedalier", "cambiar las cazoletas del pedalier", "herramienta para cazoletas"]
+  },
+  "crank-puller": {
+    "en": ["remove crank arm", "crank stuck", "take off the cranks", "square taper"],
+    "it": ["togliere la pedivella", "pedivella bloccata", "smontare le pedivelle", "attacco quadro"],
+    "fr": ["enlever une manivelle", "manivelle bloquée", "démonter les manivelles", "axe carré"],
+    "de": ["Kurbelarm abbauen", "Kurbel sitzt fest", "Kurbel abziehen", "Vierkant"],
+    "es": ["quitar la biela", "biela atascada", "sacar las bielas", "eje cuadrado", "sacabielas"]
+  },
+  "bleed-kit": {
+    "en": [
+      "bleed brakes",
+      "fix spongy brakes",
+      "air in the brakes",
+      "replace brake fluid",
+      "syringe",
+      "soft brake lever"
+    ],
+    "it": ["spurgare i freni", "freno spugnoso", "aria nei freni", "sostituire il fluido", "siringa", "leva morbida"],
+    "fr": [
+      "purger les freins",
+      "réparer des freins spongieux",
+      "freins spongieux",
+      "air dans les freins",
+      "changer le liquide de frein",
+      "seringue",
+      "levier de frein mou"
+    ],
+    "de": [
+      "Bremse entlüften",
+      "schwammige Bremse beheben",
+      "Luft in der Bremse",
+      "Bremsflüssigkeit wechseln",
+      "Spritze",
+      "weicher Bremshebel"
+    ],
+    "es": [
+      "purgar frenos",
+      "arreglar frenos esponjosos",
+      "aire en los frenos",
+      "cambiar el líquido de frenos",
+      "jeringa",
+      "maneta de freno blanda"
+    ]
+  },
+  "hanger-gauge": {
+    "en": ["straighten something bent", "check alignment", "alignment tool"],
+    "it": ["raddrizzare", "controllare allineamento", "strumento di allineamento"],
+    "fr": ["redresser une patte tordue", "vérifier l'alignement", "outil d'alignement"],
+    "de": ["Verbogenes richten", "Ausrichtung prüfen", "Richtwerkzeug"],
+    "es": ["enderezar algo doblado", "comprobar la alineación", "herramienta de alineación", "enderezar la patilla"]
+  },
+  "headset-press": {
+    "en": ["install headset cups", "press bearings into the frame", "fit headset"],
+    "it": ["montare le calotte dello sterzo", "pressare i cuscinetti nel telaio"],
+    "fr": ["monter les cuvettes de direction", "enfoncer les roulements dans le cadre", "poser un jeu de direction"],
+    "de": ["Steuersatzschalen einbauen", "Lager in den Rahmen pressen", "Steuersatz einpressen"],
+    "es": ["montar cazoletas de dirección", "meter rodamientos a presión en el cuadro", "instalar juego de dirección"]
+  },
+  "truing-stand": {
+    "en": ["straighten a wheel", "true a wheel", "wheel building stand", "see wheel wobble"],
+    "it": ["raddrizzare una ruota", "centrare la ruota", "vedere lo sbandamento"],
+    "fr": ["redresser une roue", "dévoiler une roue", "support pour monter une roue", "voir le voile de la roue"],
+    "de": ["Laufrad zentrieren", "Acht rausmachen", "Laufradbau Ständer", "Schlag im Rad sehen"],
+    "es": ["enderezar una rueda", "centrar una rueda", "soporte para montar ruedas", "ver si la rueda baila"]
+  },
+  "cone-wrench": {
+    "en": ["thin wrench", "service a hub", "adjust hub bearings", "hub tool"],
+    "it": ["chiave sottile", "revisionare il mozzo", "regolare i cuscinetti del mozzo", "attrezzo per mozzi"],
+    "fr": ["clé très fine", "entretenir un moyeu", "régler les roulements de moyeu", "outil pour moyeu"],
+    "de": ["dünner Schlüssel", "Nabe warten", "Nabenlager einstellen", "Werkzeug für Nabe"],
+    "es": ["llave muy fina", "revisar el buje", "ajustar rodamientos del buje", "herramienta de buje", "conos del buje"]
+  },
+  "fix-a-flat": {
+    "en": ["fix a flat", "repair a puncture", "flat tire repair", "change a tube", "how to fix a flat tire"],
+    "it": ["riparare una foratura", "riparare una gomma bucata", "cambiare la camera d'aria", "gomma bucata come fare"],
+    "fr": [
+      "réparer une crevaison",
+      "réparer un pneu crevé",
+      "j'ai crevé",
+      "changer une chambre à air",
+      "comment réparer une crevaison"
+    ],
+    "de": [
+      "Platten beheben",
+      "Loch im Schlauch reparieren",
+      "Reifenpanne",
+      "Schlauch wechseln",
+      "Reifen flicken",
+      "Platten reparieren"
+    ],
+    "es": [
+      "arreglar un pinchazo",
+      "reparar un pinchazo",
+      "rueda pinchada",
+      "cambiar la cámara",
+      "cómo arreglar un pinchazo"
+    ]
+  },
+  "replace-brake-pads": {
+    "en": ["change brake pads", "new brake pads", "replace pads", "fit new pads", "bed in pads"],
+    "it": ["cambiare le pastiglie", "pastiglie nuove", "rodaggio pastiglie", "sostituire pastiglie"],
+    "fr": [
+      "changer les plaquettes de frein",
+      "plaquettes neuves",
+      "remplacer les plaquettes",
+      "monter des plaquettes neuves",
+      "roder les plaquettes"
+    ],
+    "de": ["Bremsbeläge wechseln", "neue Bremsbeläge", "Beläge tauschen", "neue Beläge einbauen", "Beläge einbremsen"],
+    "es": [
+      "cambiar pastillas de freno",
+      "pastillas de freno nuevas",
+      "cambiar pastillas",
+      "poner pastillas nuevas",
+      "asentar pastillas"
+    ]
+  },
+  "replace-chain": {
+    "en": ["change the chain", "new chain", "fit a chain", "replace a chain", "chain length"],
+    "it": ["cambiare la catena", "catena nuova", "montare la catena", "lunghezza della catena"],
+    "fr": ["changer la chaîne", "chaîne neuve", "monter une chaîne", "remplacer la chaîne", "longueur de chaîne"],
+    "de": ["Kette wechseln", "neue Kette", "Kette montieren", "Kette tauschen", "Kettenlänge"],
+    "es": ["cambiar la cadena", "cadena nueva", "poner una cadena", "sustituir la cadena", "largo de la cadena"]
+  },
+  "replace-cassette": {
+    "en": ["change the cassette", "new cassette", "fit a cassette", "replace rear cogs"],
+    "it": ["cambiare il pacco pignoni", "pignoni nuovi", "montare il pacco pignoni"],
+    "fr": ["changer la cassette", "cassette neuve", "monter une cassette", "remplacer les pignons arrière"],
+    "de": ["Kassette wechseln", "neue Kassette", "Kassette montieren", "Ritzel tauschen"],
+    "es": ["cambiar el cassette", "cassette nuevo", "poner un cassette", "cambiar los piñones"]
+  },
+  "adjust-rear-derailleur": {
+    "en": [
+      "adjust gears",
+      "tune the gears",
+      "gears skip",
+      "limit screws",
+      "indexing",
+      "gears not shifting properly",
+      "set up the derailleur",
+      "barrel adjuster"
+    ],
+    "it": [
+      "regolare il cambio",
+      "regolare i rapporti",
+      "cambio che salta",
+      "viti di fine corsa",
+      "registro del cavo",
+      "il cambio non funziona bene"
+    ],
+    "fr": [
+      "régler les vitesses",
+      "régler le dérailleur",
+      "les vitesses sautent",
+      "vis de butée",
+      "indexation",
+      "les vitesses passent mal",
+      "installer le dérailleur",
+      "molette de réglage"
+    ],
+    "de": [
+      "Schaltung einstellen",
+      "Gänge einstellen",
+      "Gänge springen",
+      "Begrenzungsschrauben",
+      "Indexierung",
+      "Schaltung schaltet nicht richtig",
+      "Schaltwerk einstellen",
+      "Zugeinsteller"
+    ],
+    "es": [
+      "ajustar las marchas",
+      "regular el cambio",
+      "saltan las marchas",
+      "tornillos de límite",
+      "indexar el cambio",
+      "las marchas no entran bien",
+      "ajustar el cambio trasero",
+      "tensor del cable"
+    ]
+  },
+  "replace-derailleur-hanger": {
+    "en": ["change the hanger", "replace bent hanger", "broken hanger", "new hanger"],
+    "it": ["cambiare il forcellino", "forcellino nuovo", "forcellino rotto", "sostituire forcellino"],
+    "fr": ["changer la patte", "remplacer une patte tordue", "patte cassée", "patte neuve"],
+    "de": ["Schaltauge wechseln", "verbogenes Schaltauge tauschen", "Schaltauge gebrochen", "neues Schaltauge"],
+    "es": ["cambiar la patilla", "sustituir una patilla doblada", "patilla rota", "patilla nueva"]
+  },
+  "replace-bar-tape": {
+    "en": ["wrap the handlebar", "wrap bar tape", "change bar tape", "new bar tape"],
+    "it": ["fasciare il manubrio", "cambiare il nastro", "nastro nuovo"],
+    "fr": ["enrouler le guidon", "poser de la guidoline", "changer le ruban de cintre", "ruban de cintre neuf"],
+    "de": ["Lenker wickeln", "Lenkerband wickeln", "Lenkerband wechseln", "neues Lenkerband"],
+    "es": ["forrar el manillar", "poner cinta de manillar", "cambiar la cinta de manillar", "cinta de manillar nueva"]
+  },
+  "replace-pedals": {
+    "en": ["change pedals", "remove pedals", "fit new pedals", "install pedals", "left pedal thread", "reverse thread"],
+    "it": ["cambiare i pedali", "smontare i pedali", "montare i pedali", "filetto inverso"],
+    "fr": [
+      "changer les pédales",
+      "enlever les pédales",
+      "monter des pédales neuves",
+      "installer des pédales",
+      "filetage de la pédale gauche",
+      "filetage inversé"
+    ],
+    "de": [
+      "Pedale wechseln",
+      "Pedale abbauen",
+      "neue Pedale montieren",
+      "Pedale einbauen",
+      "Gewinde linkes Pedal",
+      "Linksgewinde"
+    ],
+    "es": [
+      "cambiar los pedales",
+      "quitar los pedales",
+      "poner pedales nuevos",
+      "montar pedales",
+      "rosca del pedal izquierdo",
+      "rosca inversa"
+    ]
+  },
+  "suspension-fork": {
+    "en": ["front suspension", "shiny tubes at the front", "bouncy fork", "fork seals leaking", "stanchions"],
+    "it": ["sospensione anteriore", "tubi lucidi davanti", "paraolio forcella", "steli", "forcella molleggiata"],
+    "fr": [
+      "suspension avant",
+      "tubes brillants à l'avant",
+      "fourche qui rebondit",
+      "joints de fourche qui fuient",
+      "plongeurs"
+    ],
+    "de": ["Federung vorne", "glänzende Rohre vorne", "Gabel federt", "Gabel undicht", "Standrohre"],
+    "es": [
+      "suspensión delantera",
+      "tubos brillantes delante",
+      "horquilla que rebota",
+      "pierde aceite la horquilla",
+      "retenes de la horquilla",
+      "barras de la horquilla"
+    ]
+  },
+  "rear-shock": {
+    "en": ["rear suspension", "spring in the frame", "bouncy back end", "shock air pressure"],
+    "it": ["sospensione posteriore", "molla nel telaio", "pressione ammortizzatore", "mono"],
+    "fr": ["suspension arrière", "ressort dans le cadre", "l'arrière rebondit", "pression de l'amortisseur"],
+    "de": ["Federung hinten", "Feder im Rahmen", "Hinterbau wippt", "Luftdruck Dämpfer"],
+    "es": ["suspensión trasera", "muelle en el cuadro", "la parte de atrás rebota", "presión del amortiguador"]
+  },
+  "dropper-post": {
+    "en": ["seat that goes up and down", "lower the saddle with a button", "telescopic post"],
+    "it": ["sella che si abbassa", "abbassare la sella con un comando", "reggisella che sale e scende"],
+    "fr": ["selle qui monte et qui descend", "baisser la selle avec un bouton", "tige télescopique"],
+    "de": [
+      "Sattel, der hoch und runter fährt",
+      "Sattel per Knopf absenken",
+      "Teleskopstütze",
+      "absenkbare Sattelstütze"
+    ],
+    "es": ["sillín que sube y baja", "bajar el sillín con un botón", "tija retráctil", "dropper"]
+  },
+  "grips": {
+    "en": ["rubber on the handlebar", "what you hold on a flat bar", "handlebar rubber", "slipping grip"],
+    "it": ["gomma sul manubrio", "impugnatura", "manopola che gira"],
+    "fr": [
+      "caoutchouc sur le guidon",
+      "ce qu'on tient sur un guidon plat",
+      "caoutchouc du guidon",
+      "poignée qui glisse"
+    ],
+    "de": ["Gummi am Lenker", "was man am geraden Lenker hält", "Lenkergummi", "Griff rutscht"],
+    "es": [
+      "goma del manillar",
+      "lo que agarras en un manillar recto",
+      "gomas del manubrio",
+      "el puño resbala",
+      "se mueve el puño"
+    ]
+  },
+  "brake-lever": {
+    "en": ["lever to brake", "finger lever", "brake handle", "soft lever"],
+    "it": ["leva per frenare", "leva con le dita", "leva morbida"],
+    "fr": ["levier pour freiner", "levier sous les doigts", "poignée de frein", "levier mou"],
+    "de": ["Hebel zum Bremsen", "Fingerhebel", "Bremsgriff", "weicher Hebel"],
+    "es": ["palanca para frenar", "palanca de dedos", "manija de freno", "maneta blanda"]
+  },
+  "shifter": {
+    "en": ["change gear", "gear lever on a flat bar", "twist grip gears", "thumb lever"],
+    "it": ["cambiare marcia", "levetta del cambio", "comando a manopola"],
+    "fr": ["changer de vitesse", "levier de vitesses sur guidon plat", "poignée tournante", "levier au pouce"],
+    "de": ["Gang wechseln", "Schalthebel am geraden Lenker", "Drehgriff", "Daumenhebel"],
+    "es": [
+      "cambiar de marcha",
+      "palanca de cambio en manillar recto",
+      "mando giratorio",
+      "palanca de pulgar",
+      "gatillo de cambio"
+    ]
+  },
+  "rim-brake": {
+    "en": ["brake on the rim", "v brake", "brake arms", "old style brake"],
+    "it": ["freno sul cerchio", "v brake", "bracci del freno"],
+    "fr": ["frein sur la jante", "v-brake", "bras de frein", "ancien frein"],
+    "de": ["Bremse an der Felge", "V-Brake", "Bremsarme", "alte Bremse"],
+    "es": ["freno en la llanta", "freno en v", "v-brake", "brazos del freno", "freno antiguo"]
+  },
+  "rim-brake-pads": {
+    "en": ["rubber blocks on the rim", "brake blocks", "worn rim pads", "squeaky rim brake"],
+    "it": ["gommini sul cerchio", "pattini consumati", "freno sul cerchio che fischia"],
+    "fr": ["gommes sur la jante", "patins", "patins usés", "frein sur jante qui couine"],
+    "de": ["Gummiblöcke an der Felge", "Bremsklötze", "Bremsgummis abgenutzt", "Felgenbremse quietscht"],
+    "es": ["gomas que frenan en la llanta", "tacos de freno", "zapatas gastadas", "el freno de llanta chirría"]
+  },
+  "hub-gear": {
+    "en": ["gears inside the wheel", "gears in the hub", "no derailleur", "sealed gears", "nexus hub"],
+    "it": ["cambio dentro la ruota", "rapporti nel mozzo", "senza cambio esterno", "mozzo nexus"],
+    "fr": ["vitesses dans la roue", "vitesses dans le moyeu", "sans dérailleur", "vitesses enfermées", "moyeu nexus"],
+    "de": ["Gänge im Laufrad", "Gänge in der Nabe", "kein Schaltwerk", "gekapselte Gänge", "Nexus Nabe"],
+    "es": ["cambios dentro de la rueda", "marchas en el buje", "sin cambio trasero", "cambios sellados", "buje nexus"]
+  },
+  "mudguards": {
+    "en": ["cover over the wheel", "stop road spray", "fender rubbing", "mud cover"],
+    "it": ["copertura sulla ruota", "fermare gli schizzi", "parafango che sfrega"],
+    "fr": [
+      "protection au-dessus de la roue",
+      "arrêter les projections",
+      "garde-boue qui frotte",
+      "protection contre la boue"
+    ],
+    "de": [
+      "Abdeckung über dem Laufrad",
+      "Spritzwasser verhindern",
+      "Schutzblech schleift",
+      "Spritzschutz",
+      "Kotflügel"
+    ],
+    "es": ["tapa sobre la rueda", "evitar que salpique", "el guardabarros roza", "tapabarros", "salpicaderas"]
+  },
+  "rack": {
+    "en": ["carry bags", "luggage rack", "shelf over the rear wheel", "panniers"],
+    "it": ["portare le borse", "mensola sopra la ruota posteriore", "borse laterali"],
+    "fr": ["transporter des sacs", "support à bagages", "plateau au-dessus de la roue arrière", "sacoches"],
+    "de": ["Taschen transportieren", "Gepäckablage", "Ablage überm Hinterrad", "Packtaschen"],
+    "es": ["llevar bolsas", "parrilla", "bandeja sobre la rueda trasera", "alforjas", "transportín"]
+  },
+  "kickstand": {
+    "en": ["stand to park the bike", "leg that holds the bike up", "park without leaning"],
+    "it": ["gamba per parcheggiare", "tiene in piedi la bici"],
+    "fr": ["garer le vélo", "pied pour tenir le vélo", "stationner sans appuyer le vélo"],
+    "de": ["Ständer zum Abstellen", "Bein, das das Fahrrad hält", "abstellen ohne Anlehnen"],
+    "es": ["soporte para aparcar la bici", "patita que sostiene la bici", "aparcar sin apoyarla", "caballete"]
+  },
+  "chain-guard": {
+    "en": ["cover on the chain", "keep trousers clean", "chain cover"],
+    "it": ["copertura della catena", "tenere puliti i pantaloni"],
+    "fr": ["protection sur la chaîne", "garder le pantalon propre", "protège-chaîne"],
+    "de": ["Abdeckung an der Kette", "Hose bleibt sauber", "Kettenabdeckung"],
+    "es": ["tapa de la cadena", "no mancharse el pantalón", "protector de cadena"]
+  },
+  "lights": {
+    "en": ["front light", "rear light", "lamp", "see at night", "dynamo"],
+    "it": ["luce davanti", "luce dietro", "fanalino", "vedere di notte", "dinamo"],
+    "fr": ["feu avant", "feu arrière", "lampe", "voir la nuit", "dynamo"],
+    "de": ["Frontlicht", "Rücklicht", "Lampe", "nachts sehen", "Dynamo", "Licht"],
+    "es": ["luz delantera", "luz trasera", "faro", "ver de noche", "dinamo"]
+  },
+  "shock-pump": {
+    "en": ["pump for suspension", "set suspension pressure", "small high pressure pump"],
+    "it": ["pompa per la forcella", "pressione delle sospensioni", "pompetta"],
+    "fr": ["pompe pour suspension", "régler la pression de la suspension", "petite pompe haute pression"],
+    "de": ["Pumpe für die Federung", "Federungsdruck einstellen", "kleine Hochdruckpumpe"],
+    "es": ["bomba para la suspensión", "ajustar la presión de la suspensión", "bomba pequeña de alta presión"]
+  },
+  "isopropyl-alcohol": {
+    "en": ["remove glue", "clean sticky residue", "glue residue", "clean brake rotor", "clean disc"],
+    "it": ["togliere la colla", "residui di colla", "pulire residui appiccicosi", "pulire il disco"],
+    "fr": [
+      "enlever la colle",
+      "nettoyer les résidus collants",
+      "traces de colle",
+      "nettoyer un disque de frein",
+      "nettoyer le disque"
+    ],
+    "de": [
+      "Kleber entfernen",
+      "klebrige Rückstände reinigen",
+      "Kleberreste",
+      "Bremsscheibe reinigen",
+      "Scheibe putzen"
+    ],
+    "es": [
+      "quitar cola",
+      "limpiar restos pegajosos",
+      "restos de adhesivo",
+      "limpiar el disco de freno",
+      "limpiar el disco"
+    ]
+  },
+  "clean-rags": {
+    "en": ["rag", "cloth", "wipe"],
+    "it": ["straccio", "panno", "pulire"],
+    "fr": ["chiffon", "torchon", "essuyer"],
+    "de": ["Lappen", "Tuch", "abwischen"],
+    "es": ["trapo", "paño", "limpiar"]
+  },
+  "disposable-gloves": {
+    "en": ["gloves", "keep hands clean", "dirty hands"],
+    "it": ["guanti", "mani pulite", "mani sporche"],
+    "fr": ["gants", "garder les mains propres", "mains sales"],
+    "de": ["Handschuhe", "Hände sauber halten", "dreckige Hände"],
+    "es": ["guantes", "no mancharse las manos", "manos sucias"]
+  },
+  "grease": {
+    "en": ["lubricate threads", "stop seizing", "seized bolt"],
+    "it": ["ingrassare i filetti", "vite bloccata", "filetti bloccati"],
+    "fr": ["graisser les filetages", "éviter le grippage", "vis grippée"],
+    "de": ["Gewinde schmieren", "Festfressen verhindern", "Schraube festgerostet"],
+    "es": ["lubricar roscas", "evitar que se agarrote", "tornillo agarrotado"]
+  },
+  "chain-lube": {
+    "en": ["oil the chain", "noisy chain", "squeaky chain", "lubricate chain"],
+    "it": ["oliare la catena", "catena rumorosa", "lubrificare la catena", "olio catena"],
+    "fr": ["huiler la chaîne", "chaîne bruyante", "chaîne qui grince", "lubrifier la chaîne"],
+    "de": ["Kette ölen", "Kette laut", "Kette quietscht", "Kette schmieren"],
+    "es": ["engrasar la cadena", "aceitar la cadena", "cadena ruidosa", "la cadena chirría", "lubricar la cadena"]
+  },
+  "degreaser": {
+    "en": ["clean oily dirt", "clean the chain", "black grime"],
+    "it": ["pulire lo sporco nero", "pulire la catena"],
+    "fr": ["nettoyer la saleté huileuse", "nettoyer la chaîne", "cambouis"],
+    "de": ["öligen Schmutz reinigen", "Kette reinigen", "schwarzer Dreck"],
+    "es": ["limpiar suciedad de grasa", "limpiar la cadena", "mugre negra"]
+  },
+  "electrical-tape": {
+    "en": ["finish bar tape", "tape for cables", "black tape"],
+    "it": ["finire il nastro", "nastro per cavi", "nastro nero"],
+    "fr": ["terminer le ruban de cintre", "adhésif pour câbles", "chatterton", "scotch noir"],
+    "de": ["Lenkerband abschließen", "Klebeband für Züge", "schwarzes Klebeband"],
+    "es": ["rematar la cinta de manillar", "cinta para cables", "cinta negra"]
+  },
+  "zip-ties": {
+    "en": ["hold cables", "plastic tie", "measure sag"],
+    "it": ["tenere i cavi", "fascetta di plastica", "misurare il sag"],
+    "fr": ["tenir les câbles", "attache en plastique", "rilsan", "mesurer le sag"],
+    "de": ["Züge befestigen", "Plastikbinder", "Sag messen"],
+    "es": ["sujetar cables", "precinto de plástico", "cinchos", "medir el sag"]
+  },
+  "carbon-paste": {
+    "en": ["carbon seatpost slips", "stop carbon slipping", "grip paste"],
+    "it": ["reggisella in carbonio che scivola", "pasta granulosa"],
+    "fr": ["tige de selle carbone qui glisse", "empêcher le carbone de glisser", "pâte pour le carbone"],
+    "de": ["Carbonstütze rutscht", "Carbon rutscht", "Haftpaste"],
+    "es": ["la tija de carbono se baja", "que no resbale el carbono", "pasta de agarre"]
+  },
+  "brake-fluid": {
+    "en": ["mineral oil", "dot fluid", "hydraulic oil"],
+    "it": ["olio minerale", "fluido dot", "olio idraulico"],
+    "fr": ["huile minérale", "liquide dot", "huile hydraulique"],
+    "de": ["Mineralöl", "DOT", "Hydrauliköl"],
+    "es": ["aceite mineral", "líquido dot", "aceite hidráulico"]
+  },
+  "cable-end-caps": {
+    "en": ["frayed cable end", "cap on the cable", "crimp"],
+    "it": ["cavo sfilacciato", "cappuccio del cavo"],
+    "fr": ["câble effiloché au bout", "capuchon sur le câble", "embout à sertir"],
+    "de": ["Zugende franst aus", "Kappe am Zug", "Endkappe"],
+    "es": ["punta del cable deshilachada", "tapón del cable", "terminal de cable", "casquillo de funda"]
+  },
+  "cleaning-brush": {
+    "en": ["toothbrush", "scrub the cassette", "clean between cogs"],
+    "it": ["spazzolino", "spazzolare i pignoni", "pulire tra i pignoni"],
+    "fr": ["brosse à dents", "frotter la cassette", "nettoyer entre les pignons"],
+    "de": ["Zahnbürste", "Kassette schrubben", "zwischen den Ritzeln reinigen"],
+    "es": ["cepillo de dientes", "frotar el cassette", "limpiar entre piñones"]
+  },
+  "clean-and-lube-chain": {
+    "en": ["clean the chain", "oil the chain", "lube the chain", "noisy chain", "squeaky chain", "rusty chain"],
+    "it": ["pulire la catena", "oliare la catena", "lubrificare la catena", "catena rumorosa", "catena arrugginita"],
+    "fr": [
+      "nettoyer la chaîne",
+      "huiler la chaîne",
+      "lubrifier la chaîne",
+      "chaîne bruyante",
+      "chaîne qui grince",
+      "chaîne rouillée"
+    ],
+    "de": ["Kette reinigen", "Kette ölen", "Kette schmieren", "Kette laut", "Kette quietscht", "Kette rostig"],
+    "es": [
+      "limpiar la cadena",
+      "aceitar la cadena",
+      "lubricar la cadena",
+      "cadena ruidosa",
+      "la cadena chirría",
+      "cadena oxidada"
+    ]
+  },
+  "set-saddle-height": {
+    "en": [
+      "saddle height",
+      "seat height",
+      "raise the seat",
+      "lower the seat",
+      "sore knees",
+      "how high should my saddle be"
+    ],
+    "it": ["altezza della sella", "alzare la sella", "abbassare la sella", "mal di ginocchia"],
+    "fr": [
+      "hauteur de selle",
+      "monter la selle",
+      "baisser la selle",
+      "mal aux genoux",
+      "à quelle hauteur mettre ma selle",
+      "régler la selle"
+    ],
+    "de": [
+      "Sattelhöhe",
+      "Sitzhöhe",
+      "Sattel höher stellen",
+      "Sattel tiefer stellen",
+      "Knieschmerzen",
+      "wie hoch muss der Sattel sein"
+    ],
+    "es": [
+      "altura del sillín",
+      "altura del asiento",
+      "subir el sillín",
+      "bajar el sillín",
+      "me duelen las rodillas",
+      "a qué altura poner el sillín"
+    ]
+  },
+  "replace-shift-cable": {
+    "en": ["change gear cable", "new gear cable", "replace cable and housing", "sluggish gears"],
+    "it": ["cambiare il cavo del cambio", "cavo nuovo", "sostituire cavo e guaina", "cambio pigro"],
+    "fr": [
+      "changer le câble de vitesses",
+      "câble de vitesses neuf",
+      "remplacer câble et gaine",
+      "les vitesses passent mal"
+    ],
+    "de": ["Schaltzug wechseln", "neuer Schaltzug", "Zug und Außenhülle tauschen", "Schaltung träge"],
+    "es": ["cambiar el cable del cambio", "cable de cambio nuevo", "cambiar cable y funda", "las marchas van perezosas"]
+  },
+  "adjust-front-derailleur": {
+    "en": ["chain rubs at the front", "chain falls off the front", "adjust front gears", "front shifting problem"],
+    "it": ["catena che sfrega davanti", "catena che cade davanti", "regolare il deragliatore"],
+    "fr": [
+      "la chaîne frotte à l'avant",
+      "la chaîne tombe à l'avant",
+      "régler les vitesses avant",
+      "problème de plateau",
+      "ne passe pas sur le grand plateau"
+    ],
+    "de": [
+      "Kette schleift vorne",
+      "Kette fällt vorne ab",
+      "vordere Gänge einstellen",
+      "Umwerfer einstellen",
+      "vorne schaltet schlecht"
+    ],
+    "es": [
+      "la cadena roza delante",
+      "se sale la cadena por delante",
+      "ajustar el desviador",
+      "problemas al cambiar de plato"
+    ]
+  },
+  "bleed-hydraulic-brakes": {
+    "en": ["bleed brakes", "spongy brakes", "soft brake lever", "air in the brakes", "brake fluid change"],
+    "it": ["spurgare i freni", "freno spugnoso", "leva morbida", "aria nei freni", "cambiare il fluido"],
+    "fr": [
+      "purger les freins",
+      "freins spongieux",
+      "freins mous",
+      "levier de frein mou",
+      "air dans les freins",
+      "changer le liquide de frein"
+    ],
+    "de": [
+      "Bremse entlüften",
+      "schwammige Bremse",
+      "weicher Bremshebel",
+      "Luft in der Bremse",
+      "Bremsflüssigkeit wechseln"
+    ],
+    "es": [
+      "purgar frenos",
+      "frenos esponjosos",
+      "maneta de freno blanda",
+      "aire en los frenos",
+      "cambiar el líquido de frenos"
+    ]
+  },
+  "true-a-wheel": {
+    "en": ["wobbly wheel", "straighten a wheel", "wheel out of true", "wheel rubs the brake"],
+    "it": ["ruota storta", "raddrizzare una ruota", "ruota che sbanda", "ruota che sfrega"],
+    "fr": [
+      "roue voilée",
+      "redresser une roue",
+      "dévoiler une roue",
+      "voile dans la roue",
+      "la roue frotte sur le frein"
+    ],
+    "de": [
+      "Laufrad eiert",
+      "Laufrad zentrieren",
+      "Laufrad hat einen Schlag",
+      "Acht im Rad",
+      "Laufrad schleift an der Bremse"
+    ],
+    "es": [
+      "rueda que baila",
+      "enderezar una rueda",
+      "rueda descentrada",
+      "la rueda roza con el freno",
+      "centrar una rueda"
+    ]
+  },
+  "replace-bottom-bracket": {
+    "en": [
+      "creaking when pedaling",
+      "change bottom bracket",
+      "new bottom bracket",
+      "crank wobble",
+      "reverse thread cups"
+    ],
+    "it": ["scricchiolio quando pedali", "cambiare il movimento centrale", "movimento nuovo", "pedivelle con gioco"],
+    "fr": [
+      "craquement en pédalant",
+      "changer le boîtier de pédalier",
+      "boîtier de pédalier neuf",
+      "manivelles qui ont du jeu",
+      "cuvettes à filetage inversé"
+    ],
+    "de": [
+      "Knarzen beim Treten",
+      "Tretlager wechseln",
+      "neues Tretlager",
+      "Kurbel wackelt",
+      "Lagerschalen Linksgewinde"
+    ],
+    "es": [
+      "crujido al pedalear",
+      "cambiar el eje de pedalier",
+      "eje de pedalier nuevo",
+      "las bielas bailan",
+      "cazoletas con rosca inversa"
+    ]
+  },
+  "replace-rim-brake-pads": {
+    "en": ["change rim brake pads", "new brake blocks", "v brake pads", "squealing rim brakes", "align brake pads"],
+    "it": ["cambiare i pattini", "pattini nuovi", "allineare i pattini", "freno sul cerchio che fischia"],
+    "fr": [
+      "changer les patins de frein",
+      "patins neufs",
+      "patins de v-brake",
+      "frein sur jante qui siffle",
+      "aligner les patins"
+    ],
+    "de": [
+      "Bremsschuhe wechseln",
+      "neue Bremsklötze",
+      "V-Brake Beläge",
+      "Felgenbremse quietscht",
+      "Bremsschuhe ausrichten"
+    ],
+    "es": [
+      "cambiar zapatas de freno",
+      "zapatas nuevas",
+      "zapatas de v-brake",
+      "el freno de llanta chirría",
+      "alinear las zapatas"
+    ]
+  },
+  "replace-grips": {
+    "en": ["change grips", "new grips", "grips slipping", "fit handlebar grips"],
+    "it": ["cambiare le manopole", "manopole nuove", "manopole che scivolano"],
+    "fr": ["changer les poignées", "poignées neuves", "poignées qui glissent", "monter des poignées"],
+    "de": ["Griffe wechseln", "neue Griffe", "Griffe rutschen", "Lenkergriffe montieren"],
+    "es": ["cambiar los puños", "puños nuevos", "los puños resbalan", "poner puños en el manillar"]
+  },
+  "set-suspension-sag": {
+    "en": ["set sag", "suspension pressure", "how much air in my fork", "set up suspension", "fork pressure"],
+    "it": ["regolare il sag", "pressione delle sospensioni", "quanta aria nella forcella", "regolare la forcella"],
+    "fr": [
+      "régler le sag",
+      "pression de la suspension",
+      "combien d'air dans ma fourche",
+      "régler la suspension",
+      "pression de la fourche"
+    ],
+    "de": [
+      "Sag einstellen",
+      "Federungsdruck",
+      "wie viel Luft in die Gabel",
+      "Federung einstellen",
+      "Gabeldruck",
+      "Negativfederweg"
+    ],
+    "es": [
+      "ajustar el sag",
+      "presión de la suspensión",
+      "cuánto aire poner en la horquilla",
+      "regular la suspensión",
+      "presión de la horquilla"
+    ]
+  },
+  "valve": {
+    "en": ["where the air goes in", "air valve", "presta", "schrader", "valve stem", "pump fitting"],
+    "it": ["dove entra l'aria", "valvola dell'aria", "presta", "schrader", "stelo valvola"],
+    "fr": [
+      "où on met l'air",
+      "valve pour gonfler",
+      "presta",
+      "schrader",
+      "tige de valve",
+      "valve française",
+      "embout de pompe"
+    ],
+    "de": [
+      "wo die Luft reinkommt",
+      "Luftventil",
+      "Presta",
+      "Sclaverand",
+      "Schrader",
+      "Autoventil",
+      "Dunlop",
+      "Ventilschaft",
+      "Pumpenanschluss"
+    ],
+    "es": [
+      "por donde entra el aire",
+      "válvula de aire",
+      "presta",
+      "schrader",
+      "vástago de la válvula",
+      "conexión de la bomba"
+    ]
+  },
+  "rim-tape": {
+    "en": ["strip inside the rim", "flats on the inside of the tube", "repeated flats", "tape inside the wheel"],
+    "it": [
+      "striscia dentro il cerchio",
+      "forature ripetute",
+      "nastro dentro la ruota",
+      "foratura dal lato del cerchio"
+    ],
+    "fr": ["bande dans la jante", "crevaisons côté jante", "crevaisons à répétition", "ruban dans la roue"],
+    "de": [
+      "Streifen in der Felge",
+      "Platten an der Innenseite des Schlauchs",
+      "immer wieder Platten",
+      "Band im Laufrad"
+    ],
+    "es": [
+      "tira dentro de la llanta",
+      "pinchazos por dentro de la cámara",
+      "pinchazos repetidos",
+      "cinta dentro de la rueda",
+      "fondo de llanta"
+    ]
+  },
+  "spoke-nipples": {
+    "en": ["little nuts on the rim", "nuts at the end of the spokes", "spoke nuts"],
+    "it": ["piccoli dadi sul cerchio", "dadi dei raggi"],
+    "fr": ["petits écrous sur la jante", "écrous au bout des rayons", "écrous de rayons"],
+    "de": ["kleine Muttern an der Felge", "Muttern am Speichenende", "Speichenmuttern"],
+    "es": ["tuerquitas en la llanta", "tuercas al final de los radios", "tuercas de los radios", "niples"]
+  },
+  "thru-axle": {
+    "en": ["what holds the wheel on", "wheel lever", "axle lever", "quick release", "skewer"],
+    "it": ["cosa tiene la ruota", "leva della ruota", "sgancio rapido", "perno della ruota"],
+    "fr": ["ce qui tient la roue", "levier de roue", "levier sur l'axe", "blocage rapide", "serrage rapide"],
+    "de": ["was das Laufrad festhält", "Hebel am Laufrad", "Achshebel", "Schnellspanner", "Achse"],
+    "es": ["lo que sujeta la rueda", "palanca de la rueda", "palanca del eje", "cierre rápido", "eje de la rueda"]
+  },
+  "seatpost-clamp": {
+    "en": ["saddle keeps slipping", "ring around the seatpost", "seat lever", "seat collar"],
+    "it": ["sella che scende", "anello attorno al reggisella", "leva della sella"],
+    "fr": ["la selle descend toute seule", "bague autour de la tige de selle", "levier de selle", "collier de selle"],
+    "de": ["Sattel rutscht immer wieder", "Ring um die Sattelstütze", "Hebel am Sattel", "Sattelschelle"],
+    "es": ["el sillín se baja solo", "anillo alrededor de la tija", "palanca del sillín", "collar de la tija"]
+  },
+  "bottle-cage": {
+    "en": ["water bottle holder", "where the bottle goes", "bottle mount"],
+    "it": ["dove va la borraccia", "supporto borraccia"],
+    "fr": ["support de gourde", "où mettre le bidon", "fixation de bidon", "porte-gourde"],
+    "de": ["Halter für Trinkflasche", "wo die Flasche hinkommt", "Flaschenhalterung"],
+    "es": [
+      "soporte para el bidón",
+      "dónde va la botella",
+      "soporte de botella",
+      "porta caramañola",
+      "anclaje del bidón"
+    ]
+  },
+  "jockey-wheels": {
+    "en": [
+      "little wheels near the chain",
+      "small wheels on the derailleur",
+      "two small toothed wheels",
+      "squeaky pulley",
+      "small wheels under the cassette",
+      "two small pulleys"
+    ],
+    "it": [
+      "rotelline vicino alla catena",
+      "piccole ruote sul cambio",
+      "due rotelline dentate",
+      "rotellina che cigola",
+      "piccole ruote sotto i pignoni",
+      "due pulegge",
+      "rotelline",
+      "pulegge"
+    ],
+    "fr": [
+      "petites roulettes près de la chaîne",
+      "petites roues près de la chaîne",
+      "petites roues sur le dérailleur",
+      "deux petites roues dentées",
+      "galet qui grince",
+      "petites roues sous la cassette",
+      "deux petites poulies"
+    ],
+    "de": [
+      "kleine Rädchen an der Kette",
+      "kleine Rädchen am Schaltwerk",
+      "zwei kleine Zahnrädchen",
+      "Rädchen quietscht",
+      "kleine Räder unter der Kassette",
+      "zwei kleine Rollen"
+    ],
+    "es": [
+      "ruedecitas junto a la cadena",
+      "ruedecitas del cambio",
+      "dos ruedas dentadas pequeñas",
+      "polea que chirría",
+      "ruedecitas debajo del cassette",
+      "dos poleas pequeñas"
+    ]
+  },
+  "barrel-adjuster": {
+    "en": ["little knob on the cable", "adjust cable tension", "knob on the derailleur", "slow gears quick fix"],
+    "it": ["rotellina sul cavo", "regolare tensione del cavo", "pomello sul cambio"],
+    "fr": [
+      "petite molette sur le câble",
+      "régler la tension du câble",
+      "molette sur le dérailleur",
+      "vitesses lentes solution rapide"
+    ],
+    "de": ["kleines Rädchen am Zug", "Zugspannung einstellen", "Drehknopf am Schaltwerk", "Gänge schalten langsam"],
+    "es": [
+      "ruedecita en el cable",
+      "ajustar la tensión del cable",
+      "rosca en el cambio",
+      "arreglo rápido para marchas lentas"
+    ]
+  },
+  "bell": {
+    "en": ["ring", "warn pedestrians", "ding ding"],
+    "it": ["suonare", "avvisare i pedoni"],
+    "fr": ["sonner", "prévenir les piétons", "dring dring"],
+    "de": ["klingeln", "Fußgänger warnen", "Glocke"],
+    "es": ["sonar", "avisar a los peatones", "ding ding", "campanilla"]
+  },
+  "clean-the-bike": {
+    "en": ["wash the bike", "clean my bike", "dirty bike", "how to wash a bike"],
+    "it": ["lavare la bici", "pulire la bici", "bici sporca", "come lavare la bici"],
+    "fr": ["laver le vélo", "nettoyer mon vélo", "vélo sale", "comment laver un vélo"],
+    "de": ["Fahrrad waschen", "Fahrrad putzen", "dreckiges Fahrrad", "wie wasche ich mein Fahrrad"],
+    "es": ["lavar la bici", "limpiar mi bici", "bici sucia", "cómo lavar una bici"]
+  },
+  "pre-ride-check": {
+    "en": ["check before riding", "quick safety check", "abc check", "is my bike safe", "bike check"],
+    "it": ["controllo prima di partire", "controllo rapido", "controllo abc", "la mia bici è sicura"],
+    "fr": [
+      "vérifier avant de rouler",
+      "contrôle de sécurité rapide",
+      "vérifications avant une sortie",
+      "mon vélo est-il sûr",
+      "contrôle du vélo"
+    ],
+    "de": [
+      "Check vor der Fahrt",
+      "kurzer Sicherheitscheck",
+      "Sicherheitscheck",
+      "ist mein Fahrrad sicher",
+      "Fahrrad prüfen"
+    ],
+    "es": [
+      "revisar antes de salir",
+      "revisión rápida de seguridad",
+      "revisión abc",
+      "mi bici es segura",
+      "revisar la bici"
+    ]
+  },
+  "adjust-headset": {
+    "en": ["loose steering", "steering knocks", "headset play", "handlebar wobble", "rock when braking"],
+    "it": ["sterzo lento", "sterzo che balla", "gioco dello sterzo", "regolare la serie sterzo"],
+    "fr": [
+      "direction qui a du jeu",
+      "direction qui claque",
+      "jeu dans la direction",
+      "guidon qui bouge",
+      "ça cogne au freinage"
+    ],
+    "de": ["Lenkung hat Spiel", "Lenkung klackert", "Spiel im Steuersatz", "Lenker wackelt", "Klackern beim Bremsen"],
+    "es": [
+      "dirección floja",
+      "la dirección golpea",
+      "holgura en la dirección",
+      "el manillar baila",
+      "se mueve al frenar"
+    ]
+  },
+  "replace-stem-or-handlebar": {
+    "en": ["change the stem", "change the handlebar", "new handlebar", "raise the handlebar", "fit a shorter stem"],
+    "it": ["cambiare l'attacco", "cambiare il manubrio", "manubrio nuovo", "alzare il manubrio", "attacco più corto"],
+    "fr": [
+      "changer la potence",
+      "changer le guidon",
+      "guidon neuf",
+      "monter le guidon",
+      "mettre une potence plus courte"
+    ],
+    "de": ["Vorbau wechseln", "Lenker wechseln", "neuer Lenker", "Lenker höher stellen", "kürzeren Vorbau montieren"],
+    "es": [
+      "cambiar la potencia",
+      "cambiar el manillar",
+      "manillar nuevo",
+      "subir el manillar",
+      "poner una potencia más corta"
+    ]
+  },
+  "replace-chainrings": {
+    "en": ["change chainrings", "new chainring", "worn front gears", "chainring bolts"],
+    "it": ["cambiare le corone", "corona nuova", "ingranaggi anteriori consumati", "viti delle corone"],
+    "fr": ["changer les plateaux", "plateau neuf", "plateaux usés", "vis de plateau"],
+    "de": ["Kettenblätter wechseln", "neues Kettenblatt", "abgenutzte Zahnräder vorne", "Kettenblattschrauben"],
+    "es": ["cambiar los platos", "plato nuevo", "platos gastados", "tornillos del plato"]
+  },
+  "replace-jockey-wheels": {
+    "en": ["change jockey wheels", "new pulley wheels", "squeaky derailleur", "worn derailleur wheels"],
+    "it": ["cambiare le rotelline", "rotelline nuove", "cambio che cigola", "rotelline consumate"],
+    "fr": ["changer les galets", "galets neufs", "dérailleur qui grince", "galets usés"],
+    "de": [
+      "Schaltröllchen wechseln",
+      "neue Schaltröllchen",
+      "Schaltwerk quietscht",
+      "abgenutzte Rädchen am Schaltwerk"
+    ],
+    "es": ["cambiar las roldanas", "roldanas nuevas", "el cambio chirría", "ruedecitas del cambio gastadas"]
+  },
+  "adjust-rim-brakes": {
+    "en": ["rim brakes rubbing", "tighten brake cable", "adjust v brakes", "brake lever too loose", "center the brake"],
+    "it": [
+      "freno sul cerchio che sfrega",
+      "tendere il cavo del freno",
+      "regolare i v brake",
+      "leva del freno lenta",
+      "centrare il freno"
+    ],
+    "fr": [
+      "frein sur jante qui frotte",
+      "retendre le câble de frein",
+      "régler les v-brakes",
+      "levier de frein trop lâche",
+      "centrer le frein"
+    ],
+    "de": [
+      "Felgenbremse schleift",
+      "Bremszug nachspannen",
+      "V-Brake einstellen",
+      "Bremshebel zu locker",
+      "Bremse mittig einstellen"
+    ],
+    "es": [
+      "el freno de llanta roza",
+      "tensar el cable de freno",
+      "ajustar v-brakes",
+      "maneta de freno muy floja",
+      "centrar el freno"
+    ]
+  },
+  "adjust-hub-gear": {
+    "en": ["hub gears slipping", "adjust nexus", "gears slip on city bike", "hub gear cable"],
+    "it": ["cambio al mozzo che salta", "regolare il nexus", "rapporti che saltano bici da città", "cavo del mozzo"],
+    "fr": [
+      "moyeu à vitesses qui saute",
+      "régler un nexus",
+      "les vitesses sautent sur un vélo de ville",
+      "câble du moyeu à vitesses"
+    ],
+    "de": ["Nabenschaltung rutscht", "Nexus einstellen", "Gänge rutschen am Stadtrad", "Schaltzug Nabenschaltung"],
+    "es": [
+      "el buje de cambios resbala",
+      "ajustar nexus",
+      "saltan las marchas en la bici de ciudad",
+      "cable del buje de cambios"
+    ]
+  },
+  "replace-rim-tape": {
+    "en": ["change rim tape", "new rim strip", "flats from the spoke holes"],
+    "it": ["cambiare il nastro del cerchio", "nuovo flap", "forature dai fori dei raggi"],
+    "fr": ["changer le fond de jante", "fond de jante neuf", "crevaisons à cause des trous de rayons"],
+    "de": ["Felgenband wechseln", "neues Felgenband", "Platten durch Speichenlöcher"],
+    "es": ["cambiar la cinta de llanta", "cinta de llanta nueva", "pinchazos por los agujeros de los radios"]
+  },
+  "fit-mudguards": {
+    "en": ["fit fenders", "install mudguards", "mudguard rubbing", "add mudguards"],
+    "it": ["montare i parafanghi", "parafango che sfrega", "aggiungere i parafanghi"],
+    "fr": ["monter des garde-boue", "installer des garde-boue", "garde-boue qui frotte", "ajouter des garde-boue"],
+    "de": ["Schutzbleche montieren", "Schutzbleche anbauen", "Schutzblech schleift", "Schutzbleche nachrüsten"],
+    "es": ["poner guardabarros", "montar guardabarros", "el guardabarros roza", "instalar tapabarros"]
+  },
+  "valve-core-tool": {
+    "en": ["remove valve core", "unscrew the valve", "small valve key"],
+    "it": ["togliere lo spillo", "svitare la valvola", "chiavetta valvola"],
+    "fr": ["enlever l'obus de valve", "dévisser la valve", "petite clé pour valve"],
+    "de": ["Ventileinsatz entfernen", "Ventil aufschrauben", "kleiner Ventilschlüssel"],
+    "es": ["quitar el obús", "desenroscar la válvula", "llavecita de válvula"]
+  },
+  "tire-plug-kit": {
+    "en": ["plug a tubeless tire", "hole in a tubeless tire", "bacon strip", "tire worm"],
+    "it": ["riparare un tubeless", "foro nel tubeless", "vermicelli", "stringhe"],
+    "fr": ["réparer un pneu tubeless", "trou dans un pneu tubeless", "mèche tubeless", "boucher un trou tubeless"],
+    "de": ["Tubeless-Reifen flicken", "Loch im Tubeless-Reifen", "Bacon Strip", "Reifenwurm", "Salami"],
+    "es": [
+      "reparar cubierta tubeless",
+      "agujero en cubierta tubeless",
+      "mechas para tubeless",
+      "tira de reparación",
+      "gusano para cubierta"
+    ]
+  },
+  "tubeless-inflator": {
+    "en": ["seat a tubeless tire", "tire will not seat", "booster pump", "air blast"],
+    "it": ["tallonare il tubeless", "copertone che non tallona", "pompa a serbatoio"],
+    "fr": ["mettre en place un pneu tubeless", "le pneu ne talonne pas", "pompe à réservoir", "gros coup d'air"],
+    "de": ["Tubeless-Reifen aufsetzen", "Reifen springt nicht ins Felgenhorn", "Booster-Pumpe", "Luftstoß"],
+    "es": [
+      "talonar una cubierta tubeless",
+      "la cubierta no talona",
+      "la cubierta no asienta",
+      "bomba con depósito",
+      "golpe de aire"
+    ]
+  },
+  "tubeless-sealant": {
+    "en": ["sealant", "tire sealant", "liquid in the tire", "latex"],
+    "it": ["lattice", "sigillante", "liquido nel copertone"],
+    "fr": ["préventif", "liquide anti-crevaison", "liquide dans le pneu", "latex"],
+    "de": ["Dichtmilch", "Reifendichtmittel", "Flüssigkeit im Reifen", "Latex", "Tubeless-Milch"],
+    "es": ["sellante", "líquido tubeless", "líquido dentro de la cubierta", "látex", "antipinchazos"]
+  },
+  "dynamo-hub": {
+    "en": ["generator in the wheel", "power lights from the wheel", "dynamo", "no batteries"],
+    "it": ["generatore nella ruota", "alimentare le luci dalla ruota", "dinamo", "senza batterie"],
+    "fr": ["générateur dans la roue", "alimenter l'éclairage par la roue", "dynamo", "sans piles"],
+    "de": ["Generator im Laufrad", "Strom fürs Licht aus dem Laufrad", "Dynamo", "ohne Batterien"],
+    "es": ["generador en la rueda", "alimentar las luces con la rueda", "dinamo", "luces sin pilas"]
+  },
+  "set-up-tubeless": {
+    "en": ["go tubeless", "convert to tubeless", "tubeless setup", "install tubeless", "ride without inner tubes"],
+    "it": ["passare al tubeless", "convertire al tubeless", "montare il tubeless", "senza camera d'aria"],
+    "fr": [
+      "passer en tubeless",
+      "convertir en tubeless",
+      "montage tubeless",
+      "installer du tubeless",
+      "rouler sans chambre à air"
+    ],
+    "de": [
+      "auf Tubeless umrüsten",
+      "Tubeless umbauen",
+      "Tubeless einrichten",
+      "Tubeless montieren",
+      "ohne Schlauch fahren"
+    ],
+    "es": ["pasar a tubeless", "convertir a tubeless", "montaje tubeless", "montar tubeless", "ir sin cámaras"]
+  },
+  "maintain-tubeless": {
+    "en": ["top up sealant", "check sealant", "sealant dried out", "refresh sealant", "tubeless maintenance"],
+    "it": ["aggiungere lattice", "controllare il lattice", "lattice secco", "manutenzione tubeless"],
+    "fr": [
+      "remettre du préventif",
+      "vérifier le préventif",
+      "préventif sec",
+      "renouveler le préventif",
+      "entretien tubeless"
+    ],
+    "de": [
+      "Dichtmilch nachfüllen",
+      "Dichtmilch prüfen",
+      "Dichtmilch eingetrocknet",
+      "Dichtmilch erneuern",
+      "Tubeless-Pflege"
+    ],
+    "es": [
+      "añadir líquido sellante",
+      "comprobar el líquido sellante",
+      "el sellante se ha secado",
+      "renovar el líquido",
+      "mantenimiento tubeless"
+    ]
+  },
+  "fix-tubeless-puncture": {
+    "en": ["tubeless puncture", "tubeless flat", "sealant will not seal", "plug a tire"],
+    "it": ["foratura tubeless", "gomma tubeless a terra", "il lattice non sigilla", "riparare il tubeless"],
+    "fr": ["crevaison tubeless", "pneu tubeless à plat", "le préventif ne bouche pas", "réparer avec une mèche"],
+    "de": ["Tubeless-Panne", "Tubeless Platten", "Dichtmilch dichtet nicht", "Reifen stopfen"],
+    "es": [
+      "pinchazo tubeless",
+      "pinchazo en cubierta tubeless",
+      "el líquido no sella",
+      "poner una mecha en la cubierta"
+    ]
+  },
+  "fit-bike-lights": {
+    "en": ["fit lights", "mount a light", "aim the headlight", "where to put bike lights", "ride at night"],
+    "it": ["montare le luci", "orientare il fanale", "dove mettere le luci", "pedalare di notte"],
+    "fr": ["monter un éclairage", "fixer un feu", "régler le phare", "où mettre les feux de vélo", "rouler de nuit"],
+    "de": [
+      "Licht montieren",
+      "Lampe anbringen",
+      "Scheinwerfer einstellen",
+      "wo Fahrradlicht anbringen",
+      "nachts fahren"
+    ],
+    "es": ["poner luces", "montar una luz", "orientar el faro", "dónde poner las luces de la bici", "salir de noche"]
+  },
+  "fit-dynamo-lights": {
+    "en": ["install dynamo lights", "wire a dynamo", "dynamo hub lights", "lights without batteries"],
+    "it": ["montare luci a dinamo", "cablare la dinamo", "luci senza batterie"],
+    "fr": [
+      "installer un éclairage dynamo",
+      "brancher une dynamo",
+      "éclairage sur moyeu dynamo",
+      "éclairage sans piles"
+    ],
+    "de": ["Dynamolicht einbauen", "Dynamo verkabeln", "Licht mit Nabendynamo", "Licht ohne Batterien"],
+    "es": ["instalar luces de dinamo", "cablear una dinamo", "luces con buje dinamo", "luces sin pilas"]
+  },
+  "fix-dynamo-lights": {
+    "en": ["dynamo not working", "lights stopped working", "rear light not working", "bike light wiring fault"],
+    "it": ["dinamo non funziona", "luci che non funzionano", "luce posteriore spenta", "problema fili luci"],
+    "fr": [
+      "la dynamo ne marche pas",
+      "l'éclairage ne marche plus",
+      "le feu arrière ne marche plus",
+      "panne de câblage d'éclairage"
+    ],
+    "de": ["Dynamo funktioniert nicht", "Licht geht nicht mehr", "Rücklicht geht nicht", "Fahrradlicht Kabel defekt"],
+    "es": [
+      "la dinamo no funciona",
+      "las luces han dejado de funcionar",
+      "la luz trasera no funciona",
+      "fallo en el cableado de las luces"
+    ]
+  }
+}

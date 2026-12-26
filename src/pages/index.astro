@@ -1,0 +1,32 @@
+---
+import { defaultLocale, locales } from '../i18n/locales';
+---
+
+<!doctype html>
+<html lang={defaultLocale}>
+  <head>
+    <meta charset="utf-8" />
+    <title>Bike Atlas</title>
+    <meta name="robots" content="noindex" />
+    <script is:inline define:vars={{ locales, defaultLocale }}>
+      var saved = null;
+      try {
+        saved = localStorage.getItem('lang');
+      } catch (e) {}
+      var wanted = saved || (navigator.language || '').slice(0, 2);
+      location.replace('/' + (locales.indexOf(wanted) >= 0 ? wanted : defaultLocale) + '/');
+    </script>
+    <noscript>
+      <meta http-equiv="refresh" content={`0; url=/${defaultLocale}/`} />
+    </noscript>
+  </head>
+  <body>
+    <ul>
+      {locales.map((l) => (
+        <li>
+          <a href={`/${l}/`}>{l}</a>
+        </li>
+      ))}
+    </ul>
+  </body>
+</html>

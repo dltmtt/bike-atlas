@@ -1,0 +1,1820 @@
+[
+  {
+    "id": "hex-keys",
+    "level": "essential",
+    "text": {
+      "en": {
+        "name": "Hex keys",
+        "aliases": ["Allen keys", "Allen wrenches", "Hex wrenches"],
+        "summary": "L-shaped keys that fit the six-sided bolts found all over a bike.",
+        "use": "Tighten and loosen most bolts, including those on the stem, seatpost, saddle, levers and derailleurs.",
+        "tip": "A set from 2 to 8 mm covers almost everything, with 4 and 5 mm used most. Ball-end keys reach bolts at an angle, but use the straight end for final tightening."
+      },
+      "it": {
+        "name": "Chiavi a brugola",
+        "aliases": ["Brugole", "Chiavi esagonali", "Chiavi Allen"],
+        "summary": "Chiavi a L che si infilano nelle viti a sei lati presenti ovunque sulla bici.",
+        "use": "Stringono e allentano la maggior parte delle viti, comprese quelle di attacco manubrio, reggisella, sella, comandi, cambio e deragliatore.",
+        "tip": "Un set da 2 a 8 mm copre quasi tutto e le misure più usate sono 4 e 5 mm. Le punte sferiche raggiungono le viti in diagonale, ma per il serraggio finale usa il lato diritto."
+      },
+      "fr": {
+        "name": "Clés Allen",
+        "aliases": ["Clés six pans", "Clés BTR", "Clés hexagonales"],
+        "summary": "Des clés en L qui s'adaptent aux vis à six pans présentes partout sur un vélo.",
+        "use": "Serrent et desserrent la plupart des vis, notamment celles de la potence, de la tige de selle, de la selle, des leviers et des dérailleurs.",
+        "tip": "Un jeu de 2 à 8 mm couvre presque tout, et les tailles 4 et 5 mm sont les plus utilisées. Les clés à tête sphérique atteignent les vis en biais, mais utilisez le côté droit pour le serrage final."
+      },
+      "de": {
+        "name": "Inbusschlüssel",
+        "aliases": ["Imbusschlüssel", "Innensechskantschlüssel", "Sechskantschlüssel", "Inbus"],
+        "summary": "L-förmige Schlüssel für die Innensechskantschrauben, die überall am Fahrrad sitzen.",
+        "use": "Zum Anziehen und Lösen der meisten Schrauben, auch an Vorbau, Sattelstütze, Sattel, Hebeln, Schaltwerk und Umwerfer.",
+        "tip": "Ein Satz von 2 bis 8 mm deckt fast alles ab, am häufigsten brauchst du 4 und 5 mm. Mit Kugelkopf erreichst du Schrauben auch schräg, zum endgültigen Festziehen nimm aber das gerade Ende."
+      },
+      "es": {
+        "name": "Llaves Allen",
+        "aliases": ["Llaves hexagonales", "Allen", "Llaves de seis lados"],
+        "summary": "Llaves en forma de L para los tornillos de seis lados que hay por toda la bici.",
+        "use": "Aprietan y aflojan la mayoría de los tornillos, como los de la potencia, la tija de sillín, el sillín, las manetas y los cambios.",
+        "tip": "Un juego de 2 a 8 mm cubre casi todo, y las de 4 y 5 mm son las que más se usan. Las de punta esférica llegan a los tornillos en ángulo, pero usa el extremo recto para el apriete final."
+      }
+    }
+  },
+  {
+    "id": "multi-tool",
+    "level": "essential",
+    "text": {
+      "en": {
+        "name": "Multi-tool",
+        "aliases": ["Bike multitool", "Folding tool"],
+        "summary": "A pocket-sized folding set of the keys you are most likely to need on a ride.",
+        "use": "Handles roadside fixes such as a slipped saddle or a loose stem bolt.",
+        "tip": "It is great for emergencies, but its short handles make it hard to judge tightness. Recheck any important bolts with proper tools at home."
+      },
+      "it": {
+        "name": "Multiuso",
+        "aliases": ["Multitool", "Attrezzo pieghevole", "Chiave multifunzione"],
+        "summary": "Un set pieghevole tascabile con le chiavi che più probabilmente ti serviranno in strada.",
+        "use": "Risolve i problemi lungo la strada, come una sella che scivola o una vite dell'attacco allentata.",
+        "tip": "È ottimo per le emergenze, ma con i bracci corti è difficile valutare il serraggio. A casa ricontrolla le viti importanti con gli attrezzi adatti."
+      },
+      "fr": {
+        "name": "Outil multifonction",
+        "aliases": ["Multi-outil", "Multitool", "Outil pliant"],
+        "summary": "Un jeu pliant de poche avec les clés dont vous aurez le plus probablement besoin en sortie.",
+        "use": "Permet les réparations au bord de la route, comme une selle qui a glissé ou une vis de potence desserrée.",
+        "tip": "Il est parfait en cas d'urgence, mais ses manches courts rendent le serrage difficile à évaluer. Revérifiez toutes les vis importantes à la maison avec de vrais outils."
+      },
+      "de": {
+        "name": "Multitool",
+        "aliases": ["Fahrrad-Multitool", "Minitool", "Klappwerkzeug"],
+        "summary": "Ein klappbares Set im Taschenformat mit den Schlüsseln, die du unterwegs am ehesten brauchst.",
+        "use": "Für Reparaturen am Wegesrand, etwa bei einem abgerutschten Sattel oder einer lockeren Vorbauschraube.",
+        "tip": "Ideal für den Notfall, aber mit den kurzen Griffen lässt sich schlecht einschätzen, wie fest eine Schraube sitzt. Prüfe wichtige Schrauben zu Hause noch einmal mit richtigem Werkzeug."
+      },
+      "es": {
+        "name": "Multiherramienta",
+        "aliases": ["Herramienta multiusos", "Multitool", "Herramienta plegable"],
+        "summary": "Un juego plegable de bolsillo con las llaves que es más probable que necesites en una salida.",
+        "use": "Sirve para arreglos en ruta, como un sillín que se ha movido o un tornillo de potencia flojo.",
+        "tip": "Va muy bien para emergencias, pero con sus mangos cortos cuesta calcular el apriete. Vuelve a comprobar los tornillos importantes en casa con las herramientas adecuadas."
+      }
+    }
+  },
+  {
+    "id": "tire-levers",
+    "level": "essential",
+    "text": {
+      "en": {
+        "name": "Tire levers",
+        "aliases": ["Tyre levers", "Tire irons"],
+        "summary": "Small hooked levers that lift a tire off the rim.",
+        "use": "Help you get a tire off the rim to fix a puncture or fit a new tire or tube.",
+        "tip": "Use plastic levers, since metal ones and screwdrivers can damage the rim and pinch the tube. Two or three are usually enough."
+      },
+      "it": {
+        "name": "Levagomme",
+        "aliases": ["Leve per copertoni", "Smontagomme"],
+        "summary": "Piccole leve con un gancio che sollevano il copertone dal cerchio.",
+        "use": "Aiutano a togliere il copertone dal cerchio per riparare una foratura o montare un copertone o una camera nuovi.",
+        "tip": "Usa leve in plastica, perché quelle in metallo e i cacciaviti possono rovinare il cerchio e pizzicare la camera. Di solito ne bastano due o tre."
+      },
+      "fr": {
+        "name": "Démonte-pneus",
+        "aliases": ["Démonte-pneu", "Leviers démonte-pneus"],
+        "summary": "De petits leviers à crochet qui sortent le pneu de la jante.",
+        "use": "Vous aident à sortir un pneu de la jante pour réparer une crevaison ou monter un pneu ou une chambre à air neufs.",
+        "tip": "Utilisez des démonte-pneus en plastique, car ceux en métal et les tournevis peuvent abîmer la jante et pincer la chambre à air. Deux ou trois suffisent en général."
+      },
+      "de": {
+        "name": "Reifenheber",
+        "aliases": ["Montierhebel", "Reifenlöffel"],
+        "summary": "Kleine Hebel mit Haken, die einen Reifen von der Felge heben.",
+        "use": "Helfen dir, den Reifen von der Felge zu bekommen, um eine Panne zu beheben oder einen neuen Reifen oder Schlauch aufzuziehen.",
+        "tip": "Nimm Reifenheber aus Kunststoff, denn welche aus Metall und Schraubendreher können die Felge beschädigen und den Schlauch einklemmen. Zwei oder drei reichen meist aus."
+      },
+      "es": {
+        "name": "Desmontables",
+        "aliases": ["Desmontadores", "Palancas para cubiertas", "Espátulas para neumáticos"],
+        "summary": "Pequeñas palancas con gancho que levantan la cubierta de la llanta.",
+        "use": "Te ayudan a sacar la cubierta de la llanta para reparar un pinchazo o poner una cubierta o una cámara nuevas.",
+        "tip": "Usa desmontables de plástico, ya que los metálicos y los destornilladores pueden dañar la llanta y pellizcar la cámara. Normalmente bastan dos o tres."
+      }
+    }
+  },
+  {
+    "id": "floor-pump",
+    "level": "essential",
+    "text": {
+      "en": {
+        "name": "Floor pump",
+        "aliases": ["Track pump", "Stand pump"],
+        "summary": "A tall pump with a pressure gauge, used at home to inflate tires.",
+        "use": "Inflates tires quickly and shows you the exact pressure.",
+        "tip": "Check that its head fits your valve, Presta or Schrader. The recommended pressure range is often printed on the tire's sidewall."
+      },
+      "it": {
+        "name": "Pompa da officina",
+        "aliases": ["Pompa a pavimento", "Pompa a colonna", "Pompa da terra"],
+        "summary": "Una pompa alta con manometro, usata a casa per gonfiare le gomme.",
+        "use": "Gonfia rapidamente le gomme e mostra la pressione esatta.",
+        "tip": "Verifica che la testa sia adatta alla tua valvola, Presta o Schrader. L'intervallo di pressione consigliato è spesso stampato sul fianco del copertone."
+      },
+      "fr": {
+        "name": "Pompe à pied",
+        "aliases": ["Pompe d'atelier", "Pompe à manomètre"],
+        "summary": "Une grande pompe avec manomètre, utilisée à la maison pour gonfler les pneus.",
+        "use": "Gonfle rapidement les pneus et affiche la pression exacte.",
+        "tip": "Vérifiez que sa tête convient à votre valve, Presta ou Schrader. La plage de pression conseillée est souvent inscrite sur le flanc du pneu."
+      },
+      "de": {
+        "name": "Standpumpe",
+        "aliases": ["Bodenpumpe", "Werkstattpumpe"],
+        "summary": "Eine hohe Pumpe mit Manometer, mit der du zu Hause Reifen aufpumpst.",
+        "use": "Pumpt Reifen schnell auf und zeigt dir den genauen Druck an.",
+        "tip": "Prüfe, ob ihr Pumpenkopf zu deinem Ventil passt, Presta oder Schrader. Der empfohlene Druckbereich steht oft auf der Seitenwand des Reifens."
+      },
+      "es": {
+        "name": "Bomba de pie",
+        "aliases": ["Bomba de taller", "Inflador de pie"],
+        "summary": "Una bomba alta con manómetro, que se usa en casa para hinchar las ruedas.",
+        "use": "Hincha las cubiertas rápido y te muestra la presión exacta.",
+        "tip": "Comprueba que el cabezal sirva para tu válvula, Presta o Schrader. El rango de presión recomendado suele venir impreso en el flanco de la cubierta."
+      }
+    }
+  },
+  {
+    "id": "patch-kit",
+    "level": "essential",
+    "text": {
+      "en": {
+        "name": "Puncture repair kit",
+        "aliases": ["Patch kit", "Tube patches"],
+        "summary": "Patches, and usually glue and sandpaper, for repairing a holed inner tube.",
+        "use": "Seals small holes in an inner tube, so you do not have to replace it.",
+        "tip": "Lightly sand the area around the hole before patching. Once opened, glue can dry out, so check it from time to time or carry self-adhesive patches."
+      },
+      "it": {
+        "name": "Kit riparazione forature",
+        "aliases": ["Kit toppe", "Toppe per camera d'aria"],
+        "summary": "Toppe, e di solito mastice e carta vetrata, per riparare una camera d'aria bucata.",
+        "use": "Chiude i piccoli fori nella camera d'aria, così non devi sostituirla.",
+        "tip": "Carteggia leggermente intorno al foro prima di applicare la toppa. Una volta aperto il mastice può seccarsi: controllalo ogni tanto oppure porta toppe autoadesive."
+      },
+      "fr": {
+        "name": "Kit de réparation de crevaison",
+        "aliases": ["Rustines", "Boîte de rustines", "Patchs pour chambre à air"],
+        "summary": "Des rustines, et en général de la colle et du papier de verre, pour réparer une chambre à air percée.",
+        "use": "Bouche les petits trous d'une chambre à air, pour éviter de la remplacer.",
+        "tip": "Poncez légèrement autour du trou avant de poser la rustine. Une fois ouverte, la colle peut sécher : vérifiez-la de temps en temps ou emportez des rustines autocollantes."
+      },
+      "de": {
+        "name": "Flickzeug",
+        "aliases": ["Reifenflickzeug", "Flickset", "Schlauchflicken"],
+        "summary": "Flicken und meist auch Kleber und Schleifpapier, um einen Schlauch mit Loch zu reparieren.",
+        "use": "Dichtet kleine Löcher im Schlauch ab, sodass du ihn nicht tauschen musst.",
+        "tip": "Raue die Stelle um das Loch vor dem Flicken leicht an. Einmal geöffnet, kann Kleber eintrocknen, prüfe ihn also ab und zu oder nimm selbstklebende Flicken mit."
+      },
+      "es": {
+        "name": "Kit de reparación de pinchazos",
+        "aliases": ["Kit de parches", "Parches para cámara"],
+        "summary": "Parches, y normalmente cola y lija, para reparar una cámara agujereada.",
+        "use": "Sella agujeros pequeños en una cámara, para que no tengas que cambiarla.",
+        "tip": "Lija un poco la zona alrededor del agujero antes de poner el parche. Una vez abierta, la cola puede secarse, así que revísala de vez en cuando o lleva parches autoadhesivos."
+      }
+    }
+  },
+  {
+    "id": "chain-checker",
+    "level": "essential",
+    "text": {
+      "en": {
+        "name": "Chain checker",
+        "aliases": ["Chain wear indicator", "Chain gauge"],
+        "summary": "A simple gauge that shows how worn your chain is.",
+        "use": "Sits in the chain to measure wear, telling you when to replace the chain before it damages other parts.",
+        "tip": "Check your chain regularly. Replacing it in time can make the cassette and chainrings last much longer."
+      },
+      "it": {
+        "name": "Calibro usura catena",
+        "aliases": ["Misuratore usura catena", "Calibro catena"],
+        "summary": "Un semplice calibro che mostra quanto è usurata la catena.",
+        "use": "Si appoggia nella catena per misurarne l'usura e indica quando sostituirla prima che danneggi altri componenti.",
+        "tip": "Controlla spesso la catena. Sostituirla in tempo può far durare molto di più pignoni e corone."
+      },
+      "fr": {
+        "name": "Testeur d'usure de chaîne",
+        "aliases": ["Indicateur d'usure de chaîne", "Jauge d'usure de chaîne"],
+        "summary": "Une jauge simple qui indique l'usure de votre chaîne.",
+        "use": "Se place dans la chaîne pour mesurer son usure et vous indique quand la remplacer avant qu'elle n'abîme d'autres pièces.",
+        "tip": "Contrôlez votre chaîne régulièrement. La remplacer à temps peut faire durer bien plus longtemps la cassette et les plateaux."
+      },
+      "de": {
+        "name": "Kettenverschleißlehre",
+        "aliases": ["Kettenlehre", "Kettenverschleißanzeiger", "Kettenmesslehre"],
+        "summary": "Eine einfache Lehre, die zeigt, wie stark deine Kette verschlissen ist.",
+        "use": "Wird in die Kette eingesetzt und misst den Verschleiß. So weißt du, wann die Kette fällig ist, bevor sie andere Teile beschädigt.",
+        "tip": "Prüfe deine Kette regelmäßig. Wenn du sie rechtzeitig tauschst, halten Kassette und Kettenblätter deutlich länger."
+      },
+      "es": {
+        "name": "Medidor de desgaste de cadena",
+        "aliases": ["Indicador de desgaste de cadena", "Galga de cadena", "Calibre de cadena"],
+        "summary": "Un medidor sencillo que muestra cuánto se ha desgastado la cadena.",
+        "use": "Se coloca en la cadena para medir el desgaste y te indica cuándo cambiarla antes de que dañe otras piezas.",
+        "tip": "Revisa la cadena con regularidad. Cambiarla a tiempo puede hacer que el cassette y los platos duren mucho más."
+      }
+    }
+  },
+  {
+    "id": "screwdrivers",
+    "level": "essential",
+    "text": {
+      "en": {
+        "name": "Screwdrivers",
+        "aliases": ["Phillips screwdriver", "Flat-head screwdriver"],
+        "summary": "Small cross-head and flat-head drivers, used for fine adjustments.",
+        "use": "Turn the small limit screws on derailleurs, which stop the chain from going past the last gear.",
+        "tip": "Use a driver that fits the slot well, because these small screw heads are easy to damage. Many modern derailleurs use small hex keys instead. Turn limit screws only a little at a time."
+      },
+      "it": {
+        "name": "Cacciaviti",
+        "aliases": ["Cacciavite a croce", "Cacciavite a taglio"],
+        "summary": "Piccoli cacciaviti a croce e a taglio, usati per le regolazioni fini.",
+        "use": "Girano le piccole viti di fine corsa di cambio e deragliatore, che impediscono alla catena di andare oltre l'ultimo rapporto.",
+        "tip": "Usa un cacciavite che entri bene nell'intaglio, perché queste piccole teste si rovinano facilmente. Molti cambi moderni usano invece piccole brugole. Gira le viti di fine corsa poco alla volta."
+      },
+      "fr": {
+        "name": "Tournevis",
+        "aliases": ["Tournevis cruciforme", "Tournevis plat", "Tournevis Phillips"],
+        "summary": "Petits tournevis cruciformes et plats, pour les réglages fins.",
+        "use": "Tournent les petites vis de butée des dérailleurs, qui empêchent la chaîne de dépasser la dernière vitesse.",
+        "tip": "Utilisez un tournevis bien adapté à l'empreinte, car ces petites têtes de vis s'abîment facilement. Beaucoup de dérailleurs modernes utilisent plutôt de petites clés Allen. Ne tournez les vis de butée que par petites touches."
+      },
+      "de": {
+        "name": "Schraubendreher",
+        "aliases": ["Schraubenzieher", "Kreuzschlitz-Schraubendreher", "Schlitz-Schraubendreher"],
+        "summary": "Kleine Kreuz- und Schlitzschraubendreher für feine Einstellungen.",
+        "use": "Zum Drehen der kleinen Begrenzungsschrauben an Schaltwerk und Umwerfer, die verhindern, dass die Kette über den letzten Gang hinausläuft.",
+        "tip": "Nimm einen Schraubendreher, der gut in den Schlitz passt, denn diese kleinen Schraubenköpfe sind schnell beschädigt. Viele moderne Schaltwerke nutzen stattdessen kleine Inbusschlüssel. Dreh Begrenzungsschrauben immer nur ein kleines Stück."
+      },
+      "es": {
+        "name": "Destornilladores",
+        "aliases": ["Destornillador de estrella", "Destornillador Phillips", "Destornillador plano", "Desarmador"],
+        "summary": "Destornilladores pequeños de estrella y planos, para ajustes finos.",
+        "use": "Giran los tornillitos de límite de los cambios, que evitan que la cadena se pase de la última marcha.",
+        "tip": "Usa un destornillador que encaje bien en la ranura, porque estas cabezas pequeñas se estropean con facilidad. Muchos cambios modernos usan llaves Allen pequeñas en su lugar. Gira los tornillos de límite solo un poco cada vez."
+      }
+    }
+  },
+  {
+    "id": "scissors",
+    "level": "useful",
+    "text": {
+      "en": {
+        "name": "Scissors",
+        "aliases": [],
+        "summary": "Ordinary sharp scissors, and all you need to trim bar tape.",
+        "use": "Cut bar tape to length, at the start and where it finishes near the stem.",
+        "tip": "Cut the end of the tape at an angle, so it lies flat before you finish it with the finishing tape."
+      },
+      "it": {
+        "name": "Forbici",
+        "aliases": [],
+        "summary": "Normali forbici affilate, tutto ciò che serve per rifinire il nastro manubrio.",
+        "use": "Tagliano il nastro a misura, all'inizio e dove termina vicino all'attacco.",
+        "tip": "Taglia l'estremità del nastro in diagonale, così resta piatta prima di fissarla con il nastrino di finitura."
+      },
+      "fr": {
+        "name": "Ciseaux",
+        "aliases": [],
+        "summary": "De simples ciseaux bien aiguisés, c'est tout ce qu'il faut pour couper le ruban de cintre.",
+        "use": "Coupent le ruban de cintre à la bonne longueur, au début et là où il se termine près de la potence.",
+        "tip": "Coupez l'extrémité du ruban en biais pour qu'elle reste bien à plat avant de la fixer avec le ruban de finition."
+      },
+      "de": {
+        "name": "Schere",
+        "aliases": [],
+        "summary": "Eine normale scharfe Schere, mehr brauchst du zum Kürzen von Lenkerband nicht.",
+        "use": "Schneidet Lenkerband auf Länge, am Anfang und dort, wo es nahe am Vorbau endet.",
+        "tip": "Schneide das Bandende schräg ab, damit es flach aufliegt, bevor du es mit dem Abschlussband fixierst."
+      },
+      "es": {
+        "name": "Tijeras",
+        "aliases": [],
+        "summary": "Unas tijeras normales bien afiladas, y es todo lo que necesitas para recortar la cinta de manillar.",
+        "use": "Cortan la cinta de manillar a medida, al principio y donde termina cerca de la potencia.",
+        "tip": "Corta el extremo de la cinta en ángulo, para que quede plano antes de rematarlo con la cinta de acabado."
+      }
+    }
+  },
+  {
+    "id": "torque-wrench",
+    "level": "useful",
+    "text": {
+      "en": {
+        "name": "Torque wrench",
+        "aliases": ["Torque key", "Click wrench"],
+        "summary": "A wrench that tells you when a bolt has been tightened exactly enough.",
+        "use": "Tightens bolts to a set value in newton-meters (N·m), the value often printed next to the bolt.",
+        "tip": "It is especially important for carbon parts and for the stem and handlebar, where overtightening can crack a part and undertightening lets it slip. A range of about 2 to 15 N·m covers most small bolts."
+      },
+      "it": {
+        "name": "Chiave dinamometrica",
+        "aliases": ["Dinamometrica"],
+        "summary": "Una chiave che indica quando una vite è stretta esattamente quanto serve.",
+        "use": "Stringe le viti a un valore impostato in newton-metro (N·m), spesso stampato accanto alla vite.",
+        "tip": "È particolarmente importante per i componenti in carbonio e per attacco e manubrio: se stringi troppo il pezzo può creparsi, se stringi poco può scivolare. Un intervallo di circa 2-15 N·m copre la maggior parte delle viti piccole."
+      },
+      "fr": {
+        "name": "Clé dynamométrique",
+        "aliases": ["Clé dynamo", "Clé à déclic"],
+        "summary": "Une clé qui vous indique quand une vis est serrée exactement comme il faut.",
+        "use": "Serre les vis à une valeur précise en newton-mètres (N·m), souvent indiquée à côté de la vis.",
+        "tip": "Elle est particulièrement importante pour les pièces en carbone ainsi que pour la potence et le guidon, où trop serrer peut fissurer une pièce et pas assez la laisse glisser. Une plage d'environ 2 à 15 N·m couvre la plupart des petites vis."
+      },
+      "de": {
+        "name": "Drehmomentschlüssel",
+        "aliases": ["Drehmo", "Klick-Drehmomentschlüssel"],
+        "summary": "Ein Schlüssel, der dir anzeigt, wann eine Schraube genau fest genug angezogen ist.",
+        "use": "Zieht Schrauben mit einem eingestellten Wert in Newtonmetern (Nm) an, der oft neben der Schraube aufgedruckt ist.",
+        "tip": "Besonders wichtig ist er bei Carbonteilen sowie an Vorbau und Lenker, wo zu festes Anziehen ein Teil zum Reißen bringen kann und zu lockeres es rutschen lässt. Ein Bereich von etwa 2 bis 15 Nm deckt die meisten kleinen Schrauben ab."
+      },
+      "es": {
+        "name": "Llave dinamométrica",
+        "aliases": ["Llave de par", "Torquímetro", "Llave de apriete con clic"],
+        "summary": "Una llave que te indica cuándo un tornillo está apretado justo lo necesario.",
+        "use": "Aprieta los tornillos a un valor fijado en newton-metros (N·m), un valor que suele venir impreso junto al tornillo.",
+        "tip": "Es especialmente importante en las piezas de carbono y en la potencia y el manillar, donde apretar de más puede agrietar una pieza y apretar de menos deja que resbale. Un rango de unos 2 a 15 N·m cubre la mayoría de los tornillos pequeños."
+      }
+    }
+  },
+  {
+    "id": "torx-keys",
+    "level": "useful",
+    "text": {
+      "en": {
+        "name": "Torx keys",
+        "aliases": ["Star keys", "T25 key", "T30 key"],
+        "summary": "Keys with a six-pointed star tip, used on many newer bolts.",
+        "use": "Fit star-shaped bolts, which are common on 6-bolt rotors and many chainrings.",
+        "tip": "T25 is the size you are most likely to need, and T30 is the next. A star-shaped bolt head looks different from a hex one, so check before buying."
+      },
+      "it": {
+        "name": "Chiavi Torx",
+        "aliases": ["Chiavi a stella", "Chiave T25", "Chiave T30"],
+        "summary": "Chiavi con punta a stella a sei punte, usate su molte viti recenti.",
+        "use": "Si infilano nelle viti a stella, comuni sui dischi a 6 fori e su molte corone.",
+        "tip": "La misura che ti servirà più probabilmente è T25, seguita da T30. La testa a stella è diversa da quella esagonale, quindi controllala prima di comprare."
+      },
+      "fr": {
+        "name": "Clés Torx",
+        "aliases": ["Clés étoile", "Clé T25", "Clé T30"],
+        "summary": "Des clés à embout en étoile à six branches, pour beaucoup de vis récentes.",
+        "use": "S'adaptent aux vis à empreinte en étoile, courantes sur les disques 6 trous et de nombreux plateaux.",
+        "tip": "La T25 est la taille dont vous aurez le plus probablement besoin, puis la T30. Une tête de vis en étoile ne ressemble pas à une tête six pans : vérifiez avant d'acheter."
+      },
+      "de": {
+        "name": "Torx-Schlüssel",
+        "aliases": ["Sternschlüssel", "T25-Schlüssel", "T30-Schlüssel"],
+        "summary": "Schlüssel mit sechszackiger Sternspitze für viele neuere Schrauben.",
+        "use": "Passen auf Schrauben mit Sternprofil, die an 6-Loch-Bremsscheiben und vielen Kettenblättern üblich sind.",
+        "tip": "T25 ist die Größe, die du am ehesten brauchst, danach T30. Ein Sternkopf sieht anders aus als ein Innensechskant, prüfe das also vor dem Kauf."
+      },
+      "es": {
+        "name": "Llaves Torx",
+        "aliases": ["Llaves de estrella", "Llave T25", "Llave T30"],
+        "summary": "Llaves con punta de estrella de seis puntas, para muchos tornillos modernos.",
+        "use": "Encajan en los tornillos en forma de estrella, habituales en los discos de 6 tornillos y en muchos platos.",
+        "tip": "La T25 es la medida que más probablemente necesites, y la T30 la siguiente. La cabeza de estrella es distinta de la hexagonal, así que compruébalo antes de comprar."
+      }
+    }
+  },
+  {
+    "id": "bike-stand",
+    "level": "useful",
+    "general": true,
+    "text": {
+      "en": {
+        "name": "Repair stand",
+        "aliases": ["Workstand", "Bike stand"],
+        "summary": "A clamp on legs that holds your bike at a comfortable working height.",
+        "use": "Holds the bike steady with its wheels off the ground, so you can turn the pedals and check the gears.",
+        "tip": "Clamp the seatpost rather than the frame, especially on a carbon bike, and clamp it only as tightly as needed."
+      },
+      "it": {
+        "name": "Cavalletto da officina",
+        "aliases": ["Cavalletto di montaggio", "Supporto da lavoro"],
+        "summary": "Una morsa su gambe che tiene la bici a un'altezza comoda per lavorare.",
+        "use": "Tiene la bici ferma con le ruote sollevate, così puoi girare i pedali e controllare il cambio.",
+        "tip": "Blocca il reggisella invece del telaio, soprattutto su una bici in carbonio, e stringi solo quanto serve."
+      },
+      "fr": {
+        "name": "Pied d'atelier",
+        "aliases": ["Pied de réparation", "Pied de montage"],
+        "summary": "Une pince sur pied qui tient votre vélo à une hauteur de travail confortable.",
+        "use": "Maintient le vélo stable, roues décollées du sol, pour que vous puissiez tourner les pédales et vérifier les vitesses.",
+        "tip": "Serrez la tige de selle plutôt que le cadre, surtout sur un vélo en carbone, et ne serrez pas plus que nécessaire."
+      },
+      "de": {
+        "name": "Montageständer",
+        "aliases": ["Reparaturständer", "Fahrradmontageständer"],
+        "summary": "Eine Klemme auf Beinen, die dein Fahrrad auf bequemer Arbeitshöhe hält.",
+        "use": "Hält das Fahrrad ruhig und mit den Laufrädern in der Luft, sodass du die Pedale drehen und die Gänge prüfen kannst.",
+        "tip": "Klemme lieber die Sattelstütze als den Rahmen, besonders bei einem Carbonrad, und nur so fest wie nötig."
+      },
+      "es": {
+        "name": "Caballete de taller",
+        "aliases": ["Soporte de taller", "Pie de taller", "Soporte de reparación"],
+        "summary": "Una pinza sobre patas que sujeta la bici a una altura cómoda para trabajar.",
+        "use": "Mantiene la bici firme con las ruedas en el aire, para que puedas girar los pedales y comprobar las marchas.",
+        "tip": "Sujeta la tija de sillín y no el cuadro, sobre todo en una bici de carbono, y aprieta la pinza solo lo necesario."
+      }
+    }
+  },
+  {
+    "id": "pedal-wrench",
+    "level": "useful",
+    "text": {
+      "en": {
+        "name": "Pedal wrench",
+        "aliases": ["15 mm wrench", "Pedal spanner"],
+        "summary": "A long, thin 15 mm wrench that fits between the crank arm and the pedal.",
+        "use": "Removes and fits pedals, with a long handle for extra leverage.",
+        "tip": "Many pedals use a hex key from behind instead, so check yours first. Remember that the left pedal has a reverse thread."
+      },
+      "it": {
+        "name": "Chiave per pedali",
+        "aliases": ["Chiave da 15 mm"],
+        "summary": "Una chiave da 15 mm lunga e sottile che entra tra pedivella e pedale.",
+        "use": "Serve a smontare e montare i pedali, con un braccio lungo per avere più forza.",
+        "tip": "Molti pedali si svitano invece da dietro con una brugola, quindi controlla prima i tuoi. Ricorda che il pedale sinistro ha il filetto inverso."
+      },
+      "fr": {
+        "name": "Clé à pédales",
+        "aliases": ["Clé de 15", "Clé plate de 15 mm"],
+        "summary": "Une clé de 15 mm longue et fine qui se glisse entre la manivelle et la pédale.",
+        "use": "Démonte et monte les pédales, avec un long manche pour plus de force.",
+        "tip": "Beaucoup de pédales se montent plutôt par l'arrière avec une clé Allen : vérifiez d'abord les vôtres. N'oubliez pas que la pédale gauche a un filetage inversé."
+      },
+      "de": {
+        "name": "Pedalschlüssel",
+        "aliases": ["15-mm-Schlüssel", "15er Maulschlüssel"],
+        "summary": "Ein langer, dünner 15-mm-Schlüssel, der zwischen Kurbelarm und Pedal passt.",
+        "use": "Zum Aus- und Einbau von Pedalen, mit langem Griff für mehr Hebelkraft.",
+        "tip": "Viele Pedale werden stattdessen von hinten mit einem Inbusschlüssel gelöst, prüfe das also zuerst. Denk daran, dass das linke Pedal ein Linksgewinde hat."
+      },
+      "es": {
+        "name": "Llave de pedales",
+        "aliases": ["Llave de 15 mm", "Llave para pedales"],
+        "summary": "Una llave larga y fina de 15 mm que cabe entre la biela y el pedal.",
+        "use": "Quita y pone los pedales, con un mango largo para hacer más palanca.",
+        "tip": "Muchos pedales se aflojan con una llave Allen por detrás, así que mira primero los tuyos. Recuerda que el pedal izquierdo tiene rosca inversa."
+      }
+    }
+  },
+  {
+    "id": "chain-tool",
+    "level": "useful",
+    "text": {
+      "en": {
+        "name": "Chain tool",
+        "aliases": ["Chain breaker", "Chain splitter"],
+        "summary": "A small screw press that pushes the pin out of a chain link.",
+        "use": "Shortens a new chain to the right length, and opens a chain that has no quick link.",
+        "tip": "Check that the tool suits your number of speeds, because narrower chains need a more precise fit."
+      },
+      "it": {
+        "name": "Smagliacatena",
+        "aliases": ["Rivettatore", "Attrezzo per catena"],
+        "summary": "Una piccola pressa a vite che spinge fuori il perno da una maglia della catena.",
+        "use": "Accorcia una catena nuova alla lunghezza giusta e apre una catena senza falsa maglia.",
+        "tip": "Verifica che sia adatto al tuo numero di velocità, perché le catene più strette richiedono maggiore precisione."
+      },
+      "fr": {
+        "name": "Dérive-chaîne",
+        "aliases": ["Dérive-chaînes", "Casse-chaîne", "Outil de chaîne"],
+        "summary": "Une petite presse à vis qui chasse l'axe d'un maillon de chaîne.",
+        "use": "Raccourcit une chaîne neuve à la bonne longueur et ouvre une chaîne sans maillon rapide.",
+        "tip": "Vérifiez que l'outil convient à votre nombre de vitesses, car les chaînes étroites demandent un ajustement plus précis."
+      },
+      "de": {
+        "name": "Kettennieter",
+        "aliases": ["Kettentrenner", "Kettennietdrücker", "Kettenwerkzeug"],
+        "summary": "Eine kleine Schraubpresse, die den Bolzen aus einem Kettenglied drückt.",
+        "use": "Kürzt eine neue Kette auf die richtige Länge und öffnet eine Kette ohne Kettenschloss.",
+        "tip": "Prüfe, ob das Werkzeug zu deiner Gangzahl passt, denn schmalere Ketten verlangen eine genauere Passung."
+      },
+      "es": {
+        "name": "Tronchacadenas",
+        "aliases": ["Cortacadenas", "Rompecadenas", "Extractor de cadena"],
+        "summary": "Una pequeña prensa de tornillo que saca el pasador de un eslabón de la cadena.",
+        "use": "Acorta una cadena nueva a la longitud correcta y abre una cadena que no lleva eslabón rápido.",
+        "tip": "Comprueba que la herramienta sirva para tu número de velocidades, porque las cadenas más estrechas necesitan un ajuste más preciso."
+      }
+    }
+  },
+  {
+    "id": "quick-link-pliers",
+    "level": "useful",
+    "text": {
+      "en": {
+        "name": "Quick-link pliers",
+        "aliases": ["Master link pliers", "Missing link pliers"],
+        "summary": "Pliers with shaped tips for opening and closing a chain's quick link.",
+        "use": "Squeeze a quick link so that it opens, making chain removal much easier. Some versions also help close it.",
+        "tip": "Quick links are often designed for one use on modern chains, so check the instructions from your chain's maker before reusing one."
+      },
+      "it": {
+        "name": "Pinza per falsa maglia",
+        "aliases": ["Pinza apri-maglia", "Pinza per maglia rapida"],
+        "summary": "Una pinza con punte sagomate per aprire e chiudere la falsa maglia della catena.",
+        "use": "Stringe la falsa maglia per aprirla, rendendo molto più facile togliere la catena. Alcuni modelli aiutano anche a chiuderla.",
+        "tip": "Sulle catene moderne le false maglie sono spesso monouso: prima di riusarne una, controlla le istruzioni del produttore della catena."
+      },
+      "fr": {
+        "name": "Pince à maillon rapide",
+        "aliases": ["Pince à maillon", "Pince pour attache rapide"],
+        "summary": "Une pince à becs profilés pour ouvrir et fermer le maillon rapide d'une chaîne.",
+        "use": "Pince le maillon rapide pour l'ouvrir, ce qui facilite beaucoup le retrait de la chaîne. Certains modèles aident aussi à le fermer.",
+        "tip": "Sur les chaînes modernes, les maillons rapides sont souvent prévus pour un seul usage : consultez les instructions du fabricant de votre chaîne avant d'en réutiliser un."
+      },
+      "de": {
+        "name": "Kettenschlosszange",
+        "aliases": ["Master-Link-Zange", "Missing-Link-Zange", "Kettenschlossöffner"],
+        "summary": "Eine Zange mit geformten Spitzen zum Öffnen und Schließen eines Kettenschlosses.",
+        "use": "Drückt ein Kettenschloss zusammen, sodass es sich öffnet, und macht den Ausbau der Kette viel einfacher. Manche Ausführungen helfen auch beim Schließen.",
+        "tip": "Kettenschlösser an modernen Ketten sind oft nur für einmaligen Gebrauch gedacht, lies also die Anleitung des Kettenherstellers, bevor du eines wiederverwendest."
+      },
+      "es": {
+        "name": "Alicates de eslabón rápido",
+        "aliases": ["Pinzas para eslabón rápido", "Alicates de eslabón maestro", "Alicates para Missing Link"],
+        "summary": "Alicates con puntas especiales para abrir y cerrar el eslabón rápido de la cadena.",
+        "use": "Aprietan el eslabón rápido para abrirlo, lo que facilita mucho quitar la cadena. Algunos modelos también ayudan a cerrarlo.",
+        "tip": "En las cadenas modernas, los eslabones rápidos suelen ser de un solo uso, así que consulta las instrucciones del fabricante de la cadena antes de reutilizar uno."
+      }
+    }
+  },
+  {
+    "id": "chain-whip",
+    "level": "useful",
+    "text": {
+      "en": {
+        "name": "Chain whip",
+        "aliases": ["Sprocket remover", "Cassette whip"],
+        "summary": "A handle with a short length of chain that grips a cog.",
+        "use": "Stops the cassette from spinning while you unscrew its lockring.",
+        "tip": "It is used along with a lockring tool. Check that it suits your number of speeds, especially on cassettes with 11 or more."
+      },
+      "it": {
+        "name": "Frusta per pignoni",
+        "aliases": ["Frusta", "Chiave a catena"],
+        "summary": "Un manico con un breve tratto di catena che fa presa su un pignone.",
+        "use": "Impedisce al pacco pignoni di girare mentre sviti la ghiera.",
+        "tip": "Si usa insieme alla chiave per ghiera. Verifica che sia adatta al tuo numero di velocità, soprattutto con pacchi da 11 o più."
+      },
+      "fr": {
+        "name": "Fouet à chaîne",
+        "aliases": ["Fouet", "Fouet de cassette"],
+        "summary": "Un manche muni d'un petit bout de chaîne qui agrippe un pignon.",
+        "use": "Empêche la cassette de tourner pendant que vous dévissez sa bague de serrage.",
+        "tip": "Il s'utilise avec un démonte-cassette. Vérifiez qu'il convient à votre nombre de vitesses, surtout sur les cassettes de 11 vitesses ou plus."
+      },
+      "de": {
+        "name": "Kettenpeitsche",
+        "aliases": ["Ritzelpeitsche", "Ritzelabnehmer", "Kassettenpeitsche"],
+        "summary": "Ein Griff mit einem kurzen Stück Kette, das ein Ritzel festhält.",
+        "use": "Hält die Kassette fest, während du ihren Verschlussring löst.",
+        "tip": "Sie wird zusammen mit einem Kassettenabzieher verwendet. Prüfe, ob sie zu deiner Gangzahl passt, besonders bei Kassetten ab 11-fach."
+      },
+      "es": {
+        "name": "Látigo de cadena",
+        "aliases": ["Látigo de piñones", "Látigo para cassette", "Extractor de piñones"],
+        "summary": "Un mango con un trozo corto de cadena que agarra un piñón.",
+        "use": "Evita que el cassette gire mientras desenroscas su anillo de cierre.",
+        "tip": "Se usa junto con un extractor de cassette. Comprueba que sirva para tu número de velocidades, sobre todo en cassettes de 11 o más."
+      }
+    }
+  },
+  {
+    "id": "lockring-tool",
+    "level": "useful",
+    "text": {
+      "en": {
+        "name": "Lockring tool",
+        "aliases": ["Cassette tool", "Cassette lockring remover"],
+        "summary": "A splined socket that fits the ring holding a cassette in place.",
+        "use": "Undoes the lockring on a cassette. It often fits Center Lock rotor lockrings as well.",
+        "tip": "The splines differ by brand: Shimano and SRAM usually share one pattern, and Campagnolo uses another. You turn it with an adjustable wrench."
+      },
+      "it": {
+        "name": "Chiave per ghiera",
+        "aliases": ["Estrattore pacco pignoni", "Estrattore cassetta", "Chiave per cassetta"],
+        "summary": "Una bussola scanalata che entra nella ghiera che tiene fermo il pacco pignoni.",
+        "use": "Svita la ghiera del pacco pignoni. Spesso va bene anche per le ghiere dei dischi Center Lock.",
+        "tip": "Le scanalature variano a seconda della marca: Shimano e SRAM di solito ne condividono una, Campagnolo ne usa un'altra. Si gira con una chiave regolabile."
+      },
+      "fr": {
+        "name": "Démonte-cassette",
+        "aliases": ["Extracteur de cassette", "Outil pour écrou de cassette"],
+        "summary": "Une douille cannelée qui s'adapte à l'écrou qui maintient la cassette en place.",
+        "use": "Dévisse la bague de serrage d'une cassette. Il convient souvent aussi aux écrous de disque Center Lock.",
+        "tip": "Les cannelures varient selon les marques : Shimano et SRAM partagent en général le même motif, et Campagnolo en utilise un autre. Il se tourne avec une clé à molette."
+      },
+      "de": {
+        "name": "Kassettenabzieher",
+        "aliases": ["Kassettenschlüssel", "Verschlussring-Abzieher", "Zahnkranzabzieher"],
+        "summary": "Eine Stecknuss mit Verzahnung, die in den Ring passt, der die Kassette hält.",
+        "use": "Löst den Verschlussring einer Kassette. Oft passt er auch auf die Verschlussringe von Center-Lock-Bremsscheiben.",
+        "tip": "Die Verzahnung ist je nach Marke verschieden: Shimano und SRAM nutzen meist dieselbe, Campagnolo eine andere. Gedreht wird er mit einem Rollgabelschlüssel."
+      },
+      "es": {
+        "name": "Extractor de cassette",
+        "aliases": ["Llave de cassette", "Extractor de anillo de cassette"],
+        "summary": "Un casquillo estriado que encaja en el anillo que sujeta el cassette.",
+        "use": "Afloja el anillo de cierre del cassette. A menudo también sirve para los anillos de los discos Center Lock.",
+        "tip": "Las estrías varían según la marca: Shimano y SRAM suelen compartir un patrón y Campagnolo usa otro. Se gira con una llave inglesa."
+      }
+    }
+  },
+  {
+    "id": "adjustable-wrench",
+    "level": "useful",
+    "text": {
+      "en": {
+        "name": "Adjustable wrench",
+        "aliases": ["Crescent wrench", "Adjustable spanner"],
+        "summary": "A wrench with a sliding jaw that fits many sizes.",
+        "use": "Turns tools that have flats, such as lockring and bottom bracket tools.",
+        "tip": "Close the jaw firmly on the flats before you apply force, since a loose fit rounds off the metal."
+      },
+      "it": {
+        "name": "Chiave regolabile",
+        "aliases": ["Chiave inglese", "Chiave a rullino"],
+        "summary": "Una chiave con una ganascia scorrevole adatta a molte misure.",
+        "use": "Gira gli attrezzi con lati piani, come le chiavi per ghiera e per movimento centrale.",
+        "tip": "Chiudi bene la ganascia sui lati prima di fare forza, perché se è lenta arrotonda il metallo."
+      },
+      "fr": {
+        "name": "Clé à molette",
+        "aliases": ["Clé anglaise", "Clé réglable"],
+        "summary": "Une clé à mâchoire coulissante qui s'adapte à de nombreuses tailles.",
+        "use": "Tourne les outils qui ont des méplats, comme les démonte-cassettes et les clés de boîtier de pédalier.",
+        "tip": "Refermez bien la mâchoire sur les méplats avant de forcer, car un serrage lâche arrondit le métal."
+      },
+      "de": {
+        "name": "Rollgabelschlüssel",
+        "aliases": ["Verstellbarer Schlüssel", "Engländer"],
+        "summary": "Ein Schlüssel mit verschiebbarer Backe, der auf viele Größen passt.",
+        "use": "Zum Drehen von Werkzeugen mit Schlüsselflächen, etwa Kassettenabzieher und Tretlagerwerkzeug.",
+        "tip": "Schließ die Backe fest um die Schlüsselflächen, bevor du Kraft aufwendest, denn ein lockerer Sitz rundet das Metall ab."
+      },
+      "es": {
+        "name": "Llave inglesa",
+        "aliases": ["Llave ajustable", "Perico"],
+        "summary": "Una llave con mordaza deslizante que se adapta a muchas medidas.",
+        "use": "Gira herramientas con caras planas, como los extractores de cassette y las llaves de eje de pedalier.",
+        "tip": "Cierra bien la mordaza sobre las caras planas antes de hacer fuerza, ya que si queda floja redondea el metal."
+      }
+    }
+  },
+  {
+    "id": "cable-cutters",
+    "level": "useful",
+    "text": {
+      "en": {
+        "name": "Cable cutters",
+        "aliases": ["Housing cutters", "Cable and housing cutter"],
+        "summary": "Sharp cutters that slice through cables and housing without crushing them.",
+        "use": "Cut inner wires and outer housing to length cleanly.",
+        "tip": "Ordinary pliers fray cables and crush housing, which makes shifting worse. Use good cutters, and round out the housing's end afterwards if it has closed up."
+      },
+      "it": {
+        "name": "Tronchesina per cavi",
+        "aliases": ["Tagliacavi", "Taglia guaine"],
+        "summary": "Una tronchesina affilata che taglia cavi e guaine senza schiacciarli.",
+        "use": "Taglia a misura e in modo netto fili interni e guaine esterne.",
+        "tip": "Le pinze comuni sfilacciano i cavi e schiacciano le guaine, peggiorando la cambiata. Usa una buona tronchesina e, dopo il taglio, riapri l'estremità della guaina se si è chiusa."
+      },
+      "fr": {
+        "name": "Pince coupe-câble",
+        "aliases": ["Coupe-câble", "Coupe-gaine", "Pince coupe-gaine"],
+        "summary": "Une pince coupante qui tranche câbles et gaines sans les écraser.",
+        "use": "Coupe nettement à longueur les câbles intérieurs et les gaines extérieures.",
+        "tip": "Une pince ordinaire effiloche les câbles et écrase les gaines, ce qui dégrade le passage des vitesses. Utilisez une bonne pince coupante, et rouvrez ensuite l'extrémité de la gaine si elle s'est refermée."
+      },
+      "de": {
+        "name": "Zugschneider",
+        "aliases": ["Kabelschneider", "Außenhüllenschneider", "Bowdenzugschneider"],
+        "summary": "Scharfe Schneider, die Züge und Außenhüllen durchtrennen, ohne sie zu quetschen.",
+        "use": "Schneiden Innenzüge und Außenhüllen sauber auf Länge.",
+        "tip": "Normale Zangen lassen Züge ausfransen und quetschen Außenhüllen, was das Schalten verschlechtert. Nimm einen guten Schneider und runde das Ende der Außenhülle danach wieder aus, falls es sich zugedrückt hat."
+      },
+      "es": {
+        "name": "Cortacables",
+        "aliases": ["Cortafundas", "Alicates cortacables", "Cortador de cables y fundas"],
+        "summary": "Alicates de corte afilados que cortan cables y fundas sin aplastarlos.",
+        "use": "Cortan a medida y con limpieza cables interiores y fundas exteriores.",
+        "tip": "Los alicates normales deshilachan los cables y aplastan las fundas, lo que empeora el cambio. Usa un buen cortacables y, si el extremo de la funda se ha cerrado, ábrelo después."
+      }
+    }
+  },
+  {
+    "id": "pad-spreader",
+    "level": "useful",
+    "text": {
+      "en": {
+        "name": "Piston press",
+        "aliases": ["Pad spreader", "Brake piston tool"],
+        "summary": "A flat wedge that pushes brake pistons back into the caliper.",
+        "use": "Makes room for new, thicker pads by resetting the pistons.",
+        "tip": "Leave the old worn pads in place while pushing the pistons back (especially to protect ceramic pistons), then remove them. Avoid using a screwdriver, and keep everything free from oil."
+      },
+      "it": {
+        "name": "Divaricatore pistoncini",
+        "aliases": ["Allarga pastiglie", "Attrezzo per pistoncini"],
+        "summary": "Un cuneo piatto che spinge i pistoncini del freno dentro la pinza.",
+        "use": "Fa spazio alle pastiglie nuove, più spesse, riportando indietro i pistoncini.",
+        "tip": "Lascia montate le vecchie pastiglie usurate mentre spingi indietro i pistoncini (per proteggere soprattutto quelli in ceramica), poi toglile. Evita i cacciaviti e tieni tutto lontano dall'olio."
+      },
+      "fr": {
+        "name": "Repousse-piston",
+        "aliases": ["Outil repousse-pistons", "Écarteur de plaquettes"],
+        "summary": "Une cale plate qui repousse les pistons de frein dans l'étrier.",
+        "use": "Fait de la place pour des plaquettes neuves, plus épaisses, en replaçant les pistons.",
+        "tip": "Laissez les anciennes plaquettes usées en place pendant que vous repoussez les pistons (surtout pour protéger les pistons en céramique), puis retirez-les. Évitez d'utiliser un tournevis, et gardez le tout à l'abri de l'huile."
+      },
+      "de": {
+        "name": "Kolbenrücksteller",
+        "aliases": ["Belagspreizer", "Bremskolbenrücksteller", "Kolbenspreizer"],
+        "summary": "Ein flacher Keil, der die Bremskolben in den Bremssattel zurückdrückt.",
+        "use": "Schafft durch das Zurückstellen der Kolben Platz für neue, dickere Beläge.",
+        "tip": "Lass die alten, abgenutzten Beläge beim Zurückdrücken der Kolben eingesetzt (besonders zum Schutz von Keramikkolben) und nimm sie erst danach heraus. Verwende keinen Schraubendreher und halte alles frei von Öl."
+      },
+      "es": {
+        "name": "Separador de pistones",
+        "aliases": ["Separador de pastillas", "Prensa de pistones", "Herramienta para pistones de freno"],
+        "summary": "Una cuña plana que empuja los pistones del freno de vuelta hacia la pinza.",
+        "use": "Hace sitio para pastillas nuevas, más gruesas, al retraer los pistones.",
+        "tip": "Deja las pastillas viejas gastadas puestas mientras empujas los pistones hacia atrás (sobre todo para proteger los pistones cerámicos) y quítalas después. Evita usar un destornillador y mantén todo libre de aceite."
+      }
+    }
+  },
+  {
+    "id": "spoke-wrench",
+    "level": "useful",
+    "text": {
+      "en": {
+        "name": "Spoke wrench",
+        "aliases": ["Nipple wrench", "Spoke key"],
+        "summary": "A small notched key that turns the nipple at the end of a spoke.",
+        "use": "Adjusts spoke tension, to remove small wobbles from a wheel.",
+        "tip": "Match the size to your nipples, because the wrong size quickly rounds them off. Make small turns: a quarter turn at a time is a good start."
+      },
+      "it": {
+        "name": "Tiraraggi",
+        "aliases": ["Chiave per raggi", "Chiave per nippli"],
+        "summary": "Una piccola chiave dentata che gira il nipplo all'estremità di un raggio.",
+        "use": "Regola la tensione dei raggi per eliminare i piccoli sbandamenti della ruota.",
+        "tip": "Scegli la misura adatta ai tuoi nippli, perché quella sbagliata li arrotonda in fretta. Procedi a piccoli passi: un quarto di giro alla volta è un buon inizio."
+      },
+      "fr": {
+        "name": "Clé à rayons",
+        "aliases": ["Tire-rayons", "Clé à écrous de rayon"],
+        "summary": "Une petite clé à encoches qui tourne l'écrou au bout d'un rayon.",
+        "use": "Règle la tension des rayons pour corriger les petits voiles d'une roue.",
+        "tip": "Choisissez la taille qui correspond à vos écrous, car une mauvaise taille les arrondit vite. Procédez par petits mouvements : un quart de tour à la fois est un bon début."
+      },
+      "de": {
+        "name": "Speichenschlüssel",
+        "aliases": ["Nippelspanner", "Zentrierschlüssel"],
+        "summary": "Ein kleiner Schlüssel mit Kerben, der den Nippel am Ende einer Speiche dreht.",
+        "use": "Stellt die Speichenspannung ein, um kleine Schläge aus dem Laufrad zu bekommen.",
+        "tip": "Wähle die Größe passend zu deinen Nippeln, denn die falsche rundet sie schnell ab. Dreh in kleinen Schritten: Eine Vierteldrehung auf einmal ist ein guter Anfang."
+      },
+      "es": {
+        "name": "Llave de radios",
+        "aliases": ["Llave de cabecillas", "Llave de rayos"],
+        "summary": "Una llavecita con muescas que gira la cabecilla del extremo de un radio.",
+        "use": "Ajusta la tensión de los radios para eliminar pequeños bamboleos de la rueda.",
+        "tip": "Elige la medida de tus cabecillas, porque con la equivocada se redondean enseguida. Haz giros pequeños: un cuarto de vuelta cada vez es un buen comienzo."
+      }
+    }
+  },
+  {
+    "id": "shock-pump",
+    "level": "useful",
+    "text": {
+      "en": {
+        "name": "Shock pump",
+        "aliases": ["Suspension pump", "High-pressure pump"],
+        "summary": "A small high-pressure pump with a precise gauge for air suspension.",
+        "use": "Sets the air pressure in a suspension fork or rear shock, which controls how it feels for your weight.",
+        "tip": "A tire pump does not work here, because suspension needs much higher pressure in a very small volume. The brief hiss when you unscrew the pump head is air escaping from the pump hose, which is normal."
+      },
+      "it": {
+        "name": "Pompa per sospensioni",
+        "aliases": ["Pompa ad alta pressione", "Pompetta per ammortizzatori"],
+        "summary": "Una piccola pompa ad alta pressione con manometro preciso per le sospensioni ad aria.",
+        "use": "Regola la pressione dell'aria in forcella o ammortizzatore, che determina il comportamento in base al tuo peso.",
+        "tip": "Una pompa per gomme non va bene, perché le sospensioni richiedono una pressione molto più alta in un volume molto piccolo. Il breve soffio svitando la testa è aria che esce dal tubo della pompa: è normale."
+      },
+      "fr": {
+        "name": "Pompe à suspension",
+        "aliases": ["Pompe à amortisseur", "Pompe haute pression"],
+        "summary": "Une petite pompe haute pression à manomètre précis pour les suspensions pneumatiques.",
+        "use": "Règle la pression d'air d'une fourche suspendue ou d'un amortisseur arrière, ce qui détermine leur comportement selon votre poids.",
+        "tip": "Une pompe à pneu ne convient pas ici, car une suspension demande une pression bien plus élevée dans un très petit volume. Le bref souffle au dévissage vient de l'air du tuyau de la pompe : c'est normal."
+      },
+      "de": {
+        "name": "Dämpferpumpe",
+        "aliases": ["Federgabelpumpe", "Hochdruckpumpe"],
+        "summary": "Eine kleine Hochdruckpumpe mit genauem Manometer für Luftfederungen.",
+        "use": "Stellt den Luftdruck in Federgabel oder Dämpfer ein und bestimmt so, wie sich die Federung für dein Gewicht anfühlt.",
+        "tip": "Eine Reifenpumpe funktioniert hier nicht, denn die Federung braucht viel höheren Druck in einem sehr kleinen Volumen. Das kurze Zischen beim Abschrauben kommt von der Luft im Pumpenschlauch und ist normal."
+      },
+      "es": {
+        "name": "Bomba de suspensión",
+        "aliases": ["Bomba de amortiguador", "Bomba de alta presión"],
+        "summary": "Una pequeña bomba de alta presión con un manómetro preciso para la suspensión de aire.",
+        "use": "Ajusta la presión de aire de una horquilla de suspensión o un amortiguador trasero, que determina cómo responde según tu peso.",
+        "tip": "Una bomba de ruedas no sirve aquí, porque la suspensión necesita mucha más presión en un volumen muy pequeño. El breve siseo al desenroscar el cabezal es aire del latiguillo de la bomba, y es normal."
+      }
+    }
+  },
+  {
+    "id": "valve-core-tool",
+    "level": "useful",
+    "text": {
+      "en": {
+        "name": "Valve core tool",
+        "aliases": ["Valve core remover"],
+        "summary": "A tiny key that unscrews the core from inside a valve.",
+        "use": "Takes out a Presta valve's core, which lets you add sealant through the valve and gives more airflow when seating a tire.",
+        "tip": "Some pumps and caps include one. Tighten the core only gently, by hand, as it is small and easy to damage."
+      },
+      "it": {
+        "name": "Chiave per spillo valvola",
+        "aliases": ["Estrattore spillo valvola"],
+        "summary": "Una minuscola chiave che svita lo spillo dall'interno di una valvola.",
+        "use": "Toglie lo spillo di una valvola Presta, così puoi inserire il lattice dalla valvola e far passare più aria quando devi tallonare il copertone.",
+        "tip": "Alcune pompe e alcuni cappucci ne includono una. Stringi lo spillo solo delicatamente, a mano, perché è piccolo e si rovina facilmente."
+      },
+      "fr": {
+        "name": "Démonte-obus",
+        "aliases": ["Clé à obus", "Outil à obus de valve"],
+        "summary": "Une toute petite clé qui dévisse l'obus à l'intérieur d'une valve.",
+        "use": "Retire l'obus d'une valve Presta, ce qui permet d'ajouter du liquide préventif par la valve et donne plus de débit d'air pour mettre un pneu en place.",
+        "tip": "Certaines pompes et certains bouchons de valve en intègrent un. Resserrez l'obus doucement, à la main, car il est petit et s'abîme facilement."
+      },
+      "de": {
+        "name": "Ventileinsatzschlüssel",
+        "aliases": ["Ventilkernschlüssel", "Ventileinsatzdreher"],
+        "summary": "Ein winziger Schlüssel, der den Einsatz aus einem Ventil herausdreht.",
+        "use": "Entfernt den Einsatz eines Presta-Ventils. So kannst du Dichtmilch durch das Ventil einfüllen und hast beim Setzen eines Reifens mehr Luftdurchlass.",
+        "tip": "Bei manchen Pumpen und Ventilkappen ist einer dabei. Zieh den Einsatz nur leicht von Hand an, denn er ist klein und schnell beschädigt."
+      },
+      "es": {
+        "name": "Llave de obús",
+        "aliases": ["Extractor de obús", "Desmontaobuses", "Llave de válvula"],
+        "summary": "Una llave diminuta que desenrosca el obús del interior de una válvula.",
+        "use": "Saca el obús de una válvula Presta, lo que permite añadir líquido sellante por la válvula y deja pasar más aire al asentar una cubierta.",
+        "tip": "Algunas bombas y tapones llevan una incorporada. Aprieta el obús solo con suavidad, a mano, porque es pequeño y se daña con facilidad."
+      }
+    }
+  },
+  {
+    "id": "tire-plug-kit",
+    "level": "useful",
+    "text": {
+      "en": {
+        "name": "Tubeless plug kit",
+        "aliases": ["Tire plugs", "Tire worm kit", "Bacon strips"],
+        "summary": "A small tool and sticky plugs that seal a hole that sealant cannot close.",
+        "use": "Pushes a plug into a hole in a tubeless tire, usually without removing the wheel.",
+        "tip": "Carry it on rides along with a spare tube, for when a hole is too large to plug. Have a plugged tire checked, and replace it if the hole is large or on the sidewall."
+      },
+      "it": {
+        "name": "Kit riparazione tubeless",
+        "aliases": ["Stringhe per tubeless", "Vermicelli per tubeless"],
+        "summary": "Un piccolo attrezzo con stringhe appiccicose che chiudono un foro che il lattice non sigilla.",
+        "use": "Spinge una stringa in un foro del copertone tubeless, di solito senza togliere la ruota.",
+        "tip": "Portalo con te insieme a una camera di scorta, per quando il foro è troppo grande. Fai controllare un copertone riparato e sostituiscilo se il foro è grande o sul fianco."
+      },
+      "fr": {
+        "name": "Kit de mèches tubeless",
+        "aliases": ["Mèches tubeless", "Mèches de réparation", "Kit de réparation tubeless"],
+        "summary": "Un petit outil et des mèches collantes qui bouchent un trou que le liquide préventif ne peut pas fermer.",
+        "use": "Enfonce une mèche dans le trou d'un pneu tubeless, en général sans démonter la roue.",
+        "tip": "Emportez-le en sortie avec une chambre à air de secours, au cas où un trou serait trop grand pour une mèche. Faites contrôler un pneu réparé avec une mèche, et remplacez-le si le trou est grand ou sur le flanc."
+      },
+      "de": {
+        "name": "Tubeless-Reparaturset",
+        "aliases": ["Reifenwürmer", "Tubeless-Salami", "Reifensalami", "Bacon Strips"],
+        "summary": "Ein kleines Werkzeug und klebrige Pfropfen, die ein Loch schließen, das die Dichtmilch nicht dicht bekommt.",
+        "use": "Drückt einen Pfropfen in ein Loch im Tubeless-Reifen, meist ohne das Laufrad auszubauen.",
+        "tip": "Nimm es auf Touren zusammen mit einem Ersatzschlauch mit, falls ein Loch zu groß für einen Pfropfen ist. Lass einen geflickten Reifen prüfen und tausche ihn, wenn das Loch groß ist oder in der Seitenwand liegt."
+      },
+      "es": {
+        "name": "Kit de mechas tubeless",
+        "aliases": ["Mechas para cubiertas", "Kit de mechas", "Tiras de reparación", "Gusanos para cubiertas"],
+        "summary": "Una pequeña herramienta y mechas adhesivas que sellan un agujero que el líquido sellante no puede cerrar.",
+        "use": "Introduce una mecha en el agujero de una cubierta tubeless, normalmente sin quitar la rueda.",
+        "tip": "Llévalo en tus salidas junto con una cámara de repuesto, por si el agujero es demasiado grande para la mecha. Haz revisar una cubierta reparada con mecha, y cámbiala si el agujero es grande o está en el flanco."
+      }
+    }
+  },
+  {
+    "id": "bottom-bracket-tool",
+    "level": "specialist",
+    "text": {
+      "en": {
+        "name": "Bottom bracket tool",
+        "aliases": ["BB tool", "BB wrench", "External cup wrench"],
+        "summary": "A notched wrench or socket that fits a bottom bracket's cups.",
+        "use": "Removes and fits threaded bottom brackets. Press-fit types need a separate press and remover instead.",
+        "tip": "There are many different shapes, so first find out which bottom bracket you have and buy the tool to match."
+      },
+      "it": {
+        "name": "Chiave movimento centrale",
+        "aliases": ["Chiave calotte", "Estrattore movimento centrale"],
+        "summary": "Una chiave o bussola dentata che entra nelle calotte del movimento centrale.",
+        "use": "Smonta e monta i movimenti centrali filettati. Quelli press-fit richiedono invece una pressa e un estrattore a parte.",
+        "tip": "Esistono molte forme diverse, quindi identifica prima il tuo movimento centrale e compra la chiave adatta."
+      },
+      "fr": {
+        "name": "Clé de boîtier de pédalier",
+        "aliases": ["Clé de boîtier", "Outil de boîtier", "Clé à cuvettes"],
+        "summary": "Une clé ou une douille à encoches qui s'adapte aux cuvettes d'un boîtier de pédalier.",
+        "use": "Démonte et monte les boîtiers de pédalier filetés. Les modèles press-fit demandent plutôt une presse et un extracteur spécifiques.",
+        "tip": "Il existe de nombreuses formes : identifiez d'abord votre boîtier de pédalier, puis achetez l'outil correspondant."
+      },
+      "de": {
+        "name": "Tretlagerschlüssel",
+        "aliases": ["Innenlagerschlüssel", "Tretlagerwerkzeug", "Lagerschalenschlüssel"],
+        "summary": "Ein Schlüssel oder eine Nuss mit Kerben, die auf die Lagerschalen eines Tretlagers passen.",
+        "use": "Zum Aus- und Einbau von Gewinde-Tretlagern. Press-Fit-Tretlager brauchen stattdessen eine eigene Presse und ein Auspresswerkzeug.",
+        "tip": "Es gibt viele verschiedene Formen. Finde also zuerst heraus, welches Tretlager du hast, und kaufe das passende Werkzeug dazu."
+      },
+      "es": {
+        "name": "Llave de eje de pedalier",
+        "aliases": ["Llave de pedalier", "Herramienta BB", "Llave de cazoletas externas"],
+        "summary": "Una llave con muescas o un casquillo que encaja en las cazoletas del eje de pedalier.",
+        "use": "Quita y pone los ejes de pedalier roscados. Los de tipo press-fit necesitan en su lugar una prensa y un extractor aparte.",
+        "tip": "Hay muchas formas distintas, así que averigua primero qué eje de pedalier tienes y compra la herramienta que le corresponda."
+      }
+    }
+  },
+  {
+    "id": "tubeless-inflator",
+    "level": "specialist",
+    "text": {
+      "en": {
+        "name": "Tubeless inflator",
+        "aliases": ["Booster pump", "Air charger", "Tubeless pump"],
+        "summary": "A pump or tank that delivers a sudden blast of air.",
+        "use": "Seats a tubeless tire onto the rim, which often needs more air at once than an ordinary pump can deliver.",
+        "tip": "Many tires can be seated with a floor pump, so try that first. A shop's compressor also works. Never go above the maximum pressure on your rim or tire."
+      },
+      "it": {
+        "name": "Pompa per tubeless",
+        "aliases": ["Booster", "Serbatoio d'aria", "Pompa a serbatoio"],
+        "summary": "Una pompa o un serbatoio che rilascia un getto d'aria improvviso.",
+        "use": "Fa tallonare un copertone tubeless sul cerchio, cosa che spesso richiede più aria tutta insieme di quanta ne dia una pompa normale.",
+        "tip": "Molti copertoni si tallonano con una pompa da officina, quindi prova prima così. Va bene anche il compressore di un negozio. Non superare mai la pressione massima di cerchio o copertone."
+      },
+      "fr": {
+        "name": "Gonfleur tubeless",
+        "aliases": ["Pompe tubeless", "Pompe à réservoir", "Booster tubeless"],
+        "summary": "Une pompe ou un réservoir qui libère une grande quantité d'air d'un coup.",
+        "use": "Met en place un pneu tubeless sur la jante, ce qui demande souvent plus d'air d'un coup qu'une pompe ordinaire ne peut en fournir.",
+        "tip": "Beaucoup de pneus se mettent en place avec une pompe à pied : essayez d'abord ainsi. Le compresseur d'un vélociste fonctionne aussi. Ne dépassez jamais la pression maximale de votre jante ou de votre pneu."
+      },
+      "de": {
+        "name": "Tubeless-Booster",
+        "aliases": ["Booster-Pumpe", "Druckkammerpumpe", "Tubeless-Pumpe"],
+        "summary": "Eine Pumpe oder ein Tank, der einen plötzlichen Luftstoß abgibt.",
+        "use": "Setzt einen Tubeless-Reifen auf die Felge. Dafür ist oft mehr Luft auf einmal nötig, als eine normale Pumpe liefern kann.",
+        "tip": "Viele Reifen lassen sich mit einer Standpumpe setzen, probier das also zuerst. Auch der Kompressor einer Werkstatt funktioniert. Überschreite nie den Maximaldruck von Felge oder Reifen."
+      },
+      "es": {
+        "name": "Inflador tubeless",
+        "aliases": ["Bomba con depósito", "Bomba tubeless", "Depósito de aire", "Booster"],
+        "summary": "Una bomba o depósito que suelta un golpe repentino de aire.",
+        "use": "Asienta una cubierta tubeless en la llanta, algo que a menudo requiere más aire de golpe del que da una bomba normal.",
+        "tip": "Muchas cubiertas se pueden asentar con una bomba de pie, así que prueba eso primero. El compresor de una tienda también sirve. No superes nunca la presión máxima de la llanta o de la cubierta."
+      }
+    }
+  },
+  {
+    "id": "crank-puller",
+    "level": "specialist",
+    "text": {
+      "en": {
+        "name": "Crank puller",
+        "aliases": ["Crank extractor", "Crank arm remover"],
+        "summary": "A threaded tool that pushes a crank arm off its axle.",
+        "use": "Removes crank arms on square-taper and some older splined cranks, which stay stuck after the bolt is out.",
+        "tip": "Most modern road and mountain cranks only need a hex key and a small cap tool, so check yours first. Splined hollow-spindle cranks (Octalink, ISIS) need a wider puller tip than square-taper cranks. Screw the tool fully into the crank so the threads do not strip."
+      },
+      "it": {
+        "name": "Estrattore pedivelle",
+        "aliases": ["Estrattore guarnitura"],
+        "summary": "Un attrezzo filettato che spinge la pedivella fuori dal suo asse.",
+        "use": "Smonta le pedivelle con attacco quadro e alcune più vecchie scanalate, che restano bloccate anche senza vite.",
+        "tip": "La maggior parte delle guarniture moderne da strada e mountain bike richiede solo una brugola e un piccolo attrezzo per il tappo, quindi controlla prima la tua. Gli assi cavi scanalati (Octalink, ISIS) richiedono una punta più larga dell'estrattore. Avvita bene l'estrattore nella pedivella per non rovinare il filetto."
+      },
+      "fr": {
+        "name": "Extracteur de manivelle",
+        "aliases": ["Arrache-manivelle", "Extracteur de pédalier"],
+        "summary": "Un outil fileté qui pousse une manivelle hors de son axe.",
+        "use": "Retire les manivelles à carré et certaines anciennes manivelles à cannelures, qui restent bloquées une fois la vis retirée.",
+        "tip": "La plupart des pédaliers de route et de VTT modernes ne demandent qu'une clé Allen et un petit outil pour le capuchon : vérifiez d'abord le vôtre. Les axes creux cannelés (Octalink, ISIS) nécessitent un embout plus large. Vissez l'outil à fond dans la manivelle pour ne pas abîmer les filets."
+      },
+      "de": {
+        "name": "Kurbelabzieher",
+        "aliases": ["Kurbelarmabzieher", "Kurbelauszieher"],
+        "summary": "Ein Gewindewerkzeug, das einen Kurbelarm von seiner Achse drückt.",
+        "use": "Löst Kurbelarme an Vierkant- und einigen älteren Keilwellenkurbeln, die auch nach dem Ausdrehen der Schraube festsitzen.",
+        "tip": "Die meisten modernen Rennrad- und Mountainbike-Kurbeln brauchen nur einen Inbusschlüssel und ein kleines Werkzeug für die Kappe, prüfe das also zuerst. Hohlachsen mit Vielzahn (Octalink, ISIS) brauchen eine breitere Abzieherspitze. Dreh das Werkzeug ganz in die Kurbel ein, damit das Gewinde nicht ausreißt."
+      },
+      "es": {
+        "name": "Extractor de bielas",
+        "aliases": ["Sacabielas", "Extractor de biela"],
+        "summary": "Una herramienta roscada que empuja la biela para sacarla de su eje.",
+        "use": "Quita las bielas de eje cuadrado y algunas estriadas antiguas, que siguen encajadas aunque se saque el tornillo.",
+        "tip": "La mayoría de las bielas modernas de carretera y montaña solo necesitan una llave Allen y una pequeña herramienta para la tapa, así que mira primero las tuyas. Los ejes huecos estriados (Octalink, ISIS) necesitan una punta más ancha en el extractor. Enrosca la herramienta del todo en la biela para que no se pase la rosca."
+      }
+    }
+  },
+  {
+    "id": "bleed-kit",
+    "level": "specialist",
+    "text": {
+      "en": {
+        "name": "Brake bleed kit",
+        "aliases": ["Hydraulic bleed kit", "Brake syringe kit"],
+        "summary": "Syringes, hoses and adapters that replace hydraulic brake fluid and remove air.",
+        "use": "Restores a firm lever on hydraulic brakes that feel spongy or after replacing a hose.",
+        "tip": "Kits and fluids are brand-specific. Never mix mineral oil and DOT fluid, since seals can fail. If you are not confident, have a mechanic do it, because this directly affects your brakes."
+      },
+      "it": {
+        "name": "Kit spurgo freni",
+        "aliases": ["Kit spurgo idraulico", "Siringhe per spurgo"],
+        "summary": "Siringhe, tubi e adattatori per sostituire il fluido dei freni idraulici e togliere l'aria.",
+        "use": "Ridà una leva solida ai freni idraulici spugnosi o dopo la sostituzione di un tubo.",
+        "tip": "Kit e fluidi dipendono dalla marca. Non mescolare mai olio minerale e fluido DOT, perché le guarnizioni possono cedere. Se non ti senti sicuro, affidati a un meccanico: è un lavoro che riguarda direttamente i freni."
+      },
+      "fr": {
+        "name": "Kit de purge de freins",
+        "aliases": ["Kit de purge hydraulique", "Kit de purge", "Seringues de purge"],
+        "summary": "Seringues, tuyaux et adaptateurs qui remplacent le liquide de frein hydraulique et éliminent l'air.",
+        "use": "Redonne un levier ferme sur les freins hydrauliques spongieux ou après le remplacement d'une durite.",
+        "tip": "Les kits et les liquides sont propres à chaque marque. Ne mélangez jamais huile minérale et liquide DOT, car les joints peuvent lâcher. Si vous n'êtes pas sûr de vous, confiez le travail à un mécanicien, car cela touche directement à vos freins."
+      },
+      "de": {
+        "name": "Entlüftungsset",
+        "aliases": ["Bremsen-Entlüftungsset", "Hydraulik-Entlüftungsset", "Bremsenspritzen-Set"],
+        "summary": "Spritzen, Schläuche und Adapter, mit denen du Bremsflüssigkeit in hydraulischen Bremsen wechselst und Luft entfernst.",
+        "use": "Sorgt wieder für einen festen Druckpunkt, wenn sich hydraulische Bremsen schwammig anfühlen oder nachdem du eine Leitung getauscht hast.",
+        "tip": "Sets und Flüssigkeiten sind markenspezifisch. Mische nie Mineralöl und DOT-Flüssigkeit, sonst können Dichtungen versagen. Wenn du dir nicht sicher bist, lass das einen Mechaniker machen, denn es betrifft direkt deine Bremsen."
+      },
+      "es": {
+        "name": "Kit de purgado de frenos",
+        "aliases": ["Kit de purga hidráulico", "Kit de jeringas para frenos"],
+        "summary": "Jeringas, tubos y adaptadores para cambiar el líquido de los frenos hidráulicos y sacar el aire.",
+        "use": "Devuelve la firmeza a la maneta en frenos hidráulicos esponjosos o después de cambiar un latiguillo.",
+        "tip": "Los kits y los líquidos son específicos de cada marca. No mezcles nunca aceite mineral y líquido DOT, ya que las juntas pueden fallar. Si no lo tienes claro, deja que lo haga un mecánico, porque afecta directamente a tus frenos."
+      }
+    }
+  },
+  {
+    "id": "hanger-gauge",
+    "level": "specialist",
+    "text": {
+      "en": {
+        "name": "Hanger alignment gauge",
+        "aliases": ["Derailleur hanger alignment tool", "DAG"],
+        "summary": "A long arm that screws into the hanger and checks that it is straight.",
+        "use": "Measures a bent derailleur hanger against the wheel's rim and gently bends it back.",
+        "tip": "It is an expensive tool for occasional use, and many shops do this job quickly. If the hanger is badly bent or cracked, replace it."
+      },
+      "it": {
+        "name": "Allineatore forcellino",
+        "aliases": ["Calibro forcellino", "Raddrizza forcellino"],
+        "summary": "Un lungo braccio che si avvita al forcellino e controlla che sia diritto.",
+        "use": "Misura un forcellino piegato rispetto al cerchio della ruota e lo riporta delicatamente in linea.",
+        "tip": "È un attrezzo costoso per un uso occasionale e molti negozi fanno questo lavoro in poco tempo. Se il forcellino è molto piegato o crepato, sostituiscilo."
+      },
+      "fr": {
+        "name": "Redresse-patte de dérailleur",
+        "aliases": ["Redresse-patte", "Outil d'alignement de patte", "Jauge d'alignement de patte"],
+        "summary": "Un long bras qui se visse dans la patte et vérifie qu'elle est droite.",
+        "use": "Mesure une patte de dérailleur tordue par rapport à la jante de la roue et la redresse doucement.",
+        "tip": "C'est un outil cher pour un usage occasionnel, et beaucoup de vélocistes font ce travail rapidement. Si la patte est très tordue ou fissurée, remplacez-la."
+      },
+      "de": {
+        "name": "Schaltaugenlehre",
+        "aliases": ["Schaltaugen-Richtwerkzeug", "Schaltaugen-Richtlehre", "DAG"],
+        "summary": "Ein langer Arm, der ins Schaltauge geschraubt wird und prüft, ob es gerade ist.",
+        "use": "Misst ein verbogenes Schaltauge gegen die Felge aus und biegt es behutsam zurück.",
+        "tip": "Ein teures Werkzeug für seltene Einsätze, und viele Werkstätten erledigen das schnell. Ist das Schaltauge stark verbogen oder gerissen, tausche es."
+      },
+      "es": {
+        "name": "Alineador de patilla",
+        "aliases": ["Herramienta de alineación de patilla de cambio", "Galga de patilla", "DAG"],
+        "summary": "Un brazo largo que se enrosca en la patilla y comprueba que esté recta.",
+        "use": "Mide una patilla de cambio doblada tomando como referencia la llanta y la vuelve a enderezar con suavidad.",
+        "tip": "Es una herramienta cara para un uso ocasional, y muchas tiendas hacen este trabajo rápido. Si la patilla está muy doblada o agrietada, cámbiala."
+      }
+    }
+  },
+  {
+    "id": "headset-press",
+    "level": "specialist",
+    "text": {
+      "en": {
+        "name": "Headset press",
+        "aliases": ["Headset cup press", "Bearing press"],
+        "summary": "A threaded rod with stepped guides that presses headset cups into a frame.",
+        "use": "Pushes press-in headset cups into the head tube squarely and evenly.",
+        "tip": "You can often replace sealed bearings without a press, since many modern headsets drop into place. Shops can fit press-in cups if your frame needs them."
+      },
+      "it": {
+        "name": "Pressa serie sterzo",
+        "aliases": ["Pressa per calotte", "Pressa per cuscinetti"],
+        "summary": "Un'asta filettata con guide a gradini che pressa le calotte dello sterzo nel telaio.",
+        "use": "Spinge le calotte a pressione nel tubo sterzo in modo diritto e uniforme.",
+        "tip": "Spesso i cuscinetti sigillati si sostituiscono senza pressa, perché molte serie sterzo moderne si appoggiano nella sede. Se il telaio richiede calotte a pressione, può montarle un negozio."
+      },
+      "fr": {
+        "name": "Presse à jeu de direction",
+        "aliases": ["Presse à cuvettes", "Presse à roulements"],
+        "summary": "Une tige filetée avec des guides étagés qui enfonce les cuvettes de jeu de direction dans un cadre.",
+        "use": "Enfonce bien droit et de façon régulière les cuvettes à emmanchement dans la douille de direction.",
+        "tip": "On peut souvent remplacer des roulements étanches sans presse, car beaucoup de jeux de direction modernes se posent simplement en place. Un vélociste peut monter les cuvettes à emmanchement si votre cadre en a besoin."
+      },
+      "de": {
+        "name": "Steuersatz-Einpresswerkzeug",
+        "aliases": ["Steuersatzpresse", "Lagerschalen-Einpresswerkzeug", "Lagerpresse"],
+        "summary": "Eine Gewindestange mit abgestuften Führungen, die Steuersatzschalen in einen Rahmen presst.",
+        "use": "Drückt Einpress-Steuersatzschalen gerade und gleichmäßig ins Steuerrohr.",
+        "tip": "Gekapselte Lager kannst du oft ohne Presse tauschen, denn viele moderne Steuersätze werden einfach eingelegt. Einpressschalen setzt dir die Werkstatt ein, wenn dein Rahmen sie braucht."
+      },
+      "es": {
+        "name": "Prensa de juego de dirección",
+        "aliases": ["Prensa de cazoletas", "Prensa de rodamientos"],
+        "summary": "Una varilla roscada con guías escalonadas que mete a presión las cazoletas de dirección en el cuadro.",
+        "use": "Empuja las cazoletas a presión dentro del tubo de dirección, rectas y de forma uniforme.",
+        "tip": "A menudo puedes cambiar los rodamientos sellados sin prensa, ya que muchos juegos de dirección modernos encajan sin más. Las tiendas pueden montar las cazoletas a presión si tu cuadro las necesita."
+      }
+    }
+  },
+  {
+    "id": "truing-stand",
+    "level": "specialist",
+    "text": {
+      "en": {
+        "name": "Truing stand",
+        "aliases": ["Wheel truing stand", "Wheel jig"],
+        "summary": "A stand that spins a wheel beside an adjustable pointer, making wobbles easy to see.",
+        "use": "Helps you straighten a wheel accurately with a spoke wrench.",
+        "tip": "You can true a wheel roughly in the frame, using a brake pad or a zip tie as a pointer. A stand is worthwhile if you do this often."
+      },
+      "it": {
+        "name": "Centraruote",
+        "aliases": ["Dima centraruote", "Centratore per ruote"],
+        "summary": "Un supporto che fa girare la ruota accanto a un indice regolabile, rendendo ben visibili gli sbandamenti.",
+        "use": "Ti aiuta a centrare la ruota con precisione usando il tiraraggi.",
+        "tip": "Puoi centrare una ruota in modo approssimativo anche nel telaio, usando un pattino del freno o una fascetta come indice. Un centraruote conviene se lo fai spesso."
+      },
+      "fr": {
+        "name": "Dévoile-roue",
+        "aliases": ["Banc de dévoilage", "Dévoileuse"],
+        "summary": "Un support où faire tourner une roue à côté d'un repère réglable, pour bien voir les voiles.",
+        "use": "Vous aide à redresser une roue avec précision à l'aide d'une clé à rayons.",
+        "tip": "Vous pouvez dévoiler approximativement une roue dans le cadre, en utilisant un patin de frein ou un collier de serrage comme repère. Un dévoile-roue vaut le coup si vous le faites souvent."
+      },
+      "de": {
+        "name": "Zentrierständer",
+        "aliases": ["Laufradzentrierständer", "Zentrierlehre"],
+        "summary": "Ein Ständer, in dem sich ein Laufrad neben einem verstellbaren Taster dreht, sodass Schläge leicht zu sehen sind.",
+        "use": "Hilft dir, ein Laufrad mit dem Speichenschlüssel genau zu zentrieren.",
+        "tip": "Grob kannst du ein Laufrad auch im Rahmen zentrieren, mit einem Bremsschuh oder Kabelbinder als Taster. Ein Ständer lohnt sich, wenn du das oft machst."
+      },
+      "es": {
+        "name": "Centrador de ruedas",
+        "aliases": ["Centrador", "Soporte de centrado", "Banco de centrado"],
+        "summary": "Un soporte que hace girar la rueda junto a un indicador ajustable, para ver fácilmente los bamboleos.",
+        "use": "Te ayuda a centrar una rueda con precisión con una llave de radios.",
+        "tip": "Puedes centrar una rueda de forma aproximada en el cuadro, usando una zapata de freno o una brida como indicador. Un centrador merece la pena si lo haces a menudo."
+      }
+    }
+  },
+  {
+    "id": "cone-wrench",
+    "level": "specialist",
+    "text": {
+      "en": {
+        "name": "Cone wrenches",
+        "aliases": ["Hub wrenches", "Thin hub spanners"],
+        "summary": "Very thin wrenches that fit the narrow flats on hub cones.",
+        "use": "Adjust and service cup-and-cone hubs, which have loose ball bearings.",
+        "tip": "Hubs with cartridge bearings often need different tools, or just hex keys. Check your hub's service guide first, as the sizes vary (often 13 to 17 mm)."
+      },
+      "it": {
+        "name": "Chiavi per coni",
+        "aliases": ["Chiavi sottili per mozzi", "Chiavi per mozzi"],
+        "summary": "Chiavi molto sottili che entrano nei lati stretti dei coni del mozzo.",
+        "use": "Regolano e revisionano i mozzi a coni e sfere, con cuscinetti a sfere libere.",
+        "tip": "I mozzi con cuscinetti a cartuccia richiedono spesso altri attrezzi o solo brugole. Controlla prima la guida del tuo mozzo, perché le misure variano (spesso da 13 a 17 mm)."
+      },
+      "fr": {
+        "name": "Clés à cônes",
+        "aliases": ["Clés de moyeu", "Clés plates fines"],
+        "summary": "Des clés très fines qui s'adaptent aux méplats étroits des cônes de moyeu.",
+        "use": "Règlent et entretiennent les moyeux à cônes et cuvettes, qui ont des billes libres.",
+        "tip": "Les moyeux à roulements à cartouche demandent souvent d'autres outils, ou simplement des clés Allen. Consultez d'abord le guide d'entretien de votre moyeu, car les tailles varient (souvent de 13 à 17 mm)."
+      },
+      "de": {
+        "name": "Konusschlüssel",
+        "aliases": ["Nabenschlüssel", "Dünne Maulschlüssel für Naben"],
+        "summary": "Sehr dünne Schlüssel, die auf die schmalen Schlüsselflächen von Nabenkonen passen.",
+        "use": "Zum Einstellen und Warten von Konuslager-Naben mit losen Kugeln.",
+        "tip": "Naben mit Industrielagern brauchen oft anderes Werkzeug oder nur Inbusschlüssel. Schau zuerst in die Serviceanleitung deiner Nabe, denn die Größen sind verschieden (oft 13 bis 17 mm)."
+      },
+      "es": {
+        "name": "Llaves de conos",
+        "aliases": ["Llaves de buje", "Llaves planas para bujes"],
+        "summary": "Llaves muy finas que encajan en las estrechas caras planas de los conos del buje.",
+        "use": "Ajustan y permiten revisar los bujes de conos y cazoletas, que llevan bolas sueltas.",
+        "tip": "Los bujes con rodamientos de cartucho suelen necesitar otras herramientas, o solo llaves Allen. Consulta primero la guía de mantenimiento de tu buje, porque las medidas varían (a menudo de 13 a 17 mm)."
+      }
+    }
+  },
+  {
+    "id": "isopropyl-alcohol",
+    "level": "supply",
+    "general": true,
+    "text": {
+      "en": {
+        "name": "Isopropyl alcohol",
+        "aliases": ["Rubbing alcohol", "IPA"],
+        "summary": "A cleaner that removes grease and sticky residue, then dries without leaving a film.",
+        "use": "Takes off old bar tape glue and cleans brake rotors, rims and frame surfaces of grease. (Oil-contaminated brake pads should be replaced.) Also useful for sliding on new grips.",
+        "tip": "Use it on a clean rag, with good ventilation and away from flames. It can dull some paints, so try a hidden spot first."
+      },
+      "it": {
+        "name": "Alcol isopropilico",
+        "aliases": ["Alcol isopropilico puro", "IPA"],
+        "summary": "Un pulitore che toglie grasso e residui appiccicosi, poi asciuga senza lasciare pellicole.",
+        "use": "Toglie i residui di colla del nastro e pulisce dal grasso dischi freno, cerchi e telaio. (Le pastiglie contaminate da olio vanno sostituite.) Utile anche per infilare le manopole nuove.",
+        "tip": "Usalo su uno straccio pulito, arieggiando e lontano da fiamme. Può opacizzare alcune vernici, quindi prova prima in un punto nascosto."
+      },
+      "fr": {
+        "name": "Alcool isopropylique",
+        "aliases": ["Isopropanol", "IPA"],
+        "summary": "Un nettoyant qui retire la graisse et les résidus collants, puis sèche sans laisser de film.",
+        "use": "Enlève la vieille colle de ruban de cintre et dégraisse les disques, les jantes et le cadre. (Les plaquettes contaminées par l'huile doivent être remplacées.) Pratique aussi pour enfiler des poignées neuves.",
+        "tip": "Utilisez-le sur un chiffon propre, dans un endroit bien aéré et loin des flammes. Il peut ternir certaines peintures : faites d'abord un essai sur une partie cachée."
+      },
+      "de": {
+        "name": "Isopropanol",
+        "aliases": ["Isopropylalkohol", "IPA", "Reinigungsalkohol"],
+        "summary": "Ein Reiniger, der Fett und klebrige Rückstände entfernt und trocknet, ohne einen Film zu hinterlassen.",
+        "use": "Entfernt alten Lenkerband-Kleber und befreit Bremsscheiben, Felgen und Rahmen von Fett. (Ölverschmutzte Bremsbeläge müssen getauscht werden.) Auch nützlich, um neue Griffe aufzuschieben.",
+        "tip": "Verwende es auf einem sauberen Lappen, bei guter Belüftung und fern von Flammen. Es kann manche Lacke matt machen, teste es also zuerst an einer verdeckten Stelle."
+      },
+      "es": {
+        "name": "Alcohol isopropílico",
+        "aliases": ["Isopropanol", "Alcohol de limpieza", "IPA"],
+        "summary": "Un limpiador que elimina la grasa y los restos pegajosos y se seca sin dejar película.",
+        "use": "Quita la cola de la cinta de manillar vieja y limpia la grasa de discos de freno, llantas y cuadro. (Las pastillas contaminadas con aceite deben cambiarse.) También sirve para deslizar puños nuevos.",
+        "tip": "Úsalo con un trapo limpio, con buena ventilación y lejos de llamas. Puede apagar algunas pinturas, así que pruébalo antes en una zona oculta."
+      }
+    }
+  },
+  {
+    "id": "clean-rags",
+    "level": "supply",
+    "general": true,
+    "text": {
+      "en": {
+        "name": "Clean rags",
+        "aliases": ["Shop towels", "Lint-free cloth"],
+        "summary": "Old cotton cloths or shop towels for wiping parts.",
+        "use": "Wipe away dirt, old grease and spills. Nearly every job goes better with a couple of these at hand.",
+        "tip": "Keep one rag just for brakes, so that it never picks up oil or lube."
+      },
+      "it": {
+        "name": "Stracci puliti",
+        "aliases": ["Panni che non lasciano pelucchi", "Carta da officina"],
+        "summary": "Vecchi panni di cotone o carta da officina per pulire i componenti.",
+        "use": "Tolgono sporco, vecchio grasso e sversamenti. Quasi tutti i lavori vanno meglio con un paio a portata di mano.",
+        "tip": "Tieni uno straccio solo per i freni, così non prende mai olio o lubrificante."
+      },
+      "fr": {
+        "name": "Chiffons propres",
+        "aliases": ["Papier d'atelier", "Chiffon non pelucheux"],
+        "summary": "De vieux chiffons en coton ou du papier d'atelier pour essuyer les pièces.",
+        "use": "Essuient la saleté, la vieille graisse et les éclaboussures. Presque toutes les opérations se passent mieux avec quelques chiffons à portée de main.",
+        "tip": "Gardez un chiffon réservé aux freins, pour qu'il ne touche jamais d'huile ni de lubrifiant."
+      },
+      "de": {
+        "name": "Saubere Lappen",
+        "aliases": ["Putzlappen", "Werkstatttücher", "Fusselfreies Tuch"],
+        "summary": "Alte Baumwolltücher oder Werkstatttücher zum Abwischen von Teilen.",
+        "use": "Zum Abwischen von Schmutz, altem Fett und Verschüttetem. Fast jede Arbeit geht besser, wenn du ein paar davon griffbereit hast.",
+        "tip": "Halte einen Lappen nur für die Bremsen bereit, damit er nie mit Öl oder Schmiermittel in Kontakt kommt."
+      },
+      "es": {
+        "name": "Trapos limpios",
+        "aliases": ["Paños de taller", "Paño sin pelusa"],
+        "summary": "Trapos viejos de algodón o paños de taller para limpiar piezas.",
+        "use": "Limpian suciedad, grasa vieja y salpicaduras. Casi cualquier trabajo va mejor con un par de ellos a mano.",
+        "tip": "Reserva un trapo solo para los frenos, para que nunca coja aceite ni lubricante."
+      }
+    }
+  },
+  {
+    "id": "disposable-gloves",
+    "level": "supply",
+    "general": true,
+    "text": {
+      "en": {
+        "name": "Disposable gloves",
+        "aliases": ["Nitrile gloves", "Mechanic gloves"],
+        "summary": "Thin nitrile gloves that keep grease off your hands and skin oil off the parts.",
+        "use": "Keep your hands clean when working on the chain, and protect brake parts from the oil on your skin.",
+        "tip": "Wear them for brake bleeding in particular, since brake fluid can irritate skin."
+      },
+      "it": {
+        "name": "Guanti monouso",
+        "aliases": ["Guanti in nitrile"],
+        "summary": "Sottili guanti in nitrile che tengono il grasso lontano dalle mani e il sebo dai componenti.",
+        "use": "Ti tengono pulite le mani quando lavori sulla catena e proteggono i freni dal sebo della pelle.",
+        "tip": "Indossali soprattutto per lo spurgo, perché il fluido dei freni può irritare la pelle."
+      },
+      "fr": {
+        "name": "Gants jetables",
+        "aliases": ["Gants en nitrile", "Gants de mécanicien"],
+        "summary": "De fins gants en nitrile qui protègent vos mains de la graisse et les pièces du gras de la peau.",
+        "use": "Gardent vos mains propres quand vous travaillez sur la chaîne et protègent les pièces de frein du gras de votre peau.",
+        "tip": "Portez-les surtout pour purger les freins, car le liquide de frein peut irriter la peau."
+      },
+      "de": {
+        "name": "Einweghandschuhe",
+        "aliases": ["Nitrilhandschuhe", "Werkstatthandschuhe"],
+        "summary": "Dünne Nitrilhandschuhe, die Fett von deinen Händen und Hautfett von den Teilen fernhalten.",
+        "use": "Halten deine Hände bei der Arbeit an der Kette sauber und schützen Bremsteile vor dem Fett deiner Haut.",
+        "tip": "Trag sie vor allem beim Entlüften der Bremsen, denn Bremsflüssigkeit kann die Haut reizen."
+      },
+      "es": {
+        "name": "Guantes desechables",
+        "aliases": ["Guantes de nitrilo", "Guantes de mecánico"],
+        "summary": "Guantes finos de nitrilo que mantienen la grasa lejos de tus manos y la grasa de tu piel lejos de las piezas.",
+        "use": "Mantienen limpias las manos al trabajar en la cadena y protegen las piezas del freno de la grasa de tu piel.",
+        "tip": "Úsalos sobre todo para purgar frenos, ya que el líquido de frenos puede irritar la piel."
+      }
+    }
+  },
+  {
+    "id": "grease",
+    "level": "supply",
+    "general": true,
+    "text": {
+      "en": {
+        "name": "Grease",
+        "aliases": ["Bike grease", "Assembly grease"],
+        "summary": "A thick lubricant that protects threads and moving parts from seizing.",
+        "use": "Goes on pedal threads, bottom bracket threads and seatposts that are not carbon, and stops them from seizing in place.",
+        "tip": "A thin layer is enough. Do not use it on carbon parts, and keep it away from brake parts entirely."
+      },
+      "it": {
+        "name": "Grasso",
+        "aliases": ["Grasso per bici", "Grasso di montaggio"],
+        "summary": "Un lubrificante denso che evita che filetti e parti in movimento si blocchino.",
+        "use": "Va sui filetti di pedali e movimento centrale e sui reggisella non in carbonio, e impedisce che si blocchino.",
+        "tip": "Basta uno strato sottile. Non usarlo su parti in carbonio e tienilo sempre lontano dai freni."
+      },
+      "fr": {
+        "name": "Graisse",
+        "aliases": ["Graisse vélo", "Graisse de montage"],
+        "summary": "Un lubrifiant épais qui empêche les filetages et les pièces mobiles de gripper.",
+        "use": "S'applique sur les filetages de pédales et de boîtier de pédalier et sur les tiges de selle qui ne sont pas en carbone, et évite qu'ils ne grippent.",
+        "tip": "Une fine couche suffit. Ne l'utilisez pas sur les pièces en carbone et gardez-la totalement à l'écart des pièces de frein."
+      },
+      "de": {
+        "name": "Fett",
+        "aliases": ["Fahrradfett", "Montagefett"],
+        "summary": "Ein dickes Schmiermittel, das Gewinde und bewegliche Teile vor dem Festsitzen schützt.",
+        "use": "Kommt auf Pedalgewinde, Tretlagergewinde und Sattelstützen, die nicht aus Carbon sind, und verhindert, dass sie sich festfressen.",
+        "tip": "Eine dünne Schicht reicht. Verwende es nicht an Carbonteilen und halte es ganz von Bremsteilen fern."
+      },
+      "es": {
+        "name": "Grasa",
+        "aliases": ["Grasa para bicis", "Grasa de montaje"],
+        "summary": "Un lubricante espeso que evita que las roscas y las piezas móviles se agarroten.",
+        "use": "Se aplica en las roscas de los pedales y del eje de pedalier y en las tijas que no son de carbono, y evita que se agarroten.",
+        "tip": "Basta con una capa fina. No la uses en piezas de carbono y mantenla totalmente alejada de las piezas del freno."
+      }
+    }
+  },
+  {
+    "id": "chain-lube",
+    "level": "supply",
+    "general": true,
+    "text": {
+      "en": {
+        "name": "Chain lube",
+        "aliases": ["Chain oil", "Wet lube", "Dry lube"],
+        "summary": "A light lubricant made specifically for bike chains.",
+        "use": "Keeps the chain quiet and efficient, and slows wear. Use it regularly, and after riding in the rain.",
+        "tip": "Put one drop on each roller and wipe off the excess. Choose a wet lube for rain and a dry lube for dusty conditions. Do not use household spray oil."
+      },
+      "it": {
+        "name": "Lubrificante per catena",
+        "aliases": ["Olio per catena", "Lubrificante secco o umido"],
+        "summary": "Un lubrificante leggero pensato apposta per le catene delle bici.",
+        "use": "Tiene la catena silenziosa ed efficiente e ne riduce l'usura. Usalo spesso e dopo aver pedalato sotto la pioggia.",
+        "tip": "Metti una goccia su ogni rullino e togli l'eccesso. Scegli un lubrificante umido per la pioggia e uno secco per la polvere. Non usare spray domestici."
+      },
+      "fr": {
+        "name": "Lubrifiant pour chaîne",
+        "aliases": ["Huile de chaîne", "Lubrifiant conditions humides", "Lubrifiant conditions sèches"],
+        "summary": "Un lubrifiant léger conçu spécialement pour les chaînes de vélo.",
+        "use": "Garde la chaîne silencieuse et efficace, et ralentit son usure. Utilisez-le régulièrement et après avoir roulé sous la pluie.",
+        "tip": "Mettez une goutte sur chaque rouleau et essuyez l'excédent. Choisissez un lubrifiant pour conditions humides sous la pluie et pour conditions sèches dans la poussière. N'utilisez pas d'huile ménagère en spray."
+      },
+      "de": {
+        "name": "Kettenöl",
+        "aliases": ["Kettenschmiermittel", "Wet Lube (für Nässe)", "Dry Lube (für Trockenheit)"],
+        "summary": "Ein leichtes Schmiermittel speziell für Fahrradketten.",
+        "use": "Hält die Kette leise und leichtgängig und bremst den Verschleiß. Verwende es regelmäßig und nach Regenfahrten.",
+        "tip": "Gib einen Tropfen auf jede Rolle und wisch den Überschuss ab. Nimm bei Regen ein Nassschmiermittel (Wet Lube) und bei Staub ein Trockenschmiermittel (Dry Lube). Verwende kein Haushaltssprühöl."
+      },
+      "es": {
+        "name": "Lubricante de cadena",
+        "aliases": ["Aceite de cadena", "Lubricante para húmedo", "Lubricante para seco"],
+        "summary": "Un lubricante ligero hecho específicamente para cadenas de bici.",
+        "use": "Mantiene la cadena silenciosa y eficiente y frena el desgaste. Úsalo con regularidad y después de salir con lluvia.",
+        "tip": "Pon una gota en cada rodillo y limpia el exceso. Elige un lubricante para húmedo si llueve y uno para seco si hay polvo. No uses aceite doméstico en spray."
+      }
+    }
+  },
+  {
+    "id": "degreaser",
+    "level": "supply",
+    "general": true,
+    "text": {
+      "en": {
+        "name": "Degreaser",
+        "aliases": ["Chain cleaner", "Bike degreaser"],
+        "summary": "A cleaner that dissolves the black, oily dirt on chains and cogs.",
+        "use": "Cleans the chain, cassette and chainrings before you lube them or fit new ones.",
+        "tip": "Keep it off brake rotors and pads. Rinse it off, let everything dry and then relubricate."
+      },
+      "it": {
+        "name": "Sgrassante",
+        "aliases": ["Pulitore per catena", "Sgrassante per bici"],
+        "summary": "Un detergente che scioglie lo sporco nero e oleoso su catena e pignoni.",
+        "use": "Pulisce catena, pignoni e corone prima di lubrificarli o montarne di nuovi.",
+        "tip": "Tienilo lontano da dischi e pastiglie. Risciacqua, lascia asciugare tutto e poi rilubrifica."
+      },
+      "fr": {
+        "name": "Dégraissant",
+        "aliases": ["Nettoyant chaîne", "Dégraissant vélo"],
+        "summary": "Un nettoyant qui dissout la saleté noire et huileuse sur les chaînes et les pignons.",
+        "use": "Nettoie la chaîne, la cassette et les plateaux avant de les lubrifier ou d'en monter de neufs.",
+        "tip": "Tenez-le à l'écart des disques et des plaquettes. Rincez, laissez tout sécher, puis relubrifiez."
+      },
+      "de": {
+        "name": "Entfetter",
+        "aliases": ["Kettenreiniger", "Fahrradentfetter"],
+        "summary": "Ein Reiniger, der den schwarzen, öligen Schmutz auf Ketten und Ritzeln löst.",
+        "use": "Reinigt Kette, Kassette und Kettenblätter, bevor du sie ölst oder neue montierst.",
+        "tip": "Halte ihn von Bremsscheiben und Belägen fern. Spül ihn ab, lass alles trocknen und öle dann neu."
+      },
+      "es": {
+        "name": "Desengrasante",
+        "aliases": ["Limpiador de cadena", "Desengrasante para bicis"],
+        "summary": "Un limpiador que disuelve la suciedad negra y grasienta de cadenas y piñones.",
+        "use": "Limpia la cadena, el cassette y los platos antes de lubricarlos o de poner otros nuevos.",
+        "tip": "Mantenlo lejos de los discos y las pastillas de freno. Acláralo, deja que todo se seque y vuelve a lubricar."
+      }
+    }
+  },
+  {
+    "id": "electrical-tape",
+    "level": "supply",
+    "general": true,
+    "text": {
+      "en": {
+        "name": "Electrical tape",
+        "aliases": ["Insulating tape", "Finishing tape"],
+        "summary": "Stretchy vinyl tape that holds cables and finishes off bar tape neatly.",
+        "use": "Finishes off bar tape near the stem, and holds cables along the handlebar while you wrap.",
+        "tip": "Stretch it while wrapping, then lay the final wrap without stretching before cutting cleanly, so the end does not shrink back and peel up."
+      },
+      "it": {
+        "name": "Nastro isolante",
+        "aliases": ["Nastro isolante da elettricista", "Nastro di finitura"],
+        "summary": "Nastro elastico in vinile che tiene fermi i cavi e rifinisce bene il nastro manubrio.",
+        "use": "Rifinisce il nastro manubrio vicino all'attacco e tiene i cavi lungo il manubrio mentre lo fasci.",
+        "tip": "Tendilo mentre lo avvolgi, poi appoggia l'ultimo giro senza tirare prima di tagliare netto, così il bordo non si ritira né si solleva."
+      },
+      "fr": {
+        "name": "Ruban isolant",
+        "aliases": ["Chatterton", "Adhésif d'électricien", "Ruban de finition"],
+        "summary": "Un ruban vinyle extensible qui maintient les câbles et termine proprement le ruban de cintre.",
+        "use": "Termine le ruban de cintre près de la potence et maintient les câbles le long du guidon pendant que vous enroulez.",
+        "tip": "Étirez-le en l'enroulant, puis posez le dernier tour sans tendre avant de couper net, pour que le bout ne se rétracte pas et ne se décolle pas."
+      },
+      "de": {
+        "name": "Isolierband",
+        "aliases": ["Isoband", "Abschlussband"],
+        "summary": "Dehnbares Vinylband, das Züge hält und Lenkerband sauber abschließt.",
+        "use": "Schließt Lenkerband nahe am Vorbau ab und hält Züge am Lenker, während du wickelst.",
+        "tip": "Dehne es beim Wickeln, lege die letzte Umwicklung aber ohne Zug auf und schneide sauber ab, damit sich das Ende nicht zusammenzieht und löst."
+      },
+      "es": {
+        "name": "Cinta aislante",
+        "aliases": ["Cinta de electricista", "Cinta de acabado"],
+        "summary": "Cinta elástica de vinilo que sujeta cables y remata con limpieza la cinta de manillar.",
+        "use": "Remata la cinta de manillar cerca de la potencia y sujeta los cables al manillar mientras la enrollas.",
+        "tip": "Estírala al enrollarla, pero da la última vuelta sin tensión antes de cortar limpiamente, para que el extremo no se encoja ni se levante."
+      }
+    }
+  },
+  {
+    "id": "zip-ties",
+    "level": "supply",
+    "general": true,
+    "text": {
+      "en": {
+        "name": "Zip ties",
+        "aliases": ["Cable ties"],
+        "summary": "Small plastic ties that hold things in place.",
+        "use": "Secure cables and hoses, measure suspension sag on a fork with no O-ring, and act as a pointer when truing a wheel.",
+        "tip": "Trim the ends flush so that they do not scratch you or the frame."
+      },
+      "it": {
+        "name": "Fascette",
+        "aliases": ["Fascette di plastica"],
+        "summary": "Piccole fascette di plastica che tengono ferme le cose.",
+        "use": "Fissano cavi e tubi, misurano il sag su una forcella senza O-ring e fanno da indice quando centri una ruota.",
+        "tip": "Taglia le estremità a filo, così non graffiano te o il telaio."
+      },
+      "fr": {
+        "name": "Colliers de serrage",
+        "aliases": ["Rilsan", "Colliers Rilsan", "Serre-câbles"],
+        "summary": "De petits colliers en plastique pour maintenir des choses en place.",
+        "use": "Fixent les câbles et les durites, mesurent le sag sur une fourche sans joint torique et servent de repère pour dévoiler une roue.",
+        "tip": "Coupez les extrémités à ras pour qu'elles ne vous griffent pas et ne rayent pas le cadre."
+      },
+      "de": {
+        "name": "Kabelbinder",
+        "aliases": ["Kabelstrapse", "Plastikbinder"],
+        "summary": "Kleine Kunststoffbinder, die Dinge an Ort und Stelle halten.",
+        "use": "Sichern Züge und Leitungen, messen den Sag an einer Federgabel ohne O-Ring und dienen beim Zentrieren eines Laufrads als Taster.",
+        "tip": "Schneide die Enden bündig ab, damit sie weder dich noch den Rahmen zerkratzen."
+      },
+      "es": {
+        "name": "Bridas",
+        "aliases": ["Bridas de plástico", "Cinchos", "Precintos", "Amarres de plástico"],
+        "summary": "Pequeñas tiras de plástico que sujetan cosas en su sitio.",
+        "use": "Sujetan cables y latiguillos, miden el sag en una horquilla sin junta tórica y sirven de indicador al centrar una rueda.",
+        "tip": "Corta los extremos a ras para que no te arañen a ti ni al cuadro."
+      }
+    }
+  },
+  {
+    "id": "carbon-paste",
+    "level": "supply",
+    "general": true,
+    "text": {
+      "en": {
+        "name": "Carbon paste",
+        "aliases": ["Carbon assembly paste", "Friction paste"],
+        "summary": "A gritty paste that helps carbon parts grip with less clamping force.",
+        "use": "Stops a carbon seatpost or handlebar from slipping, so that you do not need to overtighten the clamp.",
+        "tip": "Use it instead of grease on carbon, and wipe off the excess. It also helps on alloy parts that tend to slip."
+      },
+      "it": {
+        "name": "Pasta per carbonio",
+        "aliases": ["Pasta di montaggio per carbonio", "Pasta d'attrito"],
+        "summary": "Una pasta granulosa che aiuta le parti in carbonio a fare presa con meno forza di serraggio.",
+        "use": "Impedisce a un reggisella o manubrio in carbonio di scivolare, così non devi stringere troppo il morsetto.",
+        "tip": "Usala al posto del grasso sul carbonio e togli l'eccesso. Aiuta anche sulle parti in alluminio che tendono a scivolare."
+      },
+      "fr": {
+        "name": "Pâte de montage carbone",
+        "aliases": ["Pâte carbone", "Pâte de friction"],
+        "summary": "Une pâte granuleuse qui aide les pièces en carbone à tenir avec moins de force de serrage.",
+        "use": "Empêche une tige de selle ou un guidon en carbone de glisser, pour que vous n'ayez pas à trop serrer le collier.",
+        "tip": "Utilisez-la à la place de la graisse sur le carbone et essuyez l'excédent. Elle aide aussi sur les pièces en alu qui ont tendance à glisser."
+      },
+      "de": {
+        "name": "Carbonpaste",
+        "aliases": ["Carbon-Montagepaste", "Montagepaste", "Friction Paste"],
+        "summary": "Eine körnige Paste, die Carbonteilen mit weniger Klemmkraft Halt gibt.",
+        "use": "Verhindert, dass eine Carbon-Sattelstütze oder ein Carbonlenker rutscht, sodass du die Klemmung nicht zu fest anziehen musst.",
+        "tip": "Nimm sie bei Carbon statt Fett und wisch den Überschuss ab. Sie hilft auch bei Aluminiumteilen, die gern rutschen."
+      },
+      "es": {
+        "name": "Pasta de carbono",
+        "aliases": ["Pasta de montaje para carbono", "Pasta de fricción"],
+        "summary": "Una pasta granulada que ayuda a que las piezas de carbono agarren con menos fuerza de apriete.",
+        "use": "Evita que una tija o un manillar de carbono resbalen, para que no tengas que apretar de más la abrazadera.",
+        "tip": "Úsala en lugar de grasa en el carbono y limpia el exceso. También ayuda en piezas de aluminio que tienden a resbalar."
+      }
+    }
+  },
+  {
+    "id": "brake-fluid",
+    "level": "supply",
+    "general": true,
+    "text": {
+      "en": {
+        "name": "Brake fluid",
+        "aliases": ["Mineral oil", "DOT fluid"],
+        "summary": "The liquid inside hydraulic brakes: either mineral oil or DOT fluid, depending on the brand.",
+        "use": "Replaces old fluid and fills the system during a bleed.",
+        "tip": "Use only the type your brake's maker specifies, as mixing them damages the seals. DOT fluid also damages paint, so wipe up spills at once."
+      },
+      "it": {
+        "name": "Fluido freni",
+        "aliases": ["Olio minerale", "Fluido DOT"],
+        "summary": "Il liquido dentro i freni idraulici: olio minerale o fluido DOT, a seconda della marca.",
+        "use": "Sostituisce il fluido vecchio e riempie l'impianto durante lo spurgo.",
+        "tip": "Usa solo il tipo indicato dal produttore del freno, perché mescolarli danneggia le guarnizioni. Il fluido DOT rovina anche la vernice: asciuga subito gli schizzi."
+      },
+      "fr": {
+        "name": "Liquide de frein",
+        "aliases": ["Huile minérale", "Liquide DOT"],
+        "summary": "Le liquide contenu dans les freins hydrauliques : huile minérale ou liquide DOT, selon la marque.",
+        "use": "Remplace l'ancien liquide et remplit le circuit pendant une purge.",
+        "tip": "Utilisez uniquement le type indiqué par le fabricant de vos freins, car les mélanger abîme les joints. Le liquide DOT abîme aussi la peinture : essuyez aussitôt les éclaboussures."
+      },
+      "de": {
+        "name": "Bremsflüssigkeit",
+        "aliases": ["Mineralöl", "DOT-Flüssigkeit"],
+        "summary": "Die Flüssigkeit in hydraulischen Bremsen: je nach Marke Mineralöl oder DOT-Flüssigkeit.",
+        "use": "Ersetzt alte Flüssigkeit und füllt das System beim Entlüften.",
+        "tip": "Verwende nur die Sorte, die dein Bremsenhersteller vorgibt, denn Mischen beschädigt die Dichtungen. DOT-Flüssigkeit greift außerdem Lack an, wisch Verschüttetes also sofort auf."
+      },
+      "es": {
+        "name": "Líquido de frenos",
+        "aliases": ["Aceite mineral", "Líquido DOT"],
+        "summary": "El líquido de los frenos hidráulicos: aceite mineral o líquido DOT, según la marca.",
+        "use": "Sustituye el líquido viejo y llena el sistema durante una purga.",
+        "tip": "Usa solo el tipo que indique el fabricante de tu freno, porque mezclarlos daña las juntas. El líquido DOT también daña la pintura, así que limpia enseguida lo que se derrame."
+      }
+    }
+  },
+  {
+    "id": "cable-end-caps",
+    "level": "supply",
+    "general": true,
+    "text": {
+      "en": {
+        "name": "Cable ends and ferrules",
+        "aliases": ["Ferrules", "Cable crimps", "Cable end crimps"],
+        "summary": "Tiny metal caps for cable wires and the ends of housing.",
+        "use": "Stop the cut end of a cable from fraying, and make the housing's ends sit securely in the frame and derailleur.",
+        "tip": "Buy a few spares, because they are small and easy to lose. Squeeze end caps on with cable cutters or pliers."
+      },
+      "it": {
+        "name": "Puntalini e terminali",
+        "aliases": ["Puntalini", "Capicorda", "Terminali per guaina"],
+        "summary": "Piccoli cappucci metallici per i fili dei cavi e le estremità delle guaine.",
+        "use": "Impediscono al filo tagliato di sfilacciarsi e fanno appoggiare bene le guaine su telaio e cambio.",
+        "tip": "Comprane qualcuno in più, perché sono piccoli e si perdono facilmente. Schiaccia i puntalini con la tronchesina o una pinza."
+      },
+      "fr": {
+        "name": "Embouts de câble et de gaine",
+        "aliases": ["Embouts de gaine", "Embouts de câble", "Ferrules"],
+        "summary": "De tout petits capuchons métalliques pour les câbles et les extrémités de gaine.",
+        "use": "Empêchent l'extrémité coupée d'un câble de s'effilocher et font que les bouts de gaine se logent bien dans le cadre et le dérailleur.",
+        "tip": "Achetez-en quelques-uns d'avance, car ils sont petits et se perdent facilement. Sertissez les embouts avec une pince coupe-câble ou une pince."
+      },
+      "de": {
+        "name": "Zugendkappen und Endhülsen",
+        "aliases": ["Endhülsen", "Endkappen", "Quetschhülsen"],
+        "summary": "Winzige Metallkappen für Zugdrähte und die Enden von Außenhüllen.",
+        "use": "Verhindern, dass das abgeschnittene Zugende ausfranst, und sorgen dafür, dass die Enden der Außenhülle fest in Rahmen, Schaltwerk und Umwerfer sitzen.",
+        "tip": "Kauf ein paar mehr, denn sie sind klein und gehen leicht verloren. Drück die Endkappen mit dem Zugschneider oder einer Zange fest."
+      },
+      "es": {
+        "name": "Terminales y casquillos de cable",
+        "aliases": ["Casquillos", "Terminales de cable", "Punteras de cable"],
+        "summary": "Diminutas tapas metálicas para los cables y los extremos de las fundas.",
+        "use": "Evitan que el extremo cortado de un cable se deshilache y hacen que los extremos de la funda asienten bien en el cuadro y en el cambio.",
+        "tip": "Compra algunos de repuesto, porque son pequeños y se pierden con facilidad. Aprieta los terminales con el cortacables o con unos alicates."
+      }
+    }
+  },
+  {
+    "id": "cleaning-brush",
+    "level": "supply",
+    "general": true,
+    "text": {
+      "en": {
+        "name": "Cleaning brush",
+        "aliases": ["Old toothbrush", "Cassette brush"],
+        "summary": "A stiff brush, and an old toothbrush works well, for getting into tight spots.",
+        "use": "Cleans between cassette cogs and around derailleur pulleys, where a rag cannot reach.",
+        "tip": "Keep it away from brake rotors, since it will carry grease."
+      },
+      "it": {
+        "name": "Spazzola",
+        "aliases": ["Vecchio spazzolino", "Spazzola per pignoni"],
+        "summary": "Una spazzola rigida, ma va bene anche un vecchio spazzolino, per pulire i punti stretti.",
+        "use": "Pulisce tra i pignoni e attorno alle rotelline del cambio, dove lo straccio non arriva.",
+        "tip": "Tienila lontana dai dischi, perché porta con sé il grasso."
+      },
+      "fr": {
+        "name": "Brosse de nettoyage",
+        "aliases": ["Vieille brosse à dents", "Brosse à cassette"],
+        "summary": "Une brosse dure, et une vieille brosse à dents convient très bien, pour atteindre les endroits étroits.",
+        "use": "Nettoie entre les pignons de la cassette et autour des galets de dérailleur, là où un chiffon ne passe pas.",
+        "tip": "Tenez-la à l'écart des disques de frein, car elle transporterait de la graisse."
+      },
+      "de": {
+        "name": "Reinigungsbürste",
+        "aliases": ["Alte Zahnbürste", "Kassettenbürste"],
+        "summary": "Eine steife Bürste für enge Stellen, auch eine alte Zahnbürste eignet sich gut.",
+        "use": "Reinigt zwischen den Ritzeln der Kassette und um die Schaltröllchen, wo ein Lappen nicht hinkommt.",
+        "tip": "Halte sie von Bremsscheiben fern, denn sie überträgt Fett."
+      },
+      "es": {
+        "name": "Cepillo de limpieza",
+        "aliases": ["Cepillo de dientes viejo", "Cepillo para cassette"],
+        "summary": "Un cepillo duro, y uno de dientes viejo va muy bien, para llegar a los rincones estrechos.",
+        "use": "Limpia entre los piñones del cassette y alrededor de las roldanas, donde no llega un trapo.",
+        "tip": "Mantenlo lejos de los discos de freno, ya que llevará grasa."
+      }
+    }
+  },
+  {
+    "id": "tubeless-sealant",
+    "level": "supply",
+    "general": true,
+    "text": {
+      "en": {
+        "name": "Tubeless sealant",
+        "aliases": ["Tire sealant", "Latex sealant"],
+        "summary": "A liquid inside a tubeless tire that plugs small holes as you ride.",
+        "use": "Seals small punctures by itself, and helps the tire's casing and bead hold air.",
+        "tip": "It dries out, so check it every few months. Shake the bottle well, keep it out of your eyes, and do not mix brands without checking, since some react badly."
+      },
+      "it": {
+        "name": "Lattice per tubeless",
+        "aliases": ["Sigillante", "Liquido antiforatura"],
+        "summary": "Un liquido dentro il copertone tubeless che chiude i piccoli fori mentre pedali.",
+        "use": "Sigilla da solo le piccole forature e aiuta la carcassa e il tallone del copertone a tenere l'aria.",
+        "tip": "Si secca, quindi controllalo ogni pochi mesi. Agita bene la bottiglia, tienilo lontano dagli occhi e non mescolare marche senza verificare, perché alcune reagiscono male."
+      },
+      "fr": {
+        "name": "Liquide préventif",
+        "aliases": ["Préventif", "Liquide tubeless", "Préventif au latex"],
+        "summary": "Un liquide dans un pneu tubeless qui bouche les petits trous pendant que vous roulez.",
+        "use": "Referme tout seul les petites crevaisons et aide la carcasse et le talon du pneu à retenir l'air.",
+        "tip": "Il sèche : contrôlez-le tous les quelques mois. Secouez bien la bouteille, évitez tout contact avec les yeux et ne mélangez pas les marques sans vérifier, car certaines réagissent mal entre elles."
+      },
+      "de": {
+        "name": "Dichtmilch",
+        "aliases": ["Tubeless-Milch", "Reifendichtmittel", "Latexmilch"],
+        "summary": "Eine Flüssigkeit im Tubeless-Reifen, die kleine Löcher während der Fahrt verschließt.",
+        "use": "Dichtet kleine Löcher von selbst ab und hilft Karkasse und Reifenwulst, die Luft zu halten.",
+        "tip": "Sie trocknet aus, prüfe sie also alle paar Monate. Schüttle die Flasche gut, halte sie von deinen Augen fern und mische Marken nicht ungeprüft, denn manche vertragen sich nicht."
+      },
+      "es": {
+        "name": "Líquido sellante",
+        "aliases": ["Sellante tubeless", "Sellante para cubiertas", "Sellante de látex", "Líquido tubeless"],
+        "summary": "Un líquido dentro de una cubierta tubeless que tapa los agujeros pequeños mientras pedaleas.",
+        "use": "Sella por sí solo los pinchazos pequeños y ayuda a que la carcasa y el talón de la cubierta retengan el aire.",
+        "tip": "Se seca, así que revísalo cada pocos meses. Agita bien la botella, evita que te entre en los ojos y no mezcles marcas sin comprobarlo antes, porque algunas reaccionan mal."
+      }
+    }
+  }
+]

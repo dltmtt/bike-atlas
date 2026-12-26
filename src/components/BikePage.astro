@@ -1,0 +1,45 @@
+---
+import Base from '../layouts/Base.astro';
+import Explorer from './Explorer';
+import { allExplorerParts, bikeSwitch, explorerGroups, explorerLabels, missingParts } from './explorerProps';
+import { bikeSceneId } from '../art/scenes';
+import { bikes } from '../data/catalog';
+import type { BikeId } from '../data/schema';
+import { areaHref, areaNames, strings, type Locale } from '../i18n';
+
+interface Props {
+  lang: Locale;
+  bike: BikeId;
+}
+const { lang, bike } = Astro.props;
+const t = strings[lang];
+const isHome = bike === 'road';
+---
+
+<Base lang={lang} title={isHome ? t.homeTitle : t.bikes[bike].name} description={t.homeIntro} preview={`bike-${bike}`}>
+  <div class="hero">
+    <h1>{t.homeTitle}</h1>
+    <p>{t.homeIntro}</p>
+  </div>
+  <nav class="areas" aria-label={t.areasHeading}>
+    <h2>{t.areasHeading}</h2>
+    <ul>
+      {bikes[bike].map((a) => (
+        <li>
+          <a href={areaHref(lang, bike, a.id)}>{areaNames[lang][a.id]}</a>
+        </li>
+      ))}
+    </ul>
+  </nav>
+  <Explorer
+    client:load
+    sceneId={bikeSceneId(bike)}
+    plateNumber="01"
+    title={t.bikes[bike].full}
+    labels={explorerLabels(lang)}
+    parts={allExplorerParts(lang, bike)}
+    groups={explorerGroups(lang, bike)}
+    bikes={bikeSwitch(lang, bike)}
+    missing={missingParts(lang, bike)}
+  />
+</Base>

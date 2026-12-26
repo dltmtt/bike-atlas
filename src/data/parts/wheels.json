@@ -1,0 +1,370 @@
+[
+  {
+    "id": "tire",
+    "related": [
+      "inner-tube",
+      "rim"
+    ],
+    "tools": [
+      "tire-levers",
+      "floor-pump",
+      "tire-plug-kit",
+      "tubeless-inflator"
+    ],
+    "text": {
+      "en": {
+        "name": "Tire",
+        "aliases": [
+          "Tyre",
+          "Clincher",
+          "Tubeless tire"
+        ],
+        "summary": "The rubber outer layer that grips the road or trail.",
+        "role": "Provides grip, absorbs small bumps and, with the air inside, supports your weight. Its width strongly affects comfort and clearance.",
+        "location": "Around the outside of each wheel.",
+        "wear": "Look for cuts, cracks, exposed threads, a flattened or squared-off center, or a bulging sidewall."
+      },
+      "it": {
+        "name": "Copertone",
+        "aliases": [
+          "Pneumatico",
+          "Copertoncino",
+          "Gomma",
+          "Copertone tubeless"
+        ],
+        "summary": "Lo strato esterno in gomma che fa presa su strada o sterrato.",
+        "role": "Dà aderenza, assorbe le piccole asperità e, insieme all'aria, sostiene il tuo peso. La larghezza influisce molto su comfort e spazio disponibile nel telaio.",
+        "location": "All'esterno di ogni ruota.",
+        "wear": "Cerca tagli, crepe, tele a vista, un centro appiattito o un fianco rigonfio."
+      },
+      "fr": {
+        "name": "Pneu",
+        "aliases": [
+          "Pneumatique",
+          "Pneu à tringles",
+          "Pneu tubeless"
+        ],
+        "summary": "La couche extérieure en caoutchouc qui accroche la route ou les sentiers.",
+        "role": "Assure l'adhérence, absorbe les petits chocs et, avec l'air à l'intérieur, supporte votre poids. Sa largeur influence fortement le confort et le dégagement dans le cadre.",
+        "location": "Autour de l'extérieur de chaque roue.",
+        "wear": "Cherchez les coupures, les craquelures, les fils apparents, un centre aplati ou carré, ou un flanc bombé."
+      },
+      "de": {
+        "name": "Reifen",
+        "aliases": [
+          "Mantel",
+          "Fahrradreifen",
+          "Drahtreifen",
+          "Tubeless-Reifen"
+        ],
+        "summary": "Die äußere Gummischicht, die auf Straße oder Trail für Grip sorgt.",
+        "role": "Sorgt für Grip, schluckt kleine Unebenheiten und trägt mit der Luft darin dein Gewicht. Seine Breite beeinflusst Komfort und Reifenfreiheit stark.",
+        "location": "Außen um jedes Laufrad.",
+        "wear": "Achte auf Schnitte, Risse, freiliegendes Gewebe, eine abgeflachte oder eckig gefahrene Mitte oder eine ausgebeulte Seitenwand."
+      },
+      "es": {
+        "name": "Cubierta",
+        "aliases": [
+          "Neumático",
+          "Llanta",
+          "Goma",
+          "Cubierta clincher",
+          "Cubierta tubeless"
+        ],
+        "summary": "La capa exterior de goma que se agarra a la carretera o al terreno.",
+        "role": "Da agarre, absorbe los pequeños baches y, con el aire de dentro, soporta tu peso. Su anchura influye mucho en la comodidad y el espacio libre.",
+        "location": "Alrededor de la parte exterior de cada rueda.",
+        "wear": "Busca cortes, grietas, hilos a la vista, una banda central aplanada o cuadrada o un flanco abultado."
+      }
+    }
+  },
+  {
+    "id": "inner-tube",
+    "related": [
+      "tire",
+      "rim",
+      "valve",
+      "rim-tape"
+    ],
+    "tools": [
+      "tire-levers",
+      "floor-pump",
+      "patch-kit"
+    ],
+    "text": {
+      "en": {
+        "name": "Inner tube",
+        "aliases": [
+          "Tube",
+          "Presta valve or Schrader valve (its air valve)"
+        ],
+        "summary": "The inflatable rubber ring inside the tire that holds the air.",
+        "role": "Holds the air that pressurizes the tire. Tubeless setups have no tube, and instead use sealant and an airtight rim.",
+        "location": "Hidden inside the tire, with only its valve visible through the rim.",
+        "wear": "A tire that goes flat needs a patch or new tube. Find what caused the puncture before refitting."
+      },
+      "it": {
+        "name": "Camera d'aria",
+        "aliases": [
+          "Camera",
+          "Valvola Presta o Schrader (la valvola)"
+        ],
+        "summary": "L'anello di gomma gonfiabile dentro il copertone che trattiene l'aria.",
+        "role": "Contiene l'aria che mette in pressione il copertone. I sistemi tubeless non hanno la camera e usano invece lattice sigillante e un cerchio a tenuta d'aria.",
+        "location": "Nascosta dentro il copertone: si vede solo la valvola che passa dal cerchio.",
+        "wear": "Una gomma a terra richiede una toppa o una camera nuova. Trova la causa della foratura prima di rimontare."
+      },
+      "fr": {
+        "name": "Chambre à air",
+        "aliases": [
+          "Chambre",
+          "Valve Presta ou Schrader (sa valve)"
+        ],
+        "summary": "L'anneau de caoutchouc gonflable à l'intérieur du pneu, qui contient l'air.",
+        "role": "Contient l'air qui met le pneu sous pression. Les montages tubeless n'ont pas de chambre à air et utilisent à la place du liquide préventif et une jante étanche.",
+        "location": "Cachée dans le pneu, seule sa valve est visible à travers la jante.",
+        "wear": "Un pneu qui se dégonfle nécessite une rustine ou une chambre à air neuve. Trouvez la cause de la crevaison avant de remonter."
+      },
+      "de": {
+        "name": "Schlauch",
+        "aliases": [
+          "Fahrradschlauch",
+          "Luftschlauch",
+          "Presta- oder Schrader-Ventil (sein Luftventil)"
+        ],
+        "summary": "Der aufblasbare Gummiring im Reifen, der die Luft hält.",
+        "role": "Hält die Luft, die den Reifen unter Druck setzt. Tubeless-Aufbauten haben keinen Schlauch und nutzen stattdessen Dichtmilch und eine luftdichte Felge.",
+        "location": "Im Reifen verborgen. Nur sein Ventil ist durch die Felge sichtbar.",
+        "wear": "Ein Reifen, der Luft verliert, braucht einen Flicken oder einen neuen Schlauch. Such vor dem Wiedereinbau, was die Panne verursacht hat."
+      },
+      "es": {
+        "name": "Cámara",
+        "aliases": [
+          "Cámara de aire",
+          "Tubo",
+          "Presta o Schrader (su válvula de aire)"
+        ],
+        "summary": "El aro de goma hinchable que va dentro de la cubierta y contiene el aire.",
+        "role": "Contiene el aire que da presión a la cubierta. Los montajes tubeless no llevan cámara, sino líquido sellante y una llanta hermética.",
+        "location": "Oculta dentro de la cubierta, y solo se ve su válvula a través de la llanta.",
+        "wear": "Una cubierta que se desinfla necesita un parche o una cámara nueva. Busca la causa del pinchazo antes de volver a montarla."
+      }
+    }
+  },
+  {
+    "id": "rim",
+    "related": [
+      "tire",
+      "spokes",
+      "spoke-nipples",
+      "inner-tube",
+      "rim-tape",
+      "valve",
+      "rim-brake"
+    ],
+    "tools": [
+      "spoke-wrench",
+      "truing-stand"
+    ],
+    "text": {
+      "en": {
+        "name": "Rim",
+        "aliases": [
+          "Wheel rim",
+          "Hoop"
+        ],
+        "summary": "The outer hoop of the wheel that holds the tire.",
+        "role": "Supports the tire and connects to the hub through the spokes. On disc brake bikes, the brake pads never touch it.",
+        "location": "The ring just inside the tire.",
+        "wear": "Look for dents, cracks around spoke holes and a wobble as the wheel spins. On rim-brake bikes, check the brake track for concave wear or a worn-away indicator groove. A small wobble can often be fixed by truing, but a cracked or worn-through rim must be replaced."
+      },
+      "it": {
+        "name": "Cerchio",
+        "aliases": [
+          "Cerchione"
+        ],
+        "summary": "L'anello esterno della ruota che tiene il copertone.",
+        "role": "Sostiene il copertone ed è collegato al mozzo tramite i raggi. Sulle bici con freni a disco le pastiglie non lo toccano mai.",
+        "location": "L'anello appena dentro il copertone.",
+        "wear": "Cerca ammaccature, crepe vicino ai fori dei raggi e oscillazioni quando la ruota gira. Sulle bici con freni sul cerchio controlla se la pista frenante è scavata o se la tacca di usura è scomparsa. Un piccolo sbandamento spesso si corregge centrando la ruota, ma un cerchio crepato o consumato va sostituito."
+      },
+      "fr": {
+        "name": "Jante",
+        "aliases": [
+          "Jante de roue"
+        ],
+        "summary": "Le cercle extérieur de la roue, qui porte le pneu.",
+        "role": "Soutient le pneu et se relie au moyeu par les rayons. Sur les vélos à freins à disque, les plaquettes ne la touchent jamais.",
+        "location": "L'anneau juste à l'intérieur du pneu.",
+        "wear": "Cherchez les bosses, les fissures autour des trous de rayons et un voile quand la roue tourne. Sur un vélo à freins sur jante, vérifiez que la piste de freinage n'est pas creusée ni le témoin d'usure effacé. Un petit voile peut souvent se rattraper en dévoilant la roue, mais une jante fissurée ou usée doit être remplacée."
+      },
+      "de": {
+        "name": "Felge",
+        "aliases": [
+          "Radfelge",
+          "Felgenring"
+        ],
+        "summary": "Der äußere Ring des Laufrads, der den Reifen hält.",
+        "role": "Trägt den Reifen und ist über die Speichen mit der Nabe verbunden. Bei Fahrrädern mit Scheibenbremsen berühren die Bremsbeläge sie nie.",
+        "location": "Der Ring direkt innerhalb des Reifens.",
+        "wear": "Achte auf Dellen, Risse an den Speichenlöchern und einen Schlag, wenn sich das Laufrad dreht. Bei Felgenbremsen prüfst du, ob die Bremsflanke hohl gebremst ist oder die Verschleißrille verschwunden ist. Ein kleiner Schlag lässt sich oft durch Zentrieren beheben, eine gerissene oder durchgebremste Felge muss aber getauscht werden."
+      },
+      "es": {
+        "name": "Llanta",
+        "aliases": [
+          "Aro",
+          "Rin",
+          "Llanta de la rueda"
+        ],
+        "summary": "El aro exterior de la rueda que sujeta la cubierta.",
+        "role": "Soporta la cubierta y se une al buje mediante los radios. En las bicis con freno de disco, las pastillas nunca la tocan.",
+        "location": "El aro que queda justo dentro de la cubierta.",
+        "wear": "Busca abolladuras, grietas alrededor de los agujeros de los radios y un bamboleo al girar la rueda. En bicis con frenos de llanta, comprueba que la pista de frenado no esté hundida ni haya desaparecido la ranura de desgaste. Un bamboleo pequeño a menudo se arregla centrando la rueda, pero una llanta agrietada o gastada hay que cambiarla."
+      }
+    }
+  },
+  {
+    "id": "spokes",
+    "related": [
+      "rim",
+      "hub",
+      "spoke-nipples"
+    ],
+    "tools": [
+      "spoke-wrench",
+      "truing-stand"
+    ],
+    "text": {
+      "en": {
+        "name": "Spokes",
+        "aliases": [
+          "Nipples (the small nuts at the rim)"
+        ],
+        "summary": "The thin tensioned wires that connect the hub to the rim.",
+        "role": "Hold the wheel round and true under tension, and carry your weight from hub to rim. A small nut called a nipple adjusts the tension of each one.",
+        "location": "Radiating from the hub to the rim on both sides of the wheel.",
+        "wear": "Look for broken or loose spokes, or a wheel that has started to wobble. Replace a broken spoke soon, since the others take on the extra load."
+      },
+      "it": {
+        "name": "Raggi",
+        "aliases": [
+          "Nippli (i piccoli dadi sul cerchio)"
+        ],
+        "summary": "I sottili fili in tensione che collegano il mozzo al cerchio.",
+        "role": "Mantengono la ruota rotonda e centrata grazie alla tensione e portano il peso dal mozzo al cerchio. Un piccolo dado, il nipplo, regola la tensione di ciascuno.",
+        "location": "Si irradiano dal mozzo al cerchio, su entrambi i lati della ruota.",
+        "wear": "Cerca raggi rotti o lenti, o una ruota che ha iniziato a sbandare. Sostituisci presto un raggio rotto, perché gli altri si sobbarcano il carico in più."
+      },
+      "fr": {
+        "name": "Rayons",
+        "aliases": [
+          "Écrous de rayon (les petits écrous sur la jante)",
+          "Rayonnage"
+        ],
+        "summary": "Les fins fils tendus qui relient le moyeu à la jante.",
+        "role": "Maintiennent la roue ronde et droite grâce à leur tension, et transmettent votre poids du moyeu à la jante. Un petit écrou, l'écrou de rayon, règle la tension de chacun.",
+        "location": "Rayonnent du moyeu vers la jante, des deux côtés de la roue.",
+        "wear": "Cherchez les rayons cassés ou détendus, ou une roue qui commence à se voiler. Remplacez vite un rayon cassé, car les autres reprennent la charge supplémentaire."
+      },
+      "de": {
+        "name": "Speichen",
+        "aliases": [
+          "Nippel (die kleinen Muttern an der Felge)"
+        ],
+        "summary": "Die dünnen, gespannten Drähte, die die Nabe mit der Felge verbinden.",
+        "role": "Halten das Laufrad unter Spannung rund und gerade und leiten dein Gewicht von der Nabe zur Felge. Eine kleine Mutter, der Nippel, stellt die Spannung jeder Speiche ein.",
+        "location": "Laufen auf beiden Seiten des Laufrads strahlenförmig von der Nabe zur Felge.",
+        "wear": "Achte auf gebrochene oder lockere Speichen oder ein Laufrad, das einen Schlag bekommen hat. Tausche eine gebrochene Speiche bald, denn die anderen übernehmen die zusätzliche Last."
+      },
+      "es": {
+        "name": "Radios",
+        "aliases": [
+          "Rayos",
+          "Cabecillas (las tuerquitas de la llanta)"
+        ],
+        "summary": "Las varillas finas y tensadas que unen el buje con la llanta.",
+        "role": "Mantienen la rueda redonda y centrada gracias a la tensión, y llevan tu peso del buje a la llanta. Una tuerquita llamada cabecilla ajusta la tensión de cada uno.",
+        "location": "Salen del buje hacia la llanta a ambos lados de la rueda.",
+        "wear": "Busca radios rotos o flojos, o una rueda que ha empezado a bambolearse. Cambia pronto un radio roto, ya que los demás soportan la carga adicional."
+      }
+    }
+  },
+  {
+    "id": "hub",
+    "related": [
+      "spokes",
+      "cassette",
+      "hub-gear",
+      "disc-rotor",
+      "fork",
+      "thru-axle",
+      "dynamo-hub"
+    ],
+    "tools": [
+      "cone-wrench",
+      "hex-keys"
+    ],
+    "text": {
+      "en": {
+        "name": "Hub",
+        "aliases": [
+          "Wheel hub",
+          "Freehub (the rear part that holds the cassette)",
+          "Thru-axle or quick release (its axle fitting)"
+        ],
+        "summary": "The center of the wheel, containing its bearings and axle.",
+        "role": "Lets the wheel spin around its axle. On derailleur bikes, the rear hub's freehub holds the cassette and allows you to coast without pedaling; internal hub gears house the gears inside the shell instead.",
+        "location": "At the center of each wheel, where the spokes meet.",
+        "wear": "Look for side-to-side play at the rim, rough rotation, or a rear wheel that skips or does not engage when pedaling."
+      },
+      "it": {
+        "name": "Mozzo",
+        "aliases": [
+          "Corpetto (la parte posteriore che porta i pignoni)",
+          "Perno passante o sgancio rapido (il fissaggio dell'asse)"
+        ],
+        "summary": "Il centro della ruota, con cuscinetti e asse.",
+        "role": "Fa girare la ruota intorno all'asse. Sulle bici con cambio esterno il corpetto del mozzo posteriore porta i pignoni e ti permette di smettere di pedalare mentre la bici avanza; nei cambi nel mozzo gli ingranaggi stanno dentro il corpo del mozzo.",
+        "location": "Al centro di ogni ruota, dove convergono i raggi.",
+        "wear": "Controlla gioco laterale al cerchio e rotazione ruvida, oppure se la ruota posteriore salta o non ingrana quando pedali."
+      },
+      "fr": {
+        "name": "Moyeu",
+        "aliases": [
+          "Moyeu de roue",
+          "Corps de roue libre (la partie arrière qui porte la cassette)",
+          "Axe traversant ou blocage rapide (sa fixation d'axe)"
+        ],
+        "summary": "Le centre de la roue, qui contient ses roulements et son axe.",
+        "role": "Permet à la roue de tourner autour de son axe. Sur les vélos à dérailleur, le corps de roue libre du moyeu arrière porte la cassette et vous permet de rouler en roue libre sans pédaler\u00a0; sur un moyeu à vitesses intégrées, le mécanisme est enfermé dans le corps du moyeu.",
+        "location": "Au centre de chaque roue, là où les rayons se rejoignent.",
+        "wear": "Cherchez du jeu latéral à la jante, une rotation rugueuse, ou une roue arrière qui saute ou ne s'engage pas quand vous pédalez."
+      },
+      "de": {
+        "name": "Nabe",
+        "aliases": [
+          "Laufradnabe",
+          "Freilaufkörper (der hintere Teil, der die Kassette trägt)",
+          "Steckachse oder Schnellspanner (die Achsbefestigung)"
+        ],
+        "summary": "Die Mitte des Laufrads mit Lagern und Achse.",
+        "role": "Lässt das Laufrad um seine Achse drehen. Bei Kettenschaltungen trägt der Freilaufkörper der Hinterradnabe die Kassette und lässt dich rollen, ohne zu treten; bei Nabenschaltungen sitzt das Getriebe im Nabenkörper.",
+        "location": "In der Mitte jedes Laufrads, wo die Speichen zusammenlaufen.",
+        "wear": "Achte auf seitliches Spiel an der Felge, rauen Lauf oder ein Hinterrad, das beim Treten durchrutscht oder nicht greift."
+      },
+      "es": {
+        "name": "Buje",
+        "aliases": [
+          "Maza",
+          "Buje de la rueda",
+          "Núcleo (la parte trasera que sujeta el cassette)",
+          "Eje pasante o cierre rápido (su fijación del eje)"
+        ],
+        "summary": "El centro de la rueda, con sus rodamientos y su eje.",
+        "role": "Permite que la rueda gire sobre su eje. En bicis con cambio externo, el núcleo del buje trasero sujeta el cassette y te deja avanzar sin pedalear; en los cambios internos, los engranajes van dentro del propio buje.",
+        "location": "En el centro de cada rueda, donde confluyen los radios.",
+        "wear": "Busca holgura lateral en la llanta, giro áspero o una rueda trasera que salta o no engrana al pedalear."
+      }
+    }
+  }
+]

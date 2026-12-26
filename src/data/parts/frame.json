@@ -1,0 +1,340 @@
+[
+  {
+    "id": "frame",
+    "related": [
+      "fork",
+      "seatpost",
+      "bottom-bracket",
+      "derailleur-hanger"
+    ],
+    "tools": [],
+    "text": {
+      "en": {
+        "name": "Frame",
+        "aliases": [
+          "Frameset (frame plus fork)"
+        ],
+        "summary": "The main structure that every other part attaches to.",
+        "role": "Carries your weight, sets your riding position and largely determines how the bike handles. It is made up of the head tube, top tube, down tube, seat tube, seat stays and chain stays.",
+        "location": "The large tubes forming the core of the bike: two triangles on a classic diamond frame, or a lower/pivoting shape on city and full-suspension mountain bikes.",
+        "wear": "Look for cracks, especially near the joints, plus deep dents or bulges. On a carbon frame, treat any crack, soft spot or crunching sound as a reason to stop riding until it has been inspected."
+      },
+      "it": {
+        "name": "Telaio",
+        "aliases": [
+          "Kit telaio (telaio più forcella)"
+        ],
+        "summary": "La struttura principale a cui si fissano tutti gli altri componenti.",
+        "role": "Sostiene il tuo peso, definisce la posizione in sella e determina in gran parte il comportamento della bici. È formato da tubo sterzo, tubo orizzontale, tubo obliquo, tubo sella, foderi verticali e foderi orizzontali.",
+        "location": "I tubi grandi che formano il cuore della bici: due triangoli sul telaio classico, oppure forme più basse o snodate su bici da città e mountain bike biammortizzate.",
+        "wear": "Cerca crepe, soprattutto vicino alle giunzioni, oltre ad ammaccature profonde o rigonfiamenti. Su un telaio in carbonio, crepe, punti cedevoli o crepitii secchi sono un motivo per non pedalare finché non è stato ispezionato."
+      },
+      "fr": {
+        "name": "Cadre",
+        "aliases": [
+          "Kit cadre (cadre et fourche)"
+        ],
+        "summary": "La structure principale sur laquelle toutes les autres pièces se fixent.",
+        "role": "Porte votre poids, définit votre position et détermine en grande partie le comportement du vélo. Il se compose de la douille de direction, du tube horizontal, du tube diagonal, du tube de selle, des haubans et des bases.",
+        "location": "Les grands tubes qui forment le cœur du vélo\u00a0: deux triangles sur un cadre diamant classique, ou une forme plus basse ou articulée sur un vélo de ville ou un VTT tout-suspendu.",
+        "wear": "Cherchez les fissures, surtout près des jonctions, ainsi que les enfoncements profonds ou les renflements. Sur un cadre carbone, toute fissure, zone molle ou craquement est une raison d'arrêter de rouler jusqu'à ce qu'il ait été inspecté."
+      },
+      "de": {
+        "name": "Rahmen",
+        "aliases": [
+          "Rahmenset (Rahmen und Gabel)"
+        ],
+        "summary": "Das Grundgerüst, an dem alle anderen Teile befestigt sind.",
+        "role": "Trägt dein Gewicht, bestimmt deine Sitzposition und prägt das Fahrverhalten stark. Er besteht aus Steuerrohr, Oberrohr, Unterrohr, Sitzrohr, Sitzstreben und Kettenstreben.",
+        "location": "Die großen Rohre im Zentrum des Fahrrads: zwei Dreiecke beim klassischen Diamantrahmen, bei Stadt- oder vollgefederten Mountainbikes auch tiefer oder mit Hinterbau-Gelenken.",
+        "wear": "Achte auf Risse, vor allem nahe den Verbindungsstellen, sowie auf tiefe Dellen oder Ausbeulungen. Nimm bei einem Carbonrahmen jeden Riss, jede weiche Stelle und jedes Knirschen zum Anlass, nicht weiterzufahren, bis er geprüft wurde."
+      },
+      "es": {
+        "name": "Cuadro",
+        "aliases": [
+          "Marco",
+          "Cuadro y horquilla (frameset)"
+        ],
+        "summary": "La estructura principal a la que se fijan todas las demás piezas.",
+        "role": "Soporta tu peso, determina tu postura y define en gran parte cómo se comporta la bici. Está formado por el tubo de dirección, el tubo superior, el tubo diagonal, el tubo del sillín, los tirantes y las vainas.",
+        "location": "Los tubos grandes que forman la estructura central de la bici: dos triángulos en un cuadro clásico, o una forma más baja o articulada en bicis de ciudad y de montaña de doble suspensión.",
+        "wear": "Busca grietas, sobre todo cerca de las uniones, y abolladuras profundas o bultos. En un cuadro de carbono, cualquier grieta, zona blanda o crujido es motivo para dejar de usar la bici hasta que lo revisen."
+      }
+    }
+  },
+  {
+    "id": "fork",
+    "related": [
+      "frame",
+      "headset",
+      "hub",
+      "brake-caliper"
+    ],
+    "tools": [
+      "hex-keys",
+      "torque-wrench"
+    ],
+    "text": {
+      "en": {
+        "name": "Fork",
+        "aliases": [
+          "Front fork",
+          "Steerer (its upper tube)"
+        ],
+        "summary": "The two-legged part that holds the front wheel and steers it.",
+        "role": "Connects the front wheel to the frame and turns with the handlebar. Its tube, the steerer, runs up through the head tube, and its shape strongly affects steering.",
+        "location": "Below the head tube, with one leg on each side of the front wheel.",
+        "wear": "Look for cracks, bends or damage around the crown and axle ends. After a front impact, have it inspected even if it looks fine, especially if it is carbon."
+      },
+      "it": {
+        "name": "Forcella",
+        "aliases": [
+          "Forcella anteriore",
+          "Cannotto (il tubo superiore)"
+        ],
+        "summary": "Il componente a due steli che sostiene la ruota anteriore e la fa sterzare.",
+        "role": "Collega la ruota anteriore al telaio e gira insieme al manubrio. Il suo tubo, il cannotto, passa all'interno del tubo sterzo e la sua forma influisce molto sulla guida.",
+        "location": "Sotto il tubo sterzo, con uno stelo per lato della ruota anteriore.",
+        "wear": "Cerca crepe, piegature o danni vicino alla testa e alle estremità dell'asse. Dopo un urto frontale falla ispezionare anche se sembra integra, soprattutto se è in carbonio."
+      },
+      "fr": {
+        "name": "Fourche",
+        "aliases": [
+          "Fourche avant",
+          "Pivot (son tube supérieur)"
+        ],
+        "summary": "La pièce à deux jambes qui tient la roue avant et la dirige.",
+        "role": "Relie la roue avant au cadre et tourne avec le guidon. Son tube, le pivot, remonte dans la douille de direction, et sa forme influence fortement la direction.",
+        "location": "Sous la douille de direction, avec une jambe de chaque côté de la roue avant.",
+        "wear": "Cherchez les fissures, les déformations ou les dégâts autour de la tête de fourche et des pattes. Après un choc frontal, faites-la inspecter même si elle semble intacte, surtout si elle est en carbone."
+      },
+      "de": {
+        "name": "Gabel",
+        "aliases": [
+          "Vorderradgabel",
+          "Gabelschaft (das obere Rohr)"
+        ],
+        "summary": "Das zweibeinige Teil, das das Vorderrad hält und lenkt.",
+        "role": "Verbindet das Vorderrad mit dem Rahmen und dreht sich mit dem Lenker. Ihr oberes Rohr, der Gabelschaft, läuft durch das Steuerrohr nach oben, und ihre Form beeinflusst das Lenkverhalten stark.",
+        "location": "Unter dem Steuerrohr, mit je einem Bein auf jeder Seite des Vorderrads.",
+        "wear": "Achte auf Risse, Verbiegungen oder Schäden an der Gabelkrone und an den Achsenden. Lass sie nach einem Aufprall von vorne prüfen, auch wenn sie unbeschädigt aussieht, vor allem wenn sie aus Carbon ist."
+      },
+      "es": {
+        "name": "Horquilla",
+        "aliases": [
+          "Horquilla delantera",
+          "Tenedor",
+          "Caña (su tubo superior)"
+        ],
+        "summary": "La pieza de dos patas que sujeta la rueda delantera y la hace girar.",
+        "role": "Une la rueda delantera al cuadro y gira con el manillar. Su tubo, la caña, sube por dentro del tubo de dirección, y su forma influye mucho en la dirección.",
+        "location": "Debajo del tubo de dirección, con una pata a cada lado de la rueda delantera.",
+        "wear": "Busca grietas, dobleces o daños alrededor de la corona y de las punteras. Después de un golpe frontal, haz que la revisen aunque parezca estar bien, sobre todo si es de carbono."
+      }
+    }
+  },
+  {
+    "id": "headset",
+    "related": [
+      "fork",
+      "stem",
+      "frame"
+    ],
+    "tools": [
+      "hex-keys",
+      "headset-press"
+    ],
+    "text": {
+      "en": {
+        "name": "Headset",
+        "aliases": [
+          "Head bearings",
+          "Steering bearings"
+        ],
+        "summary": "The bearings that let the fork and handlebar turn smoothly.",
+        "role": "Holds the fork in the head tube and lets it rotate freely without wobbling. It includes an upper and a lower bearing, usually with spacers above them.",
+        "location": "At the top and bottom of the head tube. The bearings themselves are mostly hidden from view.",
+        "wear": "Hold the front brake and rock the bike: a knock means it may be loose. If the bar feels notchy or sticks in the straight-ahead position, the bearings are probably worn."
+      },
+      "it": {
+        "name": "Serie sterzo",
+        "aliases": [
+          "Cuscinetti dello sterzo",
+          "Calotte dello sterzo"
+        ],
+        "summary": "I cuscinetti che fanno girare in modo fluido forcella e manubrio.",
+        "role": "Tiene la forcella nel tubo sterzo e la lascia ruotare liberamente, senza giochi. Comprende un cuscinetto superiore e uno inferiore, di solito con degli spessori sopra.",
+        "location": "In cima e alla base del tubo sterzo. I cuscinetti sono in gran parte nascosti alla vista.",
+        "wear": "Tira il freno anteriore e spingi la bici avanti e indietro: se senti un colpo potrebbe avere gioco. Se il manubrio scatta o si blocca in posizione diritta, i cuscinetti sono probabilmente usurati."
+      },
+      "fr": {
+        "name": "Jeu de direction",
+        "aliases": [
+          "Roulements de direction",
+          "Direction"
+        ],
+        "summary": "Les roulements qui permettent à la fourche et au guidon de tourner en douceur.",
+        "role": "Maintient la fourche dans la douille de direction et la laisse tourner librement sans jeu. Il comprend un roulement supérieur et un roulement inférieur, généralement avec des entretoises au-dessus.",
+        "location": "En haut et en bas de la douille de direction. Les roulements eux-mêmes sont en grande partie cachés.",
+        "wear": "Serrez le frein avant et balancez le vélo d'avant en arrière : un claquement indique qu'il est peut-être desserré. Si le guidon accroche ou se bloque en position droite, les roulements sont probablement usés."
+      },
+      "de": {
+        "name": "Steuersatz",
+        "aliases": [
+          "Steuerkopflager",
+          "Lenkkopflager"
+        ],
+        "summary": "Die Lager, in denen sich Gabel und Lenker leicht drehen.",
+        "role": "Hält die Gabel im Steuerrohr und lässt sie frei und ohne Wackeln drehen. Dazu gehören ein oberes und ein unteres Lager, meist mit Spacern darüber.",
+        "location": "Oben und unten am Steuerrohr. Die Lager selbst sind größtenteils verdeckt.",
+        "wear": "Zieh die Vorderradbremse und schaukle das Fahrrad vor und zurück: Ein Klacken bedeutet, dass er locker sein kann. Rastet der Lenker ein oder klemmt in Geradeausstellung, sind die Lager wahrscheinlich verschlissen."
+      },
+      "es": {
+        "name": "Juego de dirección",
+        "aliases": [
+          "Dirección",
+          "Rodamientos de dirección",
+          "Caja de dirección"
+        ],
+        "summary": "Los rodamientos que permiten que la horquilla y el manillar giren con suavidad.",
+        "role": "Sujeta la horquilla en el tubo de dirección y la deja girar libremente sin holguras. Incluye un rodamiento superior y otro inferior, normalmente con espaciadores encima.",
+        "location": "En la parte superior e inferior del tubo de dirección. Los rodamientos quedan casi ocultos a la vista.",
+        "wear": "Aprieta el freno delantero y balancea la bici: si notas un golpe, puede estar flojo. Si el manillar va a saltos o se queda clavado en la posición recta, los rodamientos probablemente estén desgastados."
+      }
+    }
+  },
+  {
+    "id": "seatpost",
+    "related": [
+      "saddle",
+      "seatpost-clamp",
+      "frame"
+    ],
+    "tools": [
+      "hex-keys",
+      "torque-wrench",
+      "multi-tool"
+    ],
+    "text": {
+      "en": {
+        "name": "Seatpost",
+        "aliases": [
+          "Seat post",
+          "Seat pin"
+        ],
+        "summary": "The tube that connects the saddle to the frame and sets its height.",
+        "role": "Slides into the seat tube and is locked in place by a clamp, which lets you adjust saddle height. The clamp at its top also sets the saddle's angle and fore-aft position.",
+        "location": "Between the saddle and the top of the seat tube.",
+        "wear": "Watch for slipping, creaking, corrosion or scoring. Never ride above the minimum-insertion mark printed on the post."
+      },
+      "it": {
+        "name": "Reggisella",
+        "aliases": [
+          "Tubo reggisella",
+          "Cannotto sella"
+        ],
+        "summary": "Il tubo che collega la sella al telaio e ne regola l'altezza.",
+        "role": "Scorre nel tubo sella ed è bloccato da un collarino, così puoi regolare l'altezza della sella. Il morsetto in cima regola anche inclinazione e arretramento della sella.",
+        "location": "Tra la sella e la cima del tubo sella.",
+        "wear": "Fai attenzione a scivolamenti, scricchiolii, corrosione o graffi profondi. Non superare mai il segno di inserimento minimo stampato sul reggisella."
+      },
+      "fr": {
+        "name": "Tige de selle",
+        "aliases": [
+          "Tige"
+        ],
+        "summary": "Le tube qui relie la selle au cadre et règle sa hauteur.",
+        "role": "Coulisse dans le tube de selle et se bloque avec un collier, ce qui permet de régler la hauteur de selle. Le chariot à son sommet règle aussi l'angle de la selle et sa position avant-arrière.",
+        "location": "Entre la selle et le haut du tube de selle.",
+        "wear": "Surveillez un glissement, des craquements, de la corrosion ou des rayures. Ne roulez jamais avec la tige sortie au-delà du repère d'insertion minimale inscrit dessus."
+      },
+      "de": {
+        "name": "Sattelstütze",
+        "aliases": [
+          "Stütze",
+          "Sattelkerze"
+        ],
+        "summary": "Das Rohr, das den Sattel mit dem Rahmen verbindet und seine Höhe bestimmt.",
+        "role": "Steckt im Sitzrohr und wird von einer Klemme fixiert, sodass du die Sattelhöhe einstellen kannst. Die Klemmung am oberen Ende bestimmt außerdem Neigung und Längsposition des Sattels.",
+        "location": "Zwischen Sattel und oberem Ende des Sitzrohrs.",
+        "wear": "Achte auf Rutschen, Knarzen, Korrosion oder Riefen. Fahre nie, wenn die Stütze über die aufgedruckte Markierung für die Mindesteinstecktiefe hinaus herausgezogen ist."
+      },
+      "es": {
+        "name": "Tija de sillín",
+        "aliases": [
+          "Tija",
+          "Poste de asiento"
+        ],
+        "summary": "El tubo que une el sillín al cuadro y fija su altura.",
+        "role": "Se desliza dentro del tubo del sillín y se fija con una abrazadera, lo que permite ajustar la altura del sillín. La sujeción de su parte superior también fija el ángulo del sillín y su posición hacia delante o hacia atrás.",
+        "location": "Entre el sillín y la parte superior del tubo del sillín.",
+        "wear": "Fíjate en si resbala, cruje, tiene corrosión o rayas. Nunca circules con la tija por encima de la marca de inserción mínima impresa en ella."
+      }
+    }
+  },
+  {
+    "id": "saddle",
+    "related": [
+      "seatpost",
+      "dropper-post"
+    ],
+    "tools": [
+      "hex-keys",
+      "multi-tool"
+    ],
+    "text": {
+      "en": {
+        "name": "Saddle",
+        "aliases": [
+          "Seat"
+        ],
+        "summary": "The seat, which supports you through your sit bones.",
+        "role": "Takes part of your weight and lets you pedal efficiently. Two rails underneath clamp to the seatpost, and the best shape and width depend on your body.",
+        "location": "On top of the seatpost.",
+        "wear": "Look for torn covers, sagging, or bent or cracked rails. Replace it if the shape has collapsed or it has become uncomfortable."
+      },
+      "it": {
+        "name": "Sella",
+        "aliases": [
+          "Sellino"
+        ],
+        "summary": "Il sedile, che ti sostiene attraverso le ossa ischiatiche.",
+        "role": "Regge parte del tuo peso e ti permette di pedalare in modo efficiente. I due binari sotto la sella si fissano al reggisella e la forma e la larghezza migliori dipendono dal tuo corpo.",
+        "location": "In cima al reggisella.",
+        "wear": "Cerca rivestimenti strappati, cedimenti o binari piegati o crepati. Sostituiscila se la forma ha ceduto o se è diventata scomoda."
+      },
+      "fr": {
+        "name": "Selle",
+        "aliases": [
+          "Siège"
+        ],
+        "summary": "Le siège, qui vous soutient au niveau des ischions.",
+        "role": "Supporte une partie de votre poids et vous permet de pédaler efficacement. Deux rails en dessous se fixent à la tige de selle, et la meilleure forme et largeur dépendent de votre morphologie.",
+        "location": "Au sommet de la tige de selle.",
+        "wear": "Cherchez un revêtement déchiré, un affaissement ou des rails tordus ou fissurés. Remplacez-la si sa forme s'est affaissée ou si elle est devenue inconfortable."
+      },
+      "de": {
+        "name": "Sattel",
+        "aliases": [
+          "Sitz",
+          "Fahrradsattel"
+        ],
+        "summary": "Der Sitz, der dich an den Sitzknochen stützt.",
+        "role": "Trägt einen Teil deines Gewichts und lässt dich effizient treten. Zwei Streben an der Unterseite werden an der Sattelstütze geklemmt, und Form und Breite richten sich am besten nach deinem Körper.",
+        "location": "Oben auf der Sattelstütze.",
+        "wear": "Achte auf einen eingerissenen Bezug, Durchhängen oder verbogene oder gerissene Streben. Tausche ihn, wenn seine Form nachgegeben hat oder er unbequem geworden ist."
+      },
+      "es": {
+        "name": "Sillín",
+        "aliases": [
+          "Asiento",
+          "Silla"
+        ],
+        "summary": "El asiento, que te sostiene por los isquiones.",
+        "role": "Soporta parte de tu peso y te permite pedalear con eficacia. Dos raíles inferiores se sujetan a la tija, y la forma y la anchura ideales dependen de tu cuerpo.",
+        "location": "Encima de la tija de sillín.",
+        "wear": "Busca fundas rotas, hundimientos o raíles doblados o agrietados. Cámbialo si ha perdido la forma o se ha vuelto incómodo."
+      }
+    }
+  }
+]

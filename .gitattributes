@@ -1,0 +1,13 @@
+# Normalize line endings, so that diffs stay clean across operating systems.
+* text=auto eol=lf
+
+# Binary files
+*.png binary
+*.jpg binary
+*.woff binary
+*.woff2 binary
+
+# Generated files: collapsed in diffs, and left out of language statistics.
+bun.lock linguist-generated=true
+public/previews/** linguist-generated=true
+public/screenshots/** linguist-generated=true

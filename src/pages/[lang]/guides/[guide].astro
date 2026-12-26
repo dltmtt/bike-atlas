@@ -1,0 +1,166 @@
+---
+import Base from '../../../layouts/Base.astro';
+import { Plate } from '../../../components/Plate';
+import { GuideDrawing } from '../../../art/guides';
+import { ToolDrawing } from '../../../art/tools';
+import { getGuide, getPart, getTool, guides } from '../../../data/catalog';
+import { guideHref, locales, partHref, strings, toolHref, type Locale } from '../../../i18n';
+import { localeNames } from '../../../i18n/locales';
+
+export const getStaticPaths = () =>
+  locales.flatMap((lang) => guides.map((guide) => ({ params: { lang, guide: guide.id } })));
+
+const lang = Astro.params.lang as Locale;
+const id = Astro.params.guide!;
+const t = strings[lang];
+const guide = getGuide(id);
+const text = guide.text[lang];
+const difficulty = { easy: t.guideEasy, medium: t.guideMedium, hard: t.guideHard };
+const order = guides.findIndex((g) => g.id === id);
+const prev = guides[order - 1];
+const next = guides[order + 1];
+const others = locales.filter((l) => l !== lang);
+const videoUrl = `https://www.youtube.com/results?search_query=${encodeURIComponent(text.videoQuery)}`;
+const pad = (n: number) => String(n).padStart(2, '0');
+---
+
+<Base lang={lang} title={text.title} description={text.summary} preview={`guides-${id}`} ogType="article">
+  <article class="part-page">
+    <header class="part-head">
+      <nav aria-label={t.guidesNav} class="crumbs">
+        <a href={`/${lang}/guides/`}>{t.allGuides}</a>
+      </nav>
+      <h1>{text.title}</h1>
+      <p class="part-summary">{text.summary}</p>
+      <dl class="guide-facts">
+        <div>
+          <dt>{t.guideDifficulty}</dt>
+          <dd>{difficulty[guide.difficulty]}</dd>
+        </div>
+        <div>
+          <dt>{t.guideTime}</dt>
+          <dd>{t.guideMinutes.replace('{n}', String(guide.minutes))}</dd>
+        </div>
+        <div>
+          <dt>{t.guideApplies}</dt>
+          <dd>{guide.bikes.map((b) => t.bikes[b].name).join(', ')}</dd>
+        </div>
+        <div>
+          <dt>{t.guideSteps}</dt>
+          <dd>{text.steps.length}</dd>
+        </div>
+      </dl>
+    </header>
+
+    <div class="guide-intro">
+      <section>
+        <h2>{t.guideTools}</h2>
+        <ul class="tool-mini">
+          {guide.tools.map((tool) => (
+            <li>
+              <a href={toolHref(lang, tool)}>
+                <ToolDrawing id={tool} />
+                <span>{getTool(tool).text[lang].name}</span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      </section>
+      {guide.supplies.length > 0 && (
+        <section>
+          <h2>{t.guideSupplies}</h2>
+          <ul class="supply-list">
+            {guide.supplies.map((supply) => (
+              <li>
+                <a href={toolHref(lang, supply.id)}>
+                  <ToolDrawing id={supply.id} />
+                  <span>
+                    <strong>{getTool(supply.id).text[lang].name}</strong>
+                    {supply.why[lang]}
+                  </span>
+                </a>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
+      <section>
+        <h2>{t.guideParts}</h2>
+        <ul class="related">
+          {guide.parts.map((part) => (
+            <li>
+              <a href={partHref(lang, part)}>{getPart(part).text[lang].name}</a>
+            </li>
+          ))}
+        </ul>
+      </section>
+    </div>
+
+    <h2 class="steps-heading">{t.guideSteps}</h2>
+    <ol class="steps">
+      {guide.steps.map((step, i) => {
+        const words = text.steps[i]!;
+        const { figure } = step;
+        return (
+          <li class="step">
+            <figure class="step-figure">
+              {figure.type === 'art' && <GuideDrawing id={figure.id} label={words.title} lang={lang} />}
+              {figure.type === 'tool' && <ToolDrawing id={figure.id} label={getTool(figure.id).text[lang].name} />}
+              {figure.type === 'scene' && (
+                <Plate
+                  sceneId={figure.scene}
+                  label={figure.parts.map((part) => getPart(part).text[lang].name).join(', ')}
+                  parts={[]}
+                  highlight={figure.parts}
+                  isStatic
+                />
+              )}
+            </figure>
+            <div class="step-text">
+              <p class="step-no">
+                {t.guideStep} {pad(i + 1)}
+              </p>
+              <h3>{words.title}</h3>
+              <p>{words.body}</p>
+            </div>
+          </li>
+        );
+      })}
+    </ol>
+
+    <section class="guide-extra">
+      <h2>{t.guideVideos}</h2>
+      <p>
+        <a class="external" href={videoUrl} target="_blank" rel="noopener noreferrer">
+          {t.guideVideoLink}
+        </a>
+      </p>
+      <p class="note">{t.guideVideoNote}</p>
+      <p class="note">{t.guideDisclaimer}</p>
+      <p class="note other-names">
+        {others.map((l) => (
+          <a href={guideHref(l, id)} lang={l} hreflang={l}>
+            <b>{localeNames[l]}:</b> {guide.text[l].title}
+          </a>
+        ))}
+      </p>
+    </section>
+
+    <nav class="pager" aria-label={t.allGuides}>
+      {prev ? (
+        <a rel="prev" href={guideHref(lang, prev.id)}>
+          <small>{t.previousGuide}</small>
+          {prev.text[lang].title}
+        </a>
+      ) : (
+        <span />
+      )}
+      {next && (
+        <a rel="next" href={guideHref(lang, next.id)}>
+          <small>{t.nextGuide}</small>
+          {next.text[lang].title}
+        </a>
+      )}
+    </nav>
+  </article>
+</Base>

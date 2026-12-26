@@ -1,0 +1,136 @@
+---
+import Base from '../../../layouts/Base.astro';
+import { Plate } from '../../../components/Plate';
+import { ToolDrawing } from '../../../art/tools';
+import { bikeSceneId } from '../../../art/scenes';
+import { bikeOrder, bikeParts, getTool, guidesForTool, partsUsingTool, tools } from '../../../data/catalog';
+import { guideHref, locales, partHref, strings, toolHref, type Locale } from '../../../i18n';
+import { localeNames } from '../../../i18n/locales';
+
+export const getStaticPaths = () =>
+  locales.flatMap((lang) => tools.map((tool) => ({ params: { lang, tool: tool.id } })));
+
+const lang = Astro.params.lang as Locale;
+const id = Astro.params.tool!;
+const t = strings[lang];
+const tool = getTool(id);
+const text = tool.text[lang];
+const usedOn = partsUsingTool(id);
+const order = tools.findIndex((x) => x.id === id);
+const prev = tools[order - 1];
+const next = tools[order + 1];
+const others = locales.filter((l) => l !== lang);
+const toolGuides = guidesForTool(id);
+const matches = (b: (typeof bikeOrder)[number]) => usedOn.filter((p) => bikeParts(b).includes(p.id)).length;
+const bestBike = bikeOrder.toSorted((a, b) => matches(b) - matches(a))[0]!;
+---
+
+<Base lang={lang} title={text.name} description={text.summary} preview={`tools-${id}`}>
+  <article class="part-page">
+    <header class="part-head">
+      <nav aria-label={t.toolsNav} class="crumbs">
+        <a href={`/${lang}/tools/`}>{t.allTools}</a>
+      </nav>
+      <h1>{text.name}</h1>
+      <p class="part-summary">{text.summary}</p>
+    </header>
+
+    <div class="part-grid">
+      <div class="part-side">
+        <div class="tool-hero">
+          <ToolDrawing id={id} label={`${text.name}: ${text.summary}`} />
+        </div>
+        <dl class="names">
+          {text.aliases.length > 0 && (
+            <div>
+              <dt>{t.alsoCalled}</dt>
+              <dd>
+                <ul class="alias-list">
+                  {text.aliases.map((a) => (
+                    <li>{a}</li>
+                  ))}
+                </ul>
+              </dd>
+            </div>
+          )}
+          <div>
+            <dt>{t.otherLanguages}</dt>
+            <dd class="other-names">
+              {others.map((l) => (
+                <a href={toolHref(l, id)} lang={l} hreflang={l}>
+                  <b>{localeNames[l]}:</b> {tool.text[l].name}
+                </a>
+              ))}
+            </dd>
+          </div>
+        </dl>
+      </div>
+      <div class="part-body">
+        <section>
+          <h2>{t.toolUse}</h2>
+          <p>{text.use}</p>
+        </section>
+        <section>
+          <h2>{t.toolTip}</h2>
+          <p>{text.tip}</p>
+        </section>
+        {(usedOn.length > 0 || tool.level !== 'supply') && (
+          <section>
+            <h2>{t.usedOn}</h2>
+            {usedOn.length > 0 ? (
+              <ul class="related">
+                {usedOn.map((p) => (
+                  <li>
+                    <a href={partHref(lang, p.id)}>{p.text[lang].name}</a>
+                  </li>
+                ))}
+              </ul>
+            ) : (
+              <p>{t.everyJob}</p>
+            )}
+          </section>
+        )}
+        {toolGuides.length > 0 && (
+          <section>
+            <h2>{t.guidesForItem}</h2>
+            <ul class="guide-links">
+              {toolGuides.map((g) => (
+                <li>
+                  <a href={guideHref(lang, g.id)}>{g.text[lang].title}</a>
+                </li>
+              ))}
+            </ul>
+          </section>
+        )}
+        {usedOn.length > 0 && (
+          <figure class="plate">
+            <Plate
+              sceneId={bikeSceneId(bestBike)}
+              label={`${t.whereUsed}: ${usedOn.map((p) => p.text[lang].name).join(', ')}`}
+              parts={[]}
+              highlight={usedOn.map((p) => p.id).filter((p) => bikeParts(bestBike).includes(p))}
+              isStatic
+            />
+          </figure>
+        )}
+      </div>
+    </div>
+
+    <nav class="pager" aria-label={t.allTools}>
+      {prev ? (
+        <a rel="prev" href={toolHref(lang, prev.id)}>
+          <small>{t.previousTool}</small>
+          {prev.text[lang].name}
+        </a>
+      ) : (
+        <span />
+      )}
+      {next && (
+        <a rel="next" href={toolHref(lang, next.id)}>
+          <small>{t.nextTool}</small>
+          {next.text[lang].name}
+        </a>
+      )}
+    </nav>
+  </article>
+</Base>

@@ -1,0 +1,12 @@
+---
+import BikePage from '../../../components/BikePage.astro';
+import type { BikeId } from '../../../data/schema';
+import { locales, type Locale } from '../../../i18n';
+
+// The road bike is the home page, so it has no page here.
+export const getStaticPaths = () =>
+  locales.flatMap((lang) => ['city', 'mountain'].map((bike) => ({ params: { lang, bike } })));
+const { lang, bike } = Astro.params;
+---
+
+<BikePage lang={lang as Locale} bike={bike as BikeId} />

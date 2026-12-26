@@ -1,0 +1,201 @@
+---
+import Base from '../../../layouts/Base.astro';
+import { Plate } from '../../../components/Plate';
+import { FAR_SIDE_PARTS, HIDDEN_PARTS } from '../../../art/scenes';
+import { MeasureDrawing } from '../../../art/measure';
+import { ToolDrawing } from '../../../art/tools';
+import { bikeSceneId } from '../../../art/scenes';
+import {
+  allPartOrder,
+  areaOfPart,
+  bikesWithPart,
+  getPart,
+  getTool,
+  guidesForPart,
+  ordering,
+  parts,
+} from '../../../data/catalog';
+import {
+  areaHref,
+  areaNames,
+  bikeHref,
+  locales,
+  guideHref,
+  partHref,
+  strings,
+  toolHref,
+  type Locale,
+} from '../../../i18n';
+import { localeNames } from '../../../i18n/locales';
+
+export const getStaticPaths = () => locales.flatMap((lang) => parts.map((p) => ({ params: { lang, part: p.id } })));
+
+const lang = Astro.params.lang as Locale;
+const id = Astro.params.part!;
+const t = strings[lang];
+const part = getPart(id);
+const text = part.text[lang];
+const onBikes = bikesWithPart(id);
+const bike = onBikes[0]!;
+const area = areaOfPart(bike, id);
+const order = allPartOrder.indexOf(id);
+const prev = allPartOrder[order - 1];
+const next = allPartOrder[order + 1];
+const others = locales.filter((l) => l !== lang);
+const partGuides = guidesForPart(id);
+const orderHelp = ordering[id]!;
+---
+
+<Base lang={lang} title={text.name} description={text.summary} preview={`parts-${id}`}>
+  <article class="part-page">
+    <header class="part-head">
+      <nav aria-label={t.wholeBike} class="crumbs">
+        <a href={bikeHref(lang, bike)}>{t.bikes[bike].name}</a>
+        <span aria-hidden="true">/</span>
+        <a href={areaHref(lang, bike, area)}>{areaNames[lang][area]}</a>
+      </nav>
+      <h1>{text.name}</h1>
+      <p class="part-summary">{text.summary}</p>
+    </header>
+
+    <div class="part-grid">
+      <div class="part-side">
+        <figure class="plate">
+          <Plate
+            sceneId={bikeSceneId(bike, area)}
+            label={`${text.name}: ${text.location}`}
+            parts={[]}
+            active={id}
+            isStatic
+          />
+        </figure>
+        <dl class="names">
+          <div>
+            <dt>{t.onBikes}</dt>
+            <dd class="other-names">
+              {onBikes.map((b) => (
+                <a href={`${bikeHref(lang, b)}?part=${id}`}>{t.bikes[b].name}</a>
+              ))}
+            </dd>
+          </div>
+          {text.aliases.length > 0 && (
+            <div>
+              <dt>{t.alsoCalled}</dt>
+              <dd>
+                <ul class="alias-list">
+                  {text.aliases.map((a) => (
+                    <li>{a}</li>
+                  ))}
+                </ul>
+              </dd>
+            </div>
+          )}
+          <div>
+            <dt>{t.otherLanguages}</dt>
+            <dd class="other-names">
+              {others.map((l) => (
+                <a href={partHref(l, id)} lang={l} hreflang={l}>
+                  <b>{localeNames[l]}:</b> {part.text[l].name}
+                </a>
+              ))}
+            </dd>
+          </div>
+        </dl>
+      </div>
+      <div class="part-body">
+        <section>
+          <h2>{t.role}</h2>
+          <p>{text.role}</p>
+        </section>
+        <section>
+          <h2>{t.location}</h2>
+          <p>{text.location}</p>
+          {FAR_SIDE_PARTS.includes(id) && <p class="note">{t.farSideNote}</p>}
+          {HIDDEN_PARTS.includes(id) && <p class="note">{t.hiddenNote}</p>}
+        </section>
+        <section>
+          <h2>{t.wear}</h2>
+          <p>{text.wear}</p>
+        </section>
+        {partGuides.length > 0 && (
+          <section>
+            <h2>{t.guidesForItem}</h2>
+            <ul class="guide-links">
+              {partGuides.map((g) => (
+                <li>
+                  <a href={guideHref(lang, g.id)}>{g.text[lang].title}</a>
+                </li>
+              ))}
+            </ul>
+          </section>
+        )}
+        {part.tools.length > 0 && (
+          <section>
+            <h2>{t.toolsNeeded}</h2>
+            <p class="note">{t.toolsVary}</p>
+            <ul class="tool-mini">
+              {part.tools.map((id) => (
+                <li>
+                  <a href={toolHref(lang, id)}>
+                    <ToolDrawing id={id} />
+                    <span>{getTool(id).text[lang].name}</span>
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </section>
+        )}
+        <section>
+          <h2>{t.related}</h2>
+          <ul class="related">
+            {part.related.map((r) => (
+              <li>
+                <a href={partHref(lang, r)}>{getPart(r).text[lang].name}</a>
+              </li>
+            ))}
+          </ul>
+        </section>
+      </div>
+    </div>
+
+    <section class="order-box" id="ordering">
+      <div class="order-head">
+        <h2>{t.orderTitle}</h2>
+        <p>{t.orderIntro}</p>
+      </div>
+      <div class:list={['order-body', { 'order-plain': !orderHelp.art }]}>
+        {orderHelp.art && (
+          <figure class="order-figure">
+            <MeasureDrawing id={orderHelp.art} label={`${t.orderTitle}: ${text.name}`} lang={lang} />
+          </figure>
+        )}
+        <dl class="order-checks">
+          {orderHelp[lang].map((check) => (
+            <div>
+              <dt>{check.name}</dt>
+              <dd>{check.how}</dd>
+            </div>
+          ))}
+        </dl>
+      </div>
+      <p class="order-tip">{t.orderTip}</p>
+    </section>
+
+    <nav class="pager" aria-label={t.partsHeading}>
+      {prev ? (
+        <a rel="prev" href={partHref(lang, prev)}>
+          <small>{t.previous}</small>
+          {getPart(prev).text[lang].name}
+        </a>
+      ) : (
+        <span></span>
+      )}
+      {next && (
+        <a rel="next" href={partHref(lang, next)}>
+          <small>{t.next}</small>
+          {getPart(next).text[lang].name}
+        </a>
+      )}
+    </nav>
+  </article>
+</Base>

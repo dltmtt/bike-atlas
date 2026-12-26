@@ -1,0 +1,23 @@
+---
+import NotFoundPage from '../components/NotFoundPage.astro';
+import { defaultLocale, locales } from '../i18n/locales';
+---
+
+<NotFoundPage lang={defaultLocale}>
+  <script is:inline slot="head" define:vars={{ locales, defaultLocale }}>
+    // Hosts serve this one file for every missing page, so it sends visitors to their own language.
+    // It stays put on a not-found page, which only ends up here when that page is not saved offline.
+    (function () {
+      if (/\/not-found\/?$/.test(location.pathname)) return;
+      var saved = null;
+      try {
+        saved = localStorage.getItem('lang');
+      } catch (e) {}
+      var prefix = (location.pathname.match(/^\/([a-z]{2})(\/|$)/) || [])[1];
+      var lang = [prefix, saved, (navigator.language || '').slice(0, 2)].find(function (l) {
+        return locales.indexOf(l) >= 0;
+      });
+      if (lang && lang !== defaultLocale) location.replace('/' + lang + '/not-found/');
+    })();
+  </script>
+</NotFoundPage>

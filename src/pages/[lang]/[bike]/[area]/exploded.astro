@@ -1,0 +1,14 @@
+---
+import AreaPage from '../../../../components/AreaPage.astro';
+import { bikeOrder, bikes } from '../../../../data/catalog';
+import type { BikeId } from '../../../../data/schema';
+import { locales, type Locale } from '../../../../i18n';
+
+export const getStaticPaths = () =>
+  locales.flatMap((lang) =>
+    bikeOrder.flatMap((bike) => bikes[bike].map((a) => ({ params: { lang, bike, area: a.id } }))),
+  );
+const { lang, bike, area } = Astro.params;
+---
+
+<AreaPage lang={lang as Locale} bike={bike as BikeId} area={area!} exploded={true} />

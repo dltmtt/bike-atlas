@@ -1,0 +1,756 @@
+[
+  {
+    "id": "pedals",
+    "related": [
+      "crankset"
+    ],
+    "tools": [
+      "pedal-wrench",
+      "hex-keys"
+    ],
+    "text": {
+      "en": {
+        "name": "Pedals",
+        "aliases": [
+          "Clipless pedals",
+          "Flat pedals",
+          "SPD or Look pedals"
+        ],
+        "summary": "Where your feet push to drive the bike.",
+        "role": "Transfer your leg power into the cranks. Flat pedals work with any shoe, and clipless pedals lock onto a cleat on a cycling shoe.",
+        "location": "At the outer end of each crank arm.",
+        "wear": "Look for play or roughness when spinning them, and for worn cleats. The left pedal has a reverse thread, so it unscrews clockwise."
+      },
+      "it": {
+        "name": "Pedali",
+        "aliases": [
+          "Pedali a sgancio rapido",
+          "Pedali flat",
+          "Pedali SPD o Look"
+        ],
+        "summary": "Il punto in cui i piedi spingono per muovere la bici.",
+        "role": "Trasmettono la forza delle gambe alle pedivelle. I pedali flat funzionano con qualsiasi scarpa, quelli a sgancio si agganciano a una tacchetta sotto la scarpa da ciclismo.",
+        "location": "All'estremità esterna di ogni pedivella.",
+        "wear": "Controlla se hanno gioco o girano ruvidi e se le tacchette sono consumate. Il pedale sinistro ha il filetto inverso, quindi si svita in senso orario."
+      },
+      "fr": {
+        "name": "Pédales",
+        "aliases": [
+          "Pédales automatiques",
+          "Pédales plates",
+          "Pédales SPD ou Look"
+        ],
+        "summary": "Là où vos pieds poussent pour faire avancer le vélo.",
+        "role": "Transmettent la force de vos jambes aux manivelles. Les pédales plates s'utilisent avec toutes les chaussures, et les pédales automatiques se verrouillent sur une cale fixée à une chaussure de vélo.",
+        "location": "À l'extrémité extérieure de chaque manivelle.",
+        "wear": "Cherchez du jeu ou une rotation rugueuse quand vous les faites tourner, et des cales usées. La pédale gauche a un filetage inversé : elle se dévisse dans le sens des aiguilles d'une montre."
+      },
+      "de": {
+        "name": "Pedale",
+        "aliases": [
+          "Klickpedale",
+          "Plattformpedale oder Flatpedals",
+          "SPD- oder Look-Pedale"
+        ],
+        "summary": "Hier treten deine Füße und treiben das Fahrrad an.",
+        "role": "Übertragen die Kraft deiner Beine auf die Kurbeln. Plattformpedale funktionieren mit jedem Schuh, Klickpedale rasten an einer Schuhplatte (Cleat) am Radschuh ein.",
+        "location": "Am äußeren Ende jedes Kurbelarms.",
+        "wear": "Achte auf Spiel oder raues Laufen beim Drehen und auf abgenutzte Schuhplatten. Das linke Pedal hat ein Linksgewinde, es löst sich also im Uhrzeigersinn."
+      },
+      "es": {
+        "name": "Pedales",
+        "aliases": [
+          "Pedales automáticos",
+          "Pedales de plataforma",
+          "Pedales SPD o Look"
+        ],
+        "summary": "Donde empujan los pies para mover la bici.",
+        "role": "Transmiten la fuerza de las piernas a las bielas. Los pedales de plataforma sirven con cualquier calzado, y los automáticos se enganchan a una cala en la zapatilla de ciclismo.",
+        "location": "En el extremo exterior de cada biela.",
+        "wear": "Busca holgura o asperezas al girarlos, y calas gastadas. El pedal izquierdo tiene rosca inversa, así que se desenrosca en el sentido de las agujas del reloj."
+      }
+    }
+  },
+  {
+    "id": "crankset",
+    "related": [
+      "chainrings",
+      "bottom-bracket",
+      "pedals"
+    ],
+    "tools": [
+      "hex-keys",
+      "torque-wrench",
+      "crank-puller",
+      "adjustable-wrench"
+    ],
+    "text": {
+      "en": {
+        "name": "Crankset",
+        "aliases": [
+          "Chainset",
+          "Cranks",
+          "Crank arms (the two levers)"
+        ],
+        "summary": "The rotating assembly of crank arms and chainrings that your legs turn.",
+        "role": "Turns your pedaling into rotation that pulls the chain. It is made up of two crank arms plus the chainrings attached to the right-hand arm.",
+        "location": "At the bottom of the frame, on both sides of the bottom bracket.",
+        "wear": "A clicking sound or side-to-side movement can mean loose bolts or a worn bottom bracket. Check for cracks around the pedal hole and spider."
+      },
+      "it": {
+        "name": "Guarnitura",
+        "aliases": [
+          "Pedivelle (le due leve)"
+        ],
+        "summary": "L'insieme rotante di pedivelle e corone che muovi con le gambe.",
+        "role": "Trasforma la pedalata nella rotazione che tira la catena. È composta da due pedivelle e dalle corone fissate alla pedivella destra.",
+        "location": "In basso sul telaio, ai due lati del movimento centrale.",
+        "wear": "Un clic o un gioco laterale può indicare viti allentate o un movimento centrale usurato. Cerca crepe vicino al foro del pedale e sulla stella."
+      },
+      "fr": {
+        "name": "Pédalier",
+        "aliases": [
+          "Manivelles (les deux bras)",
+          "Pédalier complet"
+        ],
+        "summary": "L'ensemble rotatif de manivelles et de plateaux que vos jambes font tourner.",
+        "role": "Transforme votre coup de pédale en rotation qui tire la chaîne. Il se compose de deux manivelles et des plateaux fixés sur la manivelle droite.",
+        "location": "En bas du cadre, des deux côtés du boîtier de pédalier.",
+        "wear": "Un cliquetis ou un mouvement latéral peut indiquer des vis desserrées ou un boîtier de pédalier usé. Cherchez les fissures autour du trou de pédale et de l'étoile."
+      },
+      "de": {
+        "name": "Kurbelgarnitur",
+        "aliases": [
+          "Kurbelsatz",
+          "Kurbel",
+          "Kurbelarme (die beiden Hebel)"
+        ],
+        "summary": "Die drehende Einheit aus Kurbelarmen und Kettenblättern, die du mit den Beinen antreibst.",
+        "role": "Macht aus deinem Treten eine Drehbewegung, die die Kette zieht. Sie besteht aus zwei Kurbelarmen und den Kettenblättern am rechten Arm.",
+        "location": "Unten am Rahmen, auf beiden Seiten des Tretlagers.",
+        "wear": "Ein Klicken oder seitliches Spiel kann auf lose Schrauben oder ein verschlissenes Tretlager hinweisen. Prüfe den Bereich um das Pedalauge und den Kurbelstern auf Risse."
+      },
+      "es": {
+        "name": "Bielas",
+        "aliases": [
+          "Juego de bielas",
+          "Platos y bielas",
+          "Manivelas",
+          "Biela (cada uno de los dos brazos)"
+        ],
+        "summary": "El conjunto giratorio de bielas y platos que mueven tus piernas.",
+        "role": "Convierte tu pedaleo en el giro que tira de la cadena. Está formado por dos bielas y los platos fijados a la biela derecha.",
+        "location": "En la parte inferior del cuadro, a ambos lados del eje de pedalier.",
+        "wear": "Un clic o un movimiento lateral puede indicar tornillos flojos o un eje de pedalier desgastado. Busca grietas alrededor del agujero del pedal y de la araña."
+      }
+    }
+  },
+  {
+    "id": "chainrings",
+    "related": [
+      "crankset",
+      "chain",
+      "front-derailleur"
+    ],
+    "tools": [
+      "hex-keys",
+      "torx-keys"
+    ],
+    "text": {
+      "en": {
+        "name": "Chainrings",
+        "aliases": [
+          "Front rings",
+          "Front gears",
+          "Chainwheels"
+        ],
+        "summary": "The large toothed rings at the front that pull the chain.",
+        "role": "Drive the chain as the cranks turn. Road bikes usually have two: the bigger ring is for speed and the smaller one for climbing. City and many mountain bikes have just one.",
+        "location": "On the right side of the bike, attached to the right crank arm.",
+        "wear": "Look for teeth that are hooked or pointed like a shark's fin, or chain skipping."
+      },
+      "it": {
+        "name": "Corone",
+        "aliases": [
+          "Corona",
+          "Ingranaggi anteriori",
+          "Moltipliche"
+        ],
+        "summary": "Le grandi ruote dentate anteriori che tirano la catena.",
+        "role": "Muovono la catena quando giri le pedivelle. Le bici da strada ne hanno di solito due: la più grande per la velocità e la più piccola per le salite. Le bici da città e molte mountain bike ne hanno una sola.",
+        "location": "Sul lato destro della bici, fissate alla pedivella destra.",
+        "wear": "Cerca denti uncinati o appuntiti, simili a una pinna di squalo, oppure salti della catena."
+      },
+      "fr": {
+        "name": "Plateaux",
+        "aliases": [
+          "Plateau",
+          "Grand plateau et petit plateau",
+          "Mono-plateau ou double plateau"
+        ],
+        "summary": "Les grandes roues dentées à l'avant qui tirent la chaîne.",
+        "role": "Entraînent la chaîne quand les manivelles tournent. Les vélos de route en ont généralement deux : le grand plateau pour la vitesse et le petit pour grimper. Les vélos de ville et beaucoup de VTT n'en ont qu'un.",
+        "location": "Sur le côté droit du vélo, fixés sur la manivelle droite.",
+        "wear": "Cherchez des dents crochues ou pointues comme un aileron de requin, ou une chaîne qui saute."
+      },
+      "de": {
+        "name": "Kettenblätter",
+        "aliases": [
+          "Blätter",
+          "Vordere Zahnräder",
+          "Kettenräder"
+        ],
+        "summary": "Die großen Zahnkränze vorne, die die Kette ziehen.",
+        "role": "Treiben die Kette an, wenn sich die Kurbeln drehen. Rennräder haben meist zwei: das größere für Tempo, das kleinere für Anstiege. Stadträder und viele Mountainbikes haben nur eines.",
+        "location": "Rechts am Fahrrad, am rechten Kurbelarm befestigt.",
+        "wear": "Achte auf Zähne, die hakenförmig oder spitz wie eine Haifischflosse sind, oder auf eine springende Kette."
+      },
+      "es": {
+        "name": "Platos",
+        "aliases": [
+          "Platos delanteros",
+          "Coronas",
+          "Catalinas"
+        ],
+        "summary": "Las grandes ruedas dentadas de delante que tiran de la cadena.",
+        "role": "Mueven la cadena al girar las bielas. Las bicis de carretera suelen llevar dos: el grande para la velocidad y el pequeño para subir. Las de ciudad y muchas de montaña llevan solo uno.",
+        "location": "En el lado derecho de la bici, fijados a la biela derecha.",
+        "wear": "Busca dientes en forma de gancho o puntiagudos como la aleta de un tiburón, o que la cadena salte."
+      }
+    }
+  },
+  {
+    "id": "bottom-bracket",
+    "related": [
+      "crankset",
+      "frame"
+    ],
+    "tools": [
+      "bottom-bracket-tool",
+      "torque-wrench",
+      "adjustable-wrench"
+    ],
+    "text": {
+      "en": {
+        "name": "Bottom bracket",
+        "aliases": [
+          "BB",
+          "BB cups",
+          "Press-fit or threaded BB"
+        ],
+        "summary": "The bearings inside the frame that let the cranks spin.",
+        "role": "Holds the axle of the crankset in the frame so that it rotates smoothly. Many incompatible standards exist, so it is a common part to order wrongly.",
+        "location": "In the shell where the seat tube, down tube and chain stays meet. Most of it is hidden by the crankset.",
+        "wear": "Look out for creaks while pedaling hard, rough rotation, or side-to-side play in the cranks."
+      },
+      "it": {
+        "name": "Movimento centrale",
+        "aliases": [
+          "Movimento",
+          "Calotte del movimento",
+          "Movimento press-fit o filettato"
+        ],
+        "summary": "I cuscinetti nel telaio che fanno girare le pedivelle.",
+        "role": "Tiene l'asse della guarnitura nel telaio e lo fa ruotare in modo fluido. Esistono molti standard incompatibili, quindi è un componente facile da ordinare sbagliato.",
+        "location": "Nella scatola dove si incontrano tubo sella, tubo obliquo e foderi orizzontali. È in gran parte nascosto dalla guarnitura.",
+        "wear": "Fai attenzione a scricchiolii sotto sforzo, rotazione ruvida o gioco laterale delle pedivelle."
+      },
+      "fr": {
+        "name": "Boîtier de pédalier",
+        "aliases": [
+          "Boîtier",
+          "Cuvettes de boîtier",
+          "Boîtier press-fit ou fileté"
+        ],
+        "summary": "Les roulements dans le cadre qui permettent aux manivelles de tourner.",
+        "role": "Maintient l'axe du pédalier dans le cadre pour qu'il tourne sans à-coups. Il existe de nombreux standards incompatibles : c'est donc une pièce qu'on commande souvent par erreur.",
+        "location": "Dans la boîte de pédalier, là où se rejoignent le tube de selle, le tube diagonal et les bases. Le pédalier en cache la plus grande partie.",
+        "wear": "Surveillez les craquements quand vous pédalez fort, une rotation rugueuse ou du jeu latéral dans les manivelles."
+      },
+      "de": {
+        "name": "Tretlager",
+        "aliases": [
+          "Innenlager",
+          "BB",
+          "Lagerschalen",
+          "Press-Fit- oder Gewinde-Tretlager"
+        ],
+        "summary": "Die Lager im Rahmen, in denen sich die Kurbeln drehen.",
+        "role": "Hält die Achse der Kurbelgarnitur im Rahmen, sodass sie sauber läuft. Es gibt viele inkompatible Standards, deshalb wird dieses Teil oft falsch bestellt.",
+        "location": "Im Tretlagergehäuse, wo Sitzrohr, Unterrohr und Kettenstreben zusammentreffen. Die Kurbelgarnitur verdeckt es größtenteils.",
+        "wear": "Achte auf Knarzen bei kräftigem Treten, rauen Lauf oder seitliches Spiel an den Kurbeln."
+      },
+      "es": {
+        "name": "Eje de pedalier",
+        "aliases": [
+          "Pedalier",
+          "BB",
+          "Cazoletas de pedalier",
+          "Centro",
+          "Pedalier press-fit o roscado"
+        ],
+        "summary": "Los rodamientos dentro del cuadro que permiten girar a las bielas.",
+        "role": "Sujeta el eje de las bielas en el cuadro para que gire con suavidad. Existen muchos estándares incompatibles entre sí, por lo que es una pieza que se suele pedir mal.",
+        "location": "En la caja donde se unen el tubo del sillín, el tubo diagonal y las vainas. Las bielas tapan la mayor parte.",
+        "wear": "Fíjate en crujidos al pedalear fuerte, giro áspero u holgura lateral en las bielas."
+      }
+    }
+  },
+  {
+    "id": "chain",
+    "related": [
+      "chainrings",
+      "cassette",
+      "rear-derailleur",
+      "hub-gear",
+      "chain-guard"
+    ],
+    "tools": [
+      "chain-checker",
+      "chain-tool",
+      "quick-link-pliers"
+    ],
+    "text": {
+      "en": {
+        "name": "Chain",
+        "aliases": [
+          "Bike chain",
+          "Quick link (its joining link)"
+        ],
+        "summary": "The loop of metal links that carries your power to the rear wheel.",
+        "role": "Transfers power from the chainrings to the rear wheel. On derailleur bikes it moves sideways across the cassette when you shift; on internal hub gears it runs in a straight line to a single sprocket.",
+        "location": "Running in a loop from the chainrings around the rear sprocket or cassette, and through the rear derailleur if the bike has one.",
+        "wear": "Chains stretch with use. Measure with a chain checker and replace the chain before it damages the cassette and chainrings; many makers suggest around 0.5-0.75% wear."
+      },
+      "it": {
+        "name": "Catena",
+        "aliases": [
+          "Falsa maglia (la maglia di giunzione)"
+        ],
+        "summary": "L'anello di maglie metalliche che porta la tua forza alla ruota posteriore.",
+        "role": "Trasferisce la forza dalle corone alla ruota posteriore. Sulle bici con cambio esterno si sposta lateralmente sul pacco pignoni; sui cambi nel mozzo gira dritta verso un singolo pignone.",
+        "location": "Forma un anello dalle corone fino al pignone o al pacco pignoni, passando per il cambio se presente.",
+        "wear": "Con l'uso le catene si allungano. Misurala con un calibro e sostituiscila prima che rovini pignoni e corone; molti produttori indicano un'usura intorno allo 0,5-0,75%."
+      },
+      "fr": {
+        "name": "Chaîne",
+        "aliases": [
+          "Chaîne de vélo",
+          "Maillon rapide (son maillon d'attache)"
+        ],
+        "summary": "La boucle de maillons métalliques qui transmet votre force à la roue arrière.",
+        "role": "Transmet la force des plateaux à la roue arrière. Sur un vélo à dérailleur, elle se déplace latéralement sur la cassette ; sur un moyeu à vitesses intégrées, elle file droit vers un pignon unique.",
+        "location": "Forme une boucle des plateaux au pignon ou à la cassette, en passant par le dérailleur arrière si le vélo en a un.",
+        "wear": "Les chaînes s'allongent à l'usage. Mesurez avec un testeur d'usure de chaîne et remplacez la chaîne avant qu'elle n'abîme la cassette et les plateaux ; beaucoup de fabricants conseillent de le faire vers 0,5 à 0,75 % d'usure."
+      },
+      "de": {
+        "name": "Kette",
+        "aliases": [
+          "Fahrradkette",
+          "Kettenschloss (das Verbindungsglied)"
+        ],
+        "summary": "Die Schleife aus Metallgliedern, die deine Kraft zum Hinterrad bringt.",
+        "role": "Überträgt die Kraft von den Kettenblättern ans Hinterrad. Bei Kettenschaltungen wandert sie seitlich über die Kassette; bei Nabenschaltungen läuft sie gerade zu einem einzelnen Ritzel.",
+        "location": "Läuft als Schleife von den Kettenblättern um das hintere Ritzel oder die Kassette und durch das Schaltwerk, falls vorhanden.",
+        "wear": "Ketten längen sich mit der Zeit. Miss mit einer Kettenverschleißlehre und tausche die Kette, bevor sie Kassette und Kettenblätter beschädigt. Viele Hersteller empfehlen das bei etwa 0,5 bis 0,75 % Verschleiß."
+      },
+      "es": {
+        "name": "Cadena",
+        "aliases": [
+          "Cadena de bici",
+          "Eslabón rápido (su eslabón de unión)"
+        ],
+        "summary": "El circuito de eslabones metálicos que lleva tu fuerza a la rueda trasera.",
+        "role": "Transmite la fuerza de los platos a la rueda trasera. En bicis con cambio externo se desplaza lateralmente por el cassette; en cambios internos va recta hasta un solo piñón.",
+        "location": "Forma un circuito desde los platos hasta el piñón o el cassette, pasando por el cambio trasero si la bici lo lleva.",
+        "wear": "Las cadenas se estiran con el uso. Mide con un medidor de desgaste de cadena y cámbiala antes de que dañe el cassette y los platos; muchos fabricantes recomiendan hacerlo hacia un 0,5-0,75 % de desgaste."
+      }
+    }
+  },
+  {
+    "id": "cassette",
+    "related": [
+      "chain",
+      "hub",
+      "rear-derailleur"
+    ],
+    "tools": [
+      "lockring-tool",
+      "chain-whip",
+      "adjustable-wrench"
+    ],
+    "text": {
+      "en": {
+        "name": "Cassette",
+        "aliases": [
+          "Rear cogs",
+          "Sprockets",
+          "Rear gears"
+        ],
+        "summary": "The stack of toothed cogs on the rear wheel.",
+        "role": "Gives you your range of gears. Larger cogs make climbing easier, while smaller cogs are for going fast.",
+        "location": "On the right side of the rear wheel's hub.",
+        "wear": "Look for a chain that skips under load, especially after fitting a new chain, and hooked teeth."
+      },
+      "it": {
+        "name": "Pacco pignoni",
+        "aliases": [
+          "Cassetta",
+          "Pignoni",
+          "Scala pignoni"
+        ],
+        "summary": "La serie di ingranaggi dentati sulla ruota posteriore.",
+        "role": "Ti offre la gamma di rapporti. I pignoni grandi rendono più facili le salite, quelli piccoli servono per andare veloce.",
+        "location": "Sul lato destro del mozzo posteriore.",
+        "wear": "Fai attenzione se la catena salta sotto sforzo, specie dopo averla sostituita, e ai denti uncinati."
+      },
+      "fr": {
+        "name": "Cassette",
+        "aliases": [
+          "Pignons",
+          "Pignons arrière",
+          "Cassette de pignons"
+        ],
+        "summary": "L'empilement de pignons dentés sur la roue arrière.",
+        "role": "Vous donne votre plage de vitesses. Les grands pignons facilitent la montée et les petits servent à rouler vite.",
+        "location": "Sur le côté droit du moyeu de la roue arrière.",
+        "wear": "Surveillez une chaîne qui saute quand vous appuyez fort, surtout après le montage d'une chaîne neuve, et des dents crochues."
+      },
+      "de": {
+        "name": "Kassette",
+        "aliases": [
+          "Ritzelpaket",
+          "Ritzel",
+          "Hintere Gänge"
+        ],
+        "summary": "Der Stapel aus Ritzeln am Hinterrad.",
+        "role": "Gibt dir deine Gangbreite. Größere Ritzel machen das Bergauffahren leichter, kleinere sind für hohes Tempo.",
+        "location": "Rechts an der Hinterradnabe.",
+        "wear": "Achte auf eine Kette, die unter Last springt, vor allem nach dem Einbau einer neuen Kette, und auf hakenförmige Zähne."
+      },
+      "es": {
+        "name": "Cassette",
+        "aliases": [
+          "Casete",
+          "Piñones",
+          "Piñonera",
+          "Marchas traseras"
+        ],
+        "summary": "El conjunto de piñones dentados de la rueda trasera.",
+        "role": "Te da la gama de marchas. Los piñones grandes facilitan las subidas y los pequeños son para ir rápido.",
+        "location": "En el lado derecho del buje de la rueda trasera.",
+        "wear": "Fíjate en si la cadena salta al hacer fuerza, sobre todo después de poner una cadena nueva, y en si hay dientes en forma de gancho."
+      }
+    }
+  },
+  {
+    "id": "front-derailleur",
+    "related": [
+      "chainrings",
+      "chain",
+      "shift-cable"
+    ],
+    "tools": [
+      "hex-keys",
+      "screwdrivers",
+      "cable-cutters"
+    ],
+    "text": {
+      "en": {
+        "name": "Front derailleur",
+        "aliases": [
+          "Front mech",
+          "FD"
+        ],
+        "summary": "The guide that moves the chain between the front chainrings.",
+        "role": "A metal cage around the chain pushes it sideways to change between the chainrings.",
+        "location": "On the seat tube, just above the chainrings.",
+        "wear": "If it is rubbing, or if shifting is slow, it usually needs adjusting rather than replacing."
+      },
+      "it": {
+        "name": "Deragliatore",
+        "aliases": [
+          "Deragliatore anteriore",
+          "Deragliatore a fascetta o a saldare"
+        ],
+        "summary": "La guida che sposta la catena tra le corone anteriori.",
+        "role": "Una gabbia metallica intorno alla catena la spinge lateralmente per passare da una corona all'altra.",
+        "location": "Sul tubo sella, appena sopra le corone.",
+        "wear": "Se sfrega o cambia lentamente, di solito va regolato e non sostituito."
+      },
+      "fr": {
+        "name": "Dérailleur avant",
+        "aliases": [
+          "Dérailleur de plateaux",
+          "Dérailleur AV"
+        ],
+        "summary": "Le guide qui déplace la chaîne entre les plateaux.",
+        "role": "Une chape métallique autour de la chaîne la pousse sur le côté pour passer d'un plateau à l'autre.",
+        "location": "Sur le tube de selle, juste au-dessus des plateaux.",
+        "wear": "S'il frotte ou si le passage est lent, il a généralement besoin d'un réglage et non d'un remplacement."
+      },
+      "de": {
+        "name": "Umwerfer",
+        "aliases": [
+          "Kettenumwerfer",
+          "FD"
+        ],
+        "summary": "Die Führung, die die Kette zwischen den vorderen Kettenblättern bewegt.",
+        "role": "Ein Metallkäfig um die Kette drückt sie seitlich von einem Kettenblatt aufs andere.",
+        "location": "Am Sitzrohr, direkt über den Kettenblättern.",
+        "wear": "Wenn er schleift oder langsam schaltet, muss er meist nur eingestellt und nicht getauscht werden."
+      },
+      "es": {
+        "name": "Desviador",
+        "aliases": [
+          "Desviador delantero",
+          "Cambio delantero",
+          "Descarrilador delantero",
+          "FD"
+        ],
+        "summary": "La guía que mueve la cadena entre los platos.",
+        "role": "Una jaula metálica alrededor de la cadena la empuja de lado para pasar de un plato a otro.",
+        "location": "En el tubo del sillín, justo encima de los platos.",
+        "wear": "Si roza o cambia despacio, normalmente hay que ajustarlo, no cambiarlo."
+      }
+    }
+  },
+  {
+    "id": "rear-derailleur",
+    "related": [
+      "derailleur-hanger",
+      "chain",
+      "cassette",
+      "shift-cable",
+      "jockey-wheels",
+      "barrel-adjuster"
+    ],
+    "tools": [
+      "hex-keys",
+      "screwdrivers",
+      "cable-cutters"
+    ],
+    "text": {
+      "en": {
+        "name": "Rear derailleur",
+        "aliases": [
+          "Rear mech",
+          "RD",
+          "Jockey wheels (its two small pulleys)",
+          "Pulley wheels"
+        ],
+        "summary": "The mechanism that moves the chain across the cassette and keeps it tight.",
+        "role": "Moves the chain from cog to cog when you shift. Its spring-loaded cage and two small pulleys, called jockey wheels, also take up slack in the chain.",
+        "location": "Hanging below the right side of the rear axle.",
+        "wear": "Look for worn jockey wheel teeth, or a bent cage. If shifting goes wrong after a fall, check the hanger first."
+      },
+      "it": {
+        "name": "Cambio",
+        "aliases": [
+          "Deragliatore posteriore",
+          "Cambio posteriore",
+          "Rotelline o pulegge (le due piccole ruote)"
+        ],
+        "summary": "Il meccanismo che sposta la catena sui pignoni e la tiene in tensione.",
+        "role": "Sposta la catena da un pignone all'altro quando cambi. La gabbia a molla e le due piccole rotelline recuperano anche il lasco della catena.",
+        "location": "Sotto il lato destro dell'asse posteriore.",
+        "wear": "Cerca denti delle rotelline consumati o una gabbia piegata. Se dopo una caduta il cambio funziona male, controlla prima il forcellino."
+      },
+      "fr": {
+        "name": "Dérailleur arrière",
+        "aliases": [
+          "Dérailleur AR",
+          "Galets de dérailleur (ses deux petites roues)",
+          "Galets"
+        ],
+        "summary": "Le mécanisme qui déplace la chaîne sur la cassette et la maintient tendue.",
+        "role": "Déplace la chaîne de pignon en pignon quand vous changez de vitesse. Sa chape à ressort et ses deux petites roues, les galets, rattrapent aussi le mou de la chaîne.",
+        "location": "Suspendu sous le côté droit de l'axe arrière.",
+        "wear": "Cherchez des dents de galets usées ou une chape tordue. Si les vitesses passent mal après une chute, vérifiez d'abord la patte."
+      },
+      "de": {
+        "name": "Schaltwerk",
+        "aliases": [
+          "Hinteres Schaltwerk",
+          "RD",
+          "Schaltröllchen (die zwei kleinen Rollen)",
+          "Schaltrollen"
+        ],
+        "summary": "Der Mechanismus, der die Kette über die Kassette bewegt und sie gespannt hält.",
+        "role": "Führt die Kette beim Schalten von Ritzel zu Ritzel. Sein gefederter Käfig und zwei kleine Rollen, die Schaltröllchen, nehmen außerdem den Durchhang der Kette auf.",
+        "location": "Hängt rechts unterhalb der Hinterachse.",
+        "wear": "Achte auf abgenutzte Zähne an den Schaltröllchen oder einen verbogenen Käfig. Schaltet es nach einem Sturz schlecht, prüfe zuerst das Schaltauge."
+      },
+      "es": {
+        "name": "Cambio trasero",
+        "aliases": [
+          "Cambio",
+          "Desviador trasero",
+          "Descarrilador trasero",
+          "RD",
+          "Roldanas (sus dos ruedecitas)",
+          "Poleas"
+        ],
+        "summary": "El mecanismo que mueve la cadena por el cassette y la mantiene tensa.",
+        "role": "Mueve la cadena de un piñón a otro cuando cambias. Su jaula con muelle y dos ruedecitas llamadas roldanas también recogen la cadena sobrante.",
+        "location": "Colgado por debajo del lado derecho del eje trasero.",
+        "wear": "Busca dientes de roldana gastados o una jaula doblada. Si el cambio falla después de una caída, revisa primero la patilla."
+      }
+    }
+  },
+  {
+    "id": "derailleur-hanger",
+    "related": [
+      "rear-derailleur",
+      "frame"
+    ],
+    "tools": [
+      "hex-keys",
+      "hanger-gauge"
+    ],
+    "text": {
+      "en": {
+        "name": "Derailleur hanger",
+        "aliases": [
+          "Mech hanger",
+          "Rear derailleur hanger",
+          "Dropout hanger"
+        ],
+        "summary": "A small replaceable plate that joins the rear derailleur to the frame.",
+        "role": "Designed to bend or break in a crash so the frame is not damaged. Hangers vary widely between bikes, so they are often specific to a frame.",
+        "location": "On the right side of the frame, next to the rear axle, between frame and derailleur.",
+        "wear": "A bent hanger causes poor shifting and can put the derailleur into the spokes."
+      },
+      "it": {
+        "name": "Forcellino del cambio",
+        "aliases": [
+          "Forcellino",
+          "Attacco cambio"
+        ],
+        "summary": "Una piccola piastra sostituibile che collega il cambio al telaio.",
+        "role": "È fatto per piegarsi o rompersi in caso di caduta, così il telaio non si danneggia. Varia molto da bici a bici, quindi spesso è specifico per un telaio.",
+        "location": "Sul lato destro del telaio, accanto all'asse posteriore, tra telaio e cambio.",
+        "wear": "Un forcellino piegato fa cambiare male e può mandare il cambio nei raggi."
+      },
+      "fr": {
+        "name": "Patte de dérailleur",
+        "aliases": [
+          "Patte de dérailleur arrière",
+          "Patte interchangeable",
+          "Patte fusible"
+        ],
+        "summary": "Une petite plaque remplaçable qui relie le dérailleur arrière au cadre.",
+        "role": "Conçue pour se tordre ou casser lors d'une chute afin que le cadre ne soit pas endommagé. Les pattes varient beaucoup d'un vélo à l'autre : elles sont souvent spécifiques à un cadre.",
+        "location": "Sur le côté droit du cadre, à côté de l'axe arrière, entre le cadre et le dérailleur.",
+        "wear": "Une patte tordue fait mal passer les vitesses et peut envoyer le dérailleur dans les rayons."
+      },
+      "de": {
+        "name": "Schaltauge",
+        "aliases": [
+          "Schaltwerksaufhängung",
+          "Schaltaugen-Adapter",
+          "Ausfallende mit Schaltauge"
+        ],
+        "summary": "Eine kleine, austauschbare Platte, die das Schaltwerk mit dem Rahmen verbindet.",
+        "role": "Ist so gebaut, dass es sich bei einem Sturz verbiegt oder bricht und der Rahmen unbeschädigt bleibt. Schaltaugen unterscheiden sich stark von Fahrrad zu Fahrrad und passen oft nur an einen bestimmten Rahmen.",
+        "location": "Rechts am Rahmen neben der Hinterachse, zwischen Rahmen und Schaltwerk.",
+        "wear": "Ein verbogenes Schaltauge sorgt für schlechtes Schalten und kann das Schaltwerk in die Speichen bringen."
+      },
+      "es": {
+        "name": "Patilla de cambio",
+        "aliases": [
+          "Patilla",
+          "Patilla del cambio trasero",
+          "Colgador del cambio",
+          "Patilla de puntera"
+        ],
+        "summary": "Una pequeña placa recambiable que une el cambio trasero al cuadro.",
+        "role": "Está pensada para doblarse o romperse en una caída para que no se dañe el cuadro. Hay muchísimos tipos, por lo que a menudo son específicas de cada cuadro.",
+        "location": "En el lado derecho del cuadro, junto al eje trasero, entre el cuadro y el cambio.",
+        "wear": "Una patilla doblada hace que el cambio funcione mal y puede meter el cambio trasero entre los radios."
+      }
+    }
+  },
+  {
+    "id": "shift-cable",
+    "related": [
+      "shift-brake-lever",
+      "shifter",
+      "front-derailleur",
+      "rear-derailleur",
+      "hub-gear",
+      "barrel-adjuster"
+    ],
+    "tools": [
+      "cable-cutters",
+      "hex-keys"
+    ],
+    "text": {
+      "en": {
+        "name": "Shift cable and housing",
+        "aliases": [
+          "Gear cable",
+          "Inner wire",
+          "Outer housing",
+          "Derailleur cable"
+        ],
+        "summary": "The wire and its outer sleeve that connect a shift lever to the gear mechanism.",
+        "role": "Pulling or releasing the wire operates a derailleur or an internal hub gear, while the housing guides it along the frame. Electronic groups use wires or wireless signals instead of a cable.",
+        "location": "From each shift lever, looping near the head tube, then along or inside the frame to the derailleur(s) or rear hub gear. Dashed lines on the drawing show the hidden sections.",
+        "wear": "Slow or imprecise shifting is the classic sign, along with frayed wire or cracked housing. Cables are cheap, so replace them when shifting becomes sluggish."
+      },
+      "it": {
+        "name": "Cavo e guaina del cambio",
+        "aliases": [
+          "Filo del cambio",
+          "Cavo interno",
+          "Guaina esterna"
+        ],
+        "summary": "Il filo e la sua guaina esterna che collegano il comando al meccanismo del cambio.",
+        "role": "Tirando o rilasciando il filo si azionano un cambio esterno, un deragliatore o un cambio nel mozzo, mentre la guaina lo guida lungo il telaio. I gruppi elettronici usano fili elettrici o segnali wireless al posto del cavo.",
+        "location": "Da ogni comando, con un'ansa vicino al tubo sterzo, poi lungo o dentro il telaio fino al cambio, al deragliatore o al mozzo posteriore. Le linee tratteggiate del disegno mostrano i tratti nascosti.",
+        "wear": "Il segnale tipico è una cambiata lenta o imprecisa, insieme a fili sfilacciati o guaine crepate. I cavi costano poco: sostituiscili quando il cambio diventa pigro."
+      },
+      "fr": {
+        "name": "Câble et gaine de dérailleur",
+        "aliases": [
+          "Câble de vitesses",
+          "Câble de dérailleur",
+          "Câble intérieur",
+          "Gaine extérieure"
+        ],
+        "summary": "Le câble et sa gaine extérieure qui relient la commande au mécanisme de vitesses.",
+        "role": "Tirer ou relâcher le câble actionne un dérailleur ou un moyeu à vitesses intégrées, et la gaine le guide le long du cadre. Les groupes électroniques utilisent des fils ou des signaux sans fil à la place d'un câble.",
+        "location": "De chaque commande, en boucle près de la douille de direction, puis le long ou à l'intérieur du cadre jusqu'au dérailleur ou au moyeu arrière. Les pointillés du dessin indiquent les sections cachées.",
+        "wear": "Un passage de vitesses lent ou imprécis est le signe classique, tout comme un câble effiloché ou une gaine fendue. Les câbles coûtent peu : remplacez-les dès que les vitesses passent lentement."
+      },
+      "de": {
+        "name": "Schaltzug und Außenhülle",
+        "aliases": [
+          "Schaltkabel",
+          "Innenzug",
+          "Außenhülle",
+          "Bowdenzug"
+        ],
+        "summary": "Der Drahtzug und seine Hülle, die den Schalthebel mit der Schaltung verbinden.",
+        "role": "Ziehst oder lockerst du den Zug, arbeitet das Schaltwerk, der Umwerfer oder die Nabenschaltung, und die Außenhülle führt ihn am Rahmen entlang. Elektronische Gruppen nutzen stattdessen Kabel oder Funksignale.",
+        "location": "Vom jeweiligen Schalthebel in einem Bogen am Steuerrohr vorbei, dann entlang oder innerhalb des Rahmens zum Schaltwerk, Umwerfer oder zur Nabenschaltung. Gestrichelte Linien auf der Zeichnung zeigen die verdeckten Abschnitte.",
+        "wear": "Langsames oder ungenaues Schalten ist das typische Zeichen, ebenso ausgefranste Züge oder rissige Außenhüllen. Züge sind günstig, tausche sie also, sobald das Schalten träge wird."
+      },
+      "es": {
+        "name": "Cable y funda de cambio",
+        "aliases": [
+          "Cable de cambio",
+          "Cable interior",
+          "Funda exterior",
+          "Cable del desviador",
+          "Guaya de cambio"
+        ],
+        "summary": "El cable y su funda exterior, que conectan el mando con el mecanismo del cambio.",
+        "role": "Al tirar del cable o soltarlo se acciona un cambio, un desviador o un buje de marchas internas, mientras la funda lo guía por el cuadro. Los grupos electrónicos usan cables eléctricos o señales inalámbricas en lugar de un cable de acero.",
+        "location": "Desde cada mando, haciendo un bucle cerca del tubo de dirección, y luego por fuera o por dentro del cuadro hasta el cambio, el desviador o el buje trasero. Las líneas discontinuas del dibujo muestran los tramos ocultos.",
+        "wear": "La señal clásica es un cambio lento o impreciso, junto con un cable deshilachado o una funda agrietada. Los cables son baratos, así que cámbialos cuando el cambio empiece a ir perezoso."
+      }
+    }
+  }
+]

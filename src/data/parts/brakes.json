@@ -1,0 +1,305 @@
+[
+  {
+    "id": "disc-rotor",
+    "related": [
+      "brake-caliper",
+      "brake-pads",
+      "hub"
+    ],
+    "tools": [
+      "torx-keys",
+      "lockring-tool",
+      "adjustable-wrench"
+    ],
+    "text": {
+      "en": {
+        "name": "Disc rotor",
+        "aliases": [
+          "Brake disc",
+          "Rotor",
+          "Center Lock or 6-bolt rotor"
+        ],
+        "summary": "The metal disc on the wheel that the brake pads grip.",
+        "role": "Turns with the wheel. When the pads squeeze it, friction slows the bike and turns your speed into heat.",
+        "location": "On the left side of each wheel's hub. It can get very hot, so do not touch it after braking.",
+        "wear": "Check the minimum thickness stamped on the rotor, and look for warping, deep grooves or blue heat marks. Keep it free from oil and skin grease."
+      },
+      "it": {
+        "name": "Disco freno",
+        "aliases": [
+          "Rotore",
+          "Disco Center Lock o a 6 fori"
+        ],
+        "summary": "Il disco metallico sulla ruota che viene stretto dalle pastiglie.",
+        "role": "Gira con la ruota. Quando le pastiglie lo stringono, l'attrito rallenta la bici e trasforma la velocità in calore.",
+        "location": "Sul lato sinistro del mozzo di ogni ruota. Può diventare molto caldo: non toccarlo dopo una frenata.",
+        "wear": "Controlla lo spessore minimo stampato sul disco e cerca deformazioni, solchi profondi o segni blu di calore. Tienilo lontano da olio e grasso della pelle."
+      },
+      "fr": {
+        "name": "Disque de frein",
+        "aliases": [
+          "Disque",
+          "Rotor",
+          "Disque Center Lock ou 6 trous"
+        ],
+        "summary": "Le disque métallique sur la roue, que les plaquettes viennent pincer.",
+        "role": "Tourne avec la roue. Quand les plaquettes le pincent, le frottement ralentit le vélo et transforme votre vitesse en chaleur.",
+        "location": "Sur le côté gauche du moyeu de chaque roue. Il peut devenir très chaud : ne le touchez pas après un freinage.",
+        "wear": "Contrôlez l'épaisseur minimale gravée sur le disque et cherchez les déformations, les rayures profondes ou les traces bleues de surchauffe. Évitez tout contact avec l'huile et le gras de la peau."
+      },
+      "de": {
+        "name": "Bremsscheibe",
+        "aliases": [
+          "Scheibe",
+          "Rotor",
+          "Centerlock- oder 6-Loch-Scheibe"
+        ],
+        "summary": "Die Metallscheibe am Laufrad, gegen die die Bremsbeläge drücken.",
+        "role": "Dreht sich mit dem Laufrad. Wenn die Beläge sie greifen, bremst die Reibung das Fahrrad ab und wandelt dein Tempo in Wärme um.",
+        "location": "Links an der Nabe jedes Laufrads. Sie kann sehr heiß werden, fass sie also nach dem Bremsen nicht an.",
+        "wear": "Prüfe die auf der Scheibe eingestanzte Mindestdicke und achte auf Verzug, tiefe Riefen oder blaue Hitzespuren. Halte sie frei von Öl und Hautfett."
+      },
+      "es": {
+        "name": "Disco de freno",
+        "aliases": [
+          "Disco",
+          "Rotor",
+          "Disco Center Lock o de 6 tornillos"
+        ],
+        "summary": "El disco metálico de la rueda que aprietan las pastillas de freno.",
+        "role": "Gira con la rueda. Cuando las pastillas lo aprietan, la fricción frena la bici y convierte tu velocidad en calor.",
+        "location": "En el lado izquierdo del buje de cada rueda. Puede calentarse mucho, así que no lo toques después de frenar.",
+        "wear": "Comprueba el grosor mínimo grabado en el disco y busca alabeos, surcos profundos o marcas azuladas de calor. Mantenlo libre de aceite y de la grasa de la piel."
+      }
+    }
+  },
+  {
+    "id": "brake-caliper",
+    "related": [
+      "brake-pads",
+      "disc-rotor",
+      "brake-line",
+      "shift-brake-lever",
+      "brake-lever"
+    ],
+    "tools": [
+      "hex-keys",
+      "torque-wrench",
+      "pad-spreader"
+    ],
+    "text": {
+      "en": {
+        "name": "Brake caliper",
+        "aliases": [
+          "Disc brake",
+          "Flat mount caliper",
+          "Post mount caliper"
+        ],
+        "summary": "The housing that pushes the pads against the rotor.",
+        "role": "When you pull the lever, pistons inside it press the pads onto the rotor. It may be hydraulic, driven by fluid, or mechanical, driven by a cable.",
+        "location": "Next to the rotor, on the left side: on the fork at the front, and near the chain stay at the rear.",
+        "wear": "Look for fluid leaks, stuck pistons, constant rubbing or an uneven lever feel."
+      },
+      "it": {
+        "name": "Pinza freno",
+        "aliases": [
+          "Freno a disco",
+          "Pinza flat mount",
+          "Pinza post mount"
+        ],
+        "summary": "Il corpo che spinge le pastiglie contro il disco.",
+        "role": "Quando tiri la leva, i pistoncini al suo interno premono le pastiglie sul disco. Può essere idraulica, azionata dal fluido, o meccanica, azionata da un cavo.",
+        "location": "Accanto al disco, sul lato sinistro: sulla forcella davanti e vicino al fodero orizzontale dietro.",
+        "wear": "Cerca perdite di fluido, pistoncini bloccati, sfregamenti continui o una sensazione irregolare della leva."
+      },
+      "fr": {
+        "name": "Étrier de frein",
+        "aliases": [
+          "Frein à disque",
+          "Étrier Flat Mount",
+          "Étrier Post Mount"
+        ],
+        "summary": "Le boîtier qui pousse les plaquettes contre le disque.",
+        "role": "Quand vous actionnez le levier, les pistons à l'intérieur appuient les plaquettes sur le disque. Il peut être hydraulique, commandé par un liquide, ou mécanique, commandé par un câble.",
+        "location": "À côté du disque, sur le côté gauche : sur la fourche à l'avant et près de la base à l'arrière.",
+        "wear": "Cherchez les fuites de liquide, les pistons grippés, un frottement permanent ou une sensation irrégulière au levier."
+      },
+      "de": {
+        "name": "Bremssattel",
+        "aliases": [
+          "Scheibenbremse",
+          "Flat-Mount-Bremssattel",
+          "Post-Mount-Bremssattel"
+        ],
+        "summary": "Das Gehäuse, das die Beläge gegen die Bremsscheibe drückt.",
+        "role": "Wenn du den Hebel ziehst, drücken Kolben im Inneren die Beläge auf die Scheibe. Er arbeitet entweder hydraulisch mit Flüssigkeit oder mechanisch mit einem Zug.",
+        "location": "Neben der Bremsscheibe auf der linken Seite: vorne an der Gabel, hinten nahe der Kettenstrebe.",
+        "wear": "Achte auf austretende Flüssigkeit, festsitzende Kolben, dauerhaftes Schleifen oder ein ungleichmäßiges Hebelgefühl."
+      },
+      "es": {
+        "name": "Pinza de freno",
+        "aliases": [
+          "Freno de disco",
+          "Cáliper",
+          "Mordaza de freno",
+          "Pinza flat mount",
+          "Pinza post mount"
+        ],
+        "summary": "El cuerpo que empuja las pastillas contra el disco.",
+        "role": "Cuando accionas la maneta, los pistones que lleva dentro presionan las pastillas contra el disco. Puede ser hidráulica, accionada por líquido, o mecánica, accionada por cable.",
+        "location": "Junto al disco, en el lado izquierdo: en la horquilla delante y cerca de la vaina detrás.",
+        "wear": "Busca fugas de líquido, pistones atascados, roce constante o un tacto desigual en la maneta."
+      }
+    }
+  },
+  {
+    "id": "brake-pads",
+    "related": [
+      "brake-caliper",
+      "disc-rotor"
+    ],
+    "tools": [
+      "pad-spreader",
+      "hex-keys"
+    ],
+    "text": {
+      "en": {
+        "name": "Brake pads",
+        "aliases": [
+          "Disc pads",
+          "Organic or resin pads",
+          "Metallic or sintered pads"
+        ],
+        "summary": "The friction blocks that squeeze the rotor. They are designed to wear out.",
+        "role": "Press on both sides of the rotor to create braking friction. Each caliper has two pads, mounted on small metal backing plates.",
+        "location": "Inside the caliper, one on each side of the rotor. You can see them by looking into the slot in the caliper or by removing the wheel.",
+        "wear": "Replace them when little friction material is left (often about 0.5-1 mm; check the brake maker's limit), or if they squeal badly or have been contaminated by oil."
+      },
+      "it": {
+        "name": "Pastiglie freno",
+        "aliases": [
+          "Pastiglie",
+          "Pastiglie organiche o in resina",
+          "Pastiglie metalliche o sinterizzate"
+        ],
+        "summary": "I blocchetti d'attrito che stringono il disco. Sono fatti per consumarsi.",
+        "role": "Premono sui due lati del disco creando l'attrito che frena. Ogni pinza ha due pastiglie, montate su piccole piastrine metalliche.",
+        "location": "Dentro la pinza, una per lato del disco. Puoi vederle guardando nella fessura della pinza o togliendo la ruota.",
+        "wear": "Sostituiscile quando resta poco materiale d'attrito (spesso circa 0,5-1 mm; verifica il limite del produttore), se fischiano molto o se sono contaminate da olio."
+      },
+      "fr": {
+        "name": "Plaquettes de frein",
+        "aliases": [
+          "Plaquettes",
+          "Plaquettes organiques ou résine",
+          "Plaquettes métalliques ou frittées"
+        ],
+        "summary": "Les blocs de friction qui pincent le disque. Ce sont des pièces d'usure.",
+        "role": "Appuient des deux côtés du disque pour créer le frottement du freinage. Chaque étrier compte deux plaquettes, montées sur de petits supports métalliques.",
+        "location": "Dans l'étrier, une de chaque côté du disque. Vous pouvez les voir par la fente de l'étrier ou en retirant la roue.",
+        "wear": "Remplacez-les quand il reste peu de garniture (souvent 0,5 à 1 mm environ ; vérifiez la limite du fabricant des freins), si elles sifflent fortement ou si elles ont été contaminées par de l'huile."
+      },
+      "de": {
+        "name": "Bremsbeläge",
+        "aliases": [
+          "Scheibenbremsbeläge",
+          "Organische Beläge oder Resin-Beläge",
+          "Metallische Beläge oder Sinterbeläge"
+        ],
+        "summary": "Die Reibbeläge, die die Bremsscheibe greifen. Sie sind Verschleißteile.",
+        "role": "Drücken von beiden Seiten auf die Bremsscheibe und erzeugen so die Bremsreibung. Jeder Bremssattel hat zwei Beläge auf kleinen Trägerplatten aus Metall.",
+        "location": "Im Bremssattel, je einer auf jeder Seite der Bremsscheibe. Du siehst sie, wenn du in den Schlitz des Bremssattels schaust oder das Laufrad ausbaust.",
+        "wear": "Tausche sie, wenn nur noch wenig Belag übrig ist (oft etwa 0,5 bis 1 mm; prüfe die Grenze des Bremsenherstellers), wenn sie stark quietschen oder wenn Öl darangekommen ist."
+      },
+      "es": {
+        "name": "Pastillas de freno",
+        "aliases": [
+          "Pastillas de disco",
+          "Balatas",
+          "Pastillas orgánicas o de resina",
+          "Pastillas metálicas o sinterizadas"
+        ],
+        "summary": "Los bloques de fricción que aprietan el disco. Están hechos para desgastarse.",
+        "role": "Presionan ambos lados del disco para crear la fricción de frenado. Cada pinza lleva dos pastillas, montadas sobre pequeñas placas metálicas.",
+        "location": "Dentro de la pinza, una a cada lado del disco. Puedes verlas mirando por la ranura de la pinza o quitando la rueda.",
+        "wear": "Cámbialas cuando quede poco material de fricción (a menudo unos 0,5-1 mm; consulta el límite del fabricante del freno), o si chirrían mucho o se han contaminado con aceite."
+      }
+    }
+  },
+  {
+    "id": "brake-line",
+    "related": [
+      "shift-brake-lever",
+      "brake-lever",
+      "brake-caliper",
+      "rim-brake"
+    ],
+    "tools": [
+      "bleed-kit",
+      "cable-cutters"
+    ],
+    "text": {
+      "en": {
+        "name": "Brake hose or cable",
+        "aliases": [
+          "Hydraulic hose",
+          "Brake line",
+          "Brake cable and housing"
+        ],
+        "summary": "The connection that carries your braking force from the lever to the brake.",
+        "role": "On hydraulic brakes, a sealed hose carries brake fluid. On mechanical disc and rim brakes, a steel wire inside a housing pulls the caliper or brake arms.",
+        "location": "From each lever, along or inside the frame and fork, to each brake. Dashed lines on the drawing show the hidden sections.",
+        "wear": "A spongy hydraulic lever usually means the system needs bleeding. Look for leaks, kinked hoses, frayed wires or cracked housing. Use only the fluid your brake maker specifies."
+      },
+      "it": {
+        "name": "Tubo o cavo del freno",
+        "aliases": [
+          "Tubo idraulico",
+          "Cavo freno",
+          "Guaina freno"
+        ],
+        "summary": "Il collegamento che porta la forza frenante dalla leva al freno.",
+        "role": "Nei freni idraulici un tubo sigillato contiene il fluido. Nei freni a disco meccanici e nei freni sul cerchio un filo dentro una guaina tira il braccio della pinza o del freno.",
+        "location": "Da ogni leva, lungo o dentro telaio e forcella, fino al freno. Le linee tratteggiate del disegno mostrano i tratti nascosti.",
+        "wear": "Una leva idraulica spugnosa di solito indica che serve uno spurgo. Cerca perdite, tubi piegati, fili sfilacciati o guaine crepate. Usa solo il fluido indicato dal produttore dei freni."
+      },
+      "fr": {
+        "name": "Durite ou câble de frein",
+        "aliases": [
+          "Durite hydraulique",
+          "Flexible de frein",
+          "Câble et gaine de frein"
+        ],
+        "summary": "La liaison qui transmet votre force de freinage du levier au frein.",
+        "role": "Sur les freins hydrauliques, une durite étanche transporte le liquide de frein. Sur les freins à disque mécaniques et les freins sur jante, un câble dans une gaine tire le bras de l'étrier ou des mâchoires.",
+        "location": "De chaque levier jusqu'au frein, le long ou à l'intérieur du cadre et de la fourche. Les pointillés du dessin indiquent les sections cachées.",
+        "wear": "Un levier hydraulique spongieux signifie en général qu'il faut purger le circuit. Cherchez les fuites, les durites pliées, les câbles effilochés ou les gaines fendues. Utilisez uniquement le liquide indiqué par le fabricant de vos freins."
+      },
+      "de": {
+        "name": "Bremsleitung oder Bremszug",
+        "aliases": [
+          "Hydraulikleitung",
+          "Bremsschlauch",
+          "Bremszug und Außenhülle"
+        ],
+        "summary": "Die Verbindung, die deine Bremskraft vom Hebel zur Bremse überträgt.",
+        "role": "Bei hydraulischen Bremsen führt eine geschlossene Leitung die Bremsflüssigkeit. Bei mechanischen Scheibenbremsen und Felgenbremsen zieht ein Drahtzug in einer Außenhülle am Hebelarm von Bremssattel oder Bremsarm.",
+        "location": "Vom jeweiligen Hebel entlang oder innerhalb von Rahmen und Gabel zur Bremse. Gestrichelte Linien auf der Zeichnung zeigen die verdeckten Abschnitte.",
+        "wear": "Ein schwammiger Hydraulikhebel bedeutet meist, dass die Bremse entlüftet werden muss. Achte auf Undichtigkeiten, geknickte Leitungen, ausgefranste Züge oder rissige Außenhüllen. Verwende nur die Flüssigkeit, die dein Bremsenhersteller vorgibt."
+      },
+      "es": {
+        "name": "Latiguillo o cable de freno",
+        "aliases": [
+          "Latiguillo hidráulico",
+          "Manguera de freno",
+          "Línea de freno",
+          "Cable y funda de freno"
+        ],
+        "summary": "La conexión que lleva la fuerza de frenado de la maneta al freno.",
+        "role": "En los frenos hidráulicos, un latiguillo sellado lleva el líquido de frenos. En los frenos de disco mecánicos y en los de llanta, un cable dentro de una funda tira del brazo de la pinza o del freno.",
+        "location": "Desde cada maneta hasta el freno, por fuera o por dentro del cuadro y la horquilla. Las líneas discontinuas del dibujo muestran los tramos ocultos.",
+        "wear": "Una maneta hidráulica esponjosa suele indicar que hay que purgar el sistema. Busca fugas, latiguillos doblados, cables deshilachados o fundas agrietadas. Usa solo el líquido que indique el fabricante del freno."
+      }
+    }
+  }
+]

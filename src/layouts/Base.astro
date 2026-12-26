@@ -1,0 +1,381 @@
+---
+import '@fontsource-variable/archivo/wdth.css';
+import '@fontsource/ibm-plex-mono/500.css';
+import '../styles/global.css';
+import { locales, strings, type Locale } from '../i18n';
+import { localeNames } from '../i18n/locales';
+
+interface Props {
+  lang: Locale;
+  title?: string;
+  description?: string;
+  /** The name of this page's social preview image in public/previews. */
+  preview?: string;
+  ogType?: 'website' | 'article';
+  /** Keeps a page out of search engines. */
+  noindex?: boolean;
+  /** The language menu's link target, for pages that exist at a fixed address in each language. */
+  languagePath?: string;
+}
+const { lang, title, description, preview = 'bike-road', ogType = 'website', noindex, languagePath } = Astro.props;
+const t = strings[lang];
+const ogLocales: Record<Locale, string> = {
+  en: 'en_US',
+  it: 'it_IT',
+  fr: 'fr_FR',
+  de: 'de_DE',
+  es: 'es_ES',
+};
+const pageDescription = description ?? t.siteDescription;
+const previewUrl = new URL(`/previews/${lang}/${preview}.png`, Astro.site);
+const pageTitle = title ? `${title} · ${t.siteName}` : t.siteName;
+const restOfPath = Astro.url.pathname.replace(/^\/[a-z]{2}(\/|$)/, '/');
+const pathFor = (l: Locale) => `/${l}${languagePath ?? restOfPath}`;
+const inTools = restOfPath.startsWith('/tools/');
+const inGuides = restOfPath.startsWith('/guides/');
+const inParts =
+  restOfPath === '/' || ['/parts/', '/road/', '/city/', '/mountain/'].some((p) => restOfPath.startsWith(p));
+---
+
+<!doctype html>
+<html lang={lang} data-offline-msg={t.offlineMsg} data-update-msg={t.updateMsg} data-update-action={t.updateAction}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <noscript>
+      <style>
+        /* This loads before the main stylesheet, so it has to outrank it. */
+        .lang-menu ul {
+          display: flex !important;
+          position: static !important;
+          opacity: 1 !important;
+          translate: none !important;
+          border: 0 !important;
+          background: none !important;
+          min-width: 0 !important;
+        }
+        .lang-toggle {
+          display: none !important;
+        }
+      </style>
+    </noscript>
+    <title>{pageTitle}</title>
+    <meta name="description" content={description ?? t.siteDescription} />
+    <!-- Used as favicon and Start Page icon (since version 26) -->
+    <link rel="icon" href="/icons/icon.svg" type="image/svg+xml" sizes="any" />
+    <link rel="manifest" href={`/manifest.${lang}.webmanifest`} />
+    <meta name="theme-color" media="(prefers-color-scheme: light)" content="#eef4f2" />
+    <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0c1615" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content={t.siteName} />
+    <meta name="application-name" content={t.siteName} />
+    <meta name="format-detection" content="telephone=no" />
+    <meta property="og:type" content={ogType} />
+    <meta property="og:site_name" content={t.siteName} />
+    <meta property="og:title" content={title ?? t.siteName} />
+    <meta property="og:description" content={pageDescription} />
+    <meta property="og:url" content={new URL(Astro.url.pathname, Astro.site)} />
+    <meta property="og:image" content={previewUrl} />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content={title ?? t.siteName} />
+    <meta property="og:locale" content={ogLocales[lang]} />
+    {locales
+      .filter((l) => l !== lang)
+      .map((l) => (
+        <meta property="og:locale:alternate" content={ogLocales[l]} />
+      ))}
+    <meta name="twitter:card" content="summary_large_image" />
+    {noindex && <meta name="robots" content="noindex" />}
+    <slot name="head" />
+    <link rel="canonical" href={new URL(Astro.url.pathname, Astro.site)} />
+    {locales.map((l) => (
+      <link rel="alternate" hreflang={l} href={new URL(pathFor(l), Astro.site)} />
+    ))}
+    <script is:inline>
+      (function () {
+        var saved = null;
+        try {
+          saved = localStorage.getItem('theme');
+        } catch (e) {}
+        if (saved === 'light' || saved === 'dark') {
+          document.documentElement.dataset.theme = saved;
+          document.querySelectorAll('meta[name="theme-color"]').forEach(function (m) {
+            m.content = saved === 'dark' ? '#0c1615' : '#eef4f2';
+          });
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#content">
+      {t.skipToContent}
+    </a>
+    <header class="site-header">
+      <a class="brand" href={`/${lang}/`}>
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-name">{t.siteName}</span>
+      </a>
+      <nav class="site-menu" aria-label={t.mainNav}>
+        <a class="site-nav" href={`/${lang}/`} aria-current={inParts ? 'true' : undefined}>
+          {t.partsNav}
+        </a>
+        <a class="site-nav" href={`/${lang}/tools/`} aria-current={inTools ? 'true' : undefined}>
+          {t.toolsNav}
+        </a>
+        <a class="site-nav" href={`/${lang}/guides/`} aria-current={inGuides ? 'true' : undefined}>
+          {t.guidesNav}
+        </a>
+      </nav>
+      <div class="site-controls">
+        <button
+          type="button"
+          class="header-icon"
+          data-search-open
+          hidden
+          aria-label={t.search}
+          title={`${t.search} (/)`}
+        >
+          <svg viewBox="0 0 20 20" aria-hidden="true">
+            <circle cx="8.5" cy="8.5" r="5.5" />
+            <path d="M12.7 12.7 17.5 17.5" />
+          </svg>
+        </button>
+        <div class="theme-slot">
+          <div class="switch icon-switch" role="group" aria-label={t.theme} data-theme-switch>
+            <button
+              type="button"
+              data-theme-value="light"
+              aria-pressed="false"
+              aria-label={t.themeLight}
+              title={t.themeLight}
+            >
+              <svg viewBox="0 0 20 20" aria-hidden="true">
+                <circle cx="10" cy="10" r="3.5" />
+                <path d="M10 1.5v2.5M10 16v2.5M1.5 10H4M16 10h2.5M4 4l1.8 1.8M14.2 14.2 16 16M16 4l-1.8 1.8M5.8 14.2 4 16" />
+              </svg>
+            </button>{' '}
+            <button
+              type="button"
+              data-theme-value="system"
+              aria-pressed="true"
+              aria-label={t.themeSystem}
+              title={t.themeSystem}
+            >
+              <svg viewBox="0 0 20 20" aria-hidden="true">
+                <circle cx="10" cy="10" r="7" />
+                <path class="solid" d="M10 3a7 7 0 0 1 0 14Z" />
+              </svg>
+            </button>
+            <button
+              type="button"
+              data-theme-value="dark"
+              aria-pressed="false"
+              aria-label={t.themeDark}
+              title={t.themeDark}
+            >
+              <svg viewBox="0 0 20 20" aria-hidden="true">
+                <path d="M16.5 12.2A7 7 0 0 1 7.8 3.5a7 7 0 1 0 8.7 8.7Z" />
+              </svg>
+            </button>
+          </div>
+        </div>
+        <div class="lang-menu" data-lang-menu>
+          <button
+            type="button"
+            class="lang-toggle"
+            aria-expanded="false"
+            aria-label={`${t.language}: ${localeNames[lang]}`}
+          >
+            <svg viewBox="0 0 20 20" aria-hidden="true">
+              <circle cx="10" cy="10" r="7.5" />
+              <ellipse cx="10" cy="10" rx="3.2" ry="7.5" />
+              <path d="M2.5 10h15" />
+            </svg>
+            <span>{lang.toUpperCase()}</span>
+          </button>
+          <ul>
+            {locales.map((l) => (
+              <li>
+                <a
+                  href={pathFor(l)}
+                  hreflang={l}
+                  lang={l}
+                  aria-current={l === lang ? 'true' : undefined}
+                  data-lang-link
+                >
+                  {localeNames[l]}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </div>
+    </header>
+    <main id="content" tabindex="-1">
+      <slot />
+    </main>
+    <footer class="site-footer">
+      <p>{t.footer}</p>
+    </footer>
+    <div class="toast" role="status" data-toast></div>
+    <dialog
+      class="search-dialog"
+      data-search-dialog
+      aria-label={t.searchLabel}
+      data-part={t.kindPart}
+      data-tool={t.kindTool}
+      data-guide={t.kindGuide}
+      data-also-called={t.alsoCalled}
+      data-none={t.searchNone}
+      data-one={t.searchOne}
+      data-many={t.searchMany}
+    >
+      <div class="search-shell">
+        <form role="search" class="search-bar">
+          <input
+            type="search"
+            aria-label={t.searchLabel}
+            placeholder={t.searchPlaceholder}
+            autocomplete="off"
+            autocorrect="off"
+            spellcheck="false"
+            enterkeyhint="go"
+          />
+          <button type="button" class="header-icon" data-search-close aria-label={t.close} title={t.close}>
+            <svg viewBox="0 0 20 20" aria-hidden="true">
+              <path d="M4 4 16 16M16 4 4 16" />
+            </svg>
+          </button>
+        </form>
+        <div class="search-help" data-search-help>
+          <h2>{t.searchTry}</h2>
+          <ul>
+            {t.searchExamples.map((example) => (
+              <li>
+                <button type="button" data-search-example>
+                  {example}
+                </button>
+              </li>
+            ))}
+          </ul>
+        </div>
+        <p class="search-status" role="status" data-search-status></p>
+        <ul class="search-results" data-search-results></ul>
+      </div>
+    </dialog>
+    <script>
+      import '../scripts/pwa';
+      import '../scripts/search';
+
+      const metas = document.querySelectorAll<HTMLMetaElement>('meta[name="theme-color"]');
+      const applyThemeColor = (value: string) =>
+        metas.forEach((m) => {
+          m.content =
+            value === 'system'
+              ? m.media.includes('dark')
+                ? '#0c1615'
+                : '#eef4f2'
+              : value === 'dark'
+                ? '#0c1615'
+                : '#eef4f2';
+        });
+      const themeSwitch = document.querySelector<HTMLElement>('[data-theme-switch]')!;
+      const buttons = document.querySelectorAll<HTMLButtonElement>('[data-theme-value]');
+      const current = () => document.documentElement.dataset.theme ?? 'system';
+      const sync = () =>
+        buttons.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.themeValue === current())));
+      buttons.forEach((b) =>
+        b.addEventListener('click', () => {
+          // Touch screens cannot hover, so a first tap on the visible icon opens the switcher.
+          const canHover = !matchMedia('(hover: none)').matches;
+          if (!canHover && b.getAttribute('aria-pressed') === 'true' && !themeSwitch.classList.contains('is-open')) {
+            themeSwitch.classList.add('is-open');
+            return;
+          }
+          themeSwitch.classList.remove('is-open');
+          const value = b.dataset.themeValue!;
+          try {
+            if (value === 'system') localStorage.removeItem('theme');
+            else localStorage.setItem('theme', value);
+          } catch {
+            /* Storage can be blocked: the theme still applies to this page. */
+          }
+          const apply = () => {
+            if (value === 'system') delete document.documentElement.dataset.theme;
+            else document.documentElement.dataset.theme = value;
+            applyThemeColor(value);
+            sync();
+          };
+          // A soft crossfade, where the browser supports one and motion is welcome.
+          const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+          if (document.startViewTransition && !calm) document.startViewTransition(apply);
+          else apply();
+        }),
+      );
+      sync();
+      /* The language menu opens on hover through CSS. Keyboard focus and tapping use a class instead,
+         because a hidden link cannot take focus: the menu has to stay open while focus moves into it. */
+      const langMenu = document.querySelector<HTMLElement>('[data-lang-menu]')!;
+      const langToggle = langMenu.querySelector('button')!;
+      const langOpen = () =>
+        !langMenu.classList.contains('is-dismissed') &&
+        (langMenu.classList.contains('is-open') ||
+          (matchMedia('(hover: hover)').matches && langMenu.matches(':hover')));
+      const syncLang = () => langToggle.setAttribute('aria-expanded', String(langOpen()));
+      const closeLang = () => langMenu.classList.remove('is-open');
+      langToggle.addEventListener('click', () => {
+        if (matchMedia('(hover: none)').matches) langMenu.classList.toggle('is-open');
+        syncLang();
+      });
+      // Escape keeps it closed until the pointer or focus leaves, even though it is still hovered or focused.
+      const clearDismissed = () => {
+        langMenu.classList.remove('is-dismissed');
+        syncLang();
+      };
+      langMenu.addEventListener('pointerenter', syncLang);
+      langMenu.addEventListener('pointerleave', clearDismissed);
+      langMenu.addEventListener('focusin', (event) => {
+        const dismissed = langMenu.classList.contains('is-dismissed');
+        if (!dismissed && (event.target as HTMLElement).matches(':focus-visible')) langMenu.classList.add('is-open');
+        syncLang();
+      });
+      langMenu.addEventListener('focusout', (event) => {
+        if (langMenu.contains(event.relatedTarget as Node | null)) return;
+        closeLang();
+        clearDismissed();
+      });
+      document.addEventListener('click', (event) => {
+        if (!langMenu.contains(event.target as Node)) closeLang();
+        if (!themeSwitch.contains(event.target as Node)) themeSwitch.classList.remove('is-open');
+        syncLang();
+      });
+      document.addEventListener('keydown', (event) => {
+        if (event.key !== 'Escape') return;
+        themeSwitch.classList.remove('is-open');
+        if (langOpen()) {
+          closeLang();
+          langMenu.classList.add('is-dismissed');
+          langToggle.focus();
+          syncLang();
+        }
+      });
+
+      // Remember the choice, and keep any selected part when changing language.
+      document.querySelectorAll<HTMLAnchorElement>('[data-lang-link]').forEach((a) =>
+        a.addEventListener('click', () => {
+          try {
+            localStorage.setItem('lang', a.hreflang);
+          } catch {
+            /* Not essential. */
+          }
+          a.search = location.search;
+        }),
+      );
+    </script>
+  </body>
+</html>

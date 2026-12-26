@@ -1,0 +1,304 @@
+[
+  {
+    "id": "stem",
+    "related": [
+      "handlebar",
+      "headset",
+      "fork"
+    ],
+    "tools": [
+      "hex-keys",
+      "torque-wrench",
+      "multi-tool"
+    ],
+    "text": {
+      "en": {
+        "name": "Stem",
+        "aliases": [
+          "Handlebar stem"
+        ],
+        "summary": "The short arm that connects the handlebar to the fork.",
+        "role": "Clamps onto the fork's steerer and holds the handlebar. Its length and angle change how far and how high you reach.",
+        "location": "At the top of the head tube, pointing forward to the handlebar.",
+        "wear": "Check for cracks around the clamps and for any movement. Tighten its bolts to the torque printed on it, as overtightening can damage the bar or steerer."
+      },
+      "it": {
+        "name": "Attacco manubrio",
+        "aliases": [
+          "Pipa",
+          "Attacco"
+        ],
+        "summary": "Il braccio corto che collega il manubrio alla forcella.",
+        "role": "Si fissa al cannotto della forcella e tiene il manubrio. Lunghezza e angolo cambiano quanto ti allunghi e quanto sei in alto.",
+        "location": "In cima al tubo sterzo, rivolto in avanti verso il manubrio.",
+        "wear": "Controlla che non ci siano crepe vicino ai morsetti né movimenti. Stringi le viti alla coppia indicata sul componente: un serraggio eccessivo può danneggiare manubrio o cannotto."
+      },
+      "fr": {
+        "name": "Potence",
+        "aliases": [
+          "Potence de guidon"
+        ],
+        "summary": "Le petit bras qui relie le guidon à la fourche.",
+        "role": "Se serre sur le pivot de fourche et maintient le guidon. Sa longueur et son angle changent la distance et la hauteur de vos mains.",
+        "location": "En haut de la douille de direction, orientée vers l'avant jusqu'au guidon.",
+        "wear": "Cherchez les fissures autour des serrages et tout mouvement. Serrez ses vis au couple inscrit dessus, car un serrage excessif peut abîmer le guidon ou le pivot."
+      },
+      "de": {
+        "name": "Vorbau",
+        "aliases": [
+          "Lenkervorbau"
+        ],
+        "summary": "Der kurze Arm, der den Lenker mit der Gabel verbindet.",
+        "role": "Klemmt am Gabelschaft und hält den Lenker. Seine Länge und sein Winkel bestimmen, wie weit und wie hoch du greifst.",
+        "location": "Oben am Steuerrohr, nach vorne zum Lenker gerichtet.",
+        "wear": "Prüfe die Klemmbereiche auf Risse und achte darauf, dass sich nichts bewegt. Zieh die Schrauben mit dem aufgedruckten Drehmoment an, denn zu festes Anziehen kann Lenker oder Gabelschaft beschädigen."
+      },
+      "es": {
+        "name": "Potencia",
+        "aliases": [
+          "Potencia de manillar",
+          "Avance",
+          "Stem"
+        ],
+        "summary": "El brazo corto que une el manillar con la horquilla.",
+        "role": "Se aprieta a la caña de la horquilla y sujeta el manillar. Su longitud y su ángulo cambian a qué distancia y a qué altura llegas con las manos.",
+        "location": "En la parte superior del tubo de dirección, apuntando hacia delante, hacia el manillar.",
+        "wear": "Busca grietas alrededor de las abrazaderas y cualquier movimiento. Aprieta sus tornillos al par impreso en ella, ya que apretar de más puede dañar el manillar o la caña."
+      }
+    }
+  },
+  {
+    "id": "handlebar",
+    "related": [
+      "stem",
+      "bar-tape",
+      "grips",
+      "shift-brake-lever",
+      "brake-lever",
+      "shifter"
+    ],
+    "tools": [
+      "hex-keys",
+      "torque-wrench"
+    ],
+    "text": {
+      "en": {
+        "name": "Handlebar",
+        "aliases": [
+          "Bars",
+          "Drop bar (curved, on road bikes)",
+          "Flat bar or riser bar",
+          "Swept-back bar (on city bikes)"
+        ],
+        "summary": "What you hold to steer. Its shape depends on the type of bike.",
+        "role": "Lets you steer and holds the brake and gear controls. Drop bars give several hand positions, flat bars give more control on rough ground, and swept-back bars make for an upright, relaxed position.",
+        "location": "Held by the stem, at the front of the bike.",
+        "wear": "Look for cracks, corrosion under the tape, or bends after a crash. Replace it after a significant crash, since a hidden crack can fail suddenly."
+      },
+      "it": {
+        "name": "Manubrio",
+        "aliases": [
+          "Piega (curva, sulle bici da corsa)",
+          "Manubrio dritto o riser",
+          "Manubrio da passeggio (sulle bici da città)"
+        ],
+        "summary": "Quello che impugni per sterzare. La forma dipende dal tipo di bici.",
+        "role": "Ti permette di sterzare e sostiene i comandi di freni e cambio. La piega offre più posizioni delle mani, il manubrio dritto dà più controllo sul terreno sconnesso e quello da passeggio permette una posizione eretta e rilassata.",
+        "location": "Fissato all'attacco, nella parte anteriore della bici.",
+        "wear": "Cerca crepe, corrosione sotto il nastro o piegature dopo una caduta. Sostituiscilo dopo una caduta importante, perché una crepa nascosta può cedere all'improvviso."
+      },
+      "fr": {
+        "name": "Guidon",
+        "aliases": [
+          "Cintre (courbé, sur les vélos de route)",
+          "Guidon plat ou relevé (riser)",
+          "Guidon recourbé vers l'arrière (sur les vélos de ville)"
+        ],
+        "summary": "Ce que vous tenez pour diriger le vélo. Sa forme dépend du type de vélo.",
+        "role": "Permet de diriger et porte les commandes de frein et de vitesses. Un cintre offre plusieurs positions de mains, un guidon plat donne plus de contrôle en terrain accidenté et un guidon recourbé vers l'arrière permet une position droite et détendue.",
+        "location": "Maintenu par la potence, à l'avant du vélo.",
+        "wear": "Cherchez les fissures, la corrosion sous le ruban ou les déformations après une chute. Remplacez-le après une chute importante, car une fissure cachée peut céder d'un coup."
+      },
+      "de": {
+        "name": "Lenker",
+        "aliases": [
+          "Lenkstange",
+          "Rennlenker (gebogen, am Rennrad)",
+          "Flatbar oder Riser-Lenker",
+          "Tourenlenker oder Hollandlenker (am Stadtrad)"
+        ],
+        "summary": "Daran hältst du dich fest und lenkst. Seine Form hängt vom Fahrradtyp ab.",
+        "role": "Damit lenkst du, und er trägt die Brems- und Schalthebel. Rennlenker bieten mehrere Griffpositionen, gerade Lenker geben mehr Kontrolle im Gelände, und nach hinten gebogene Lenker sorgen für eine aufrechte, entspannte Haltung.",
+        "location": "Vorne am Fahrrad, vom Vorbau gehalten.",
+        "wear": "Achte auf Risse, Korrosion unter dem Lenkerband oder Verbiegungen nach einem Sturz. Tausche ihn nach einem schweren Sturz, denn ein verborgener Riss kann plötzlich zum Bruch führen."
+      },
+      "es": {
+        "name": "Manillar",
+        "aliases": [
+          "Manubrio",
+          "Manillar de carretera (curvo, en bicis de carretera)",
+          "Manillar recto o elevado",
+          "Manillar de paseo (curvado hacia atrás, en bicis de ciudad)"
+        ],
+        "summary": "Lo que agarras para dirigir la bici. Su forma depende del tipo de bici.",
+        "role": "Te permite dirigir la bici y sujeta los mandos de freno y de cambio. El manillar de carretera ofrece varias posiciones para las manos, el recto da más control en terreno irregular y el curvado hacia atrás permite ir erguido y relajado.",
+        "location": "Sujeto por la potencia, en la parte delantera de la bici.",
+        "wear": "Busca grietas, corrosión bajo la cinta o dobleces después de una caída. Cámbialo tras una caída importante, ya que una grieta oculta puede hacer que se rompa de repente."
+      }
+    }
+  },
+  {
+    "id": "bar-tape",
+    "related": [
+      "handlebar",
+      "shift-brake-lever"
+    ],
+    "tools": [
+      "scissors"
+    ],
+    "text": {
+      "en": {
+        "name": "Bar tape",
+        "aliases": [
+          "Handlebar tape",
+          "Bar wrap"
+        ],
+        "summary": "The cushioned wrap that covers a drop bar.",
+        "role": "Adds grip and comfort and absorbs some road vibration. It also covers any cables or hoses running along the bar.",
+        "location": "Wrapped around the handlebar, from the ends up to near the stem.",
+        "wear": "Replace it when it is torn, unwrapping, slippery or no longer cushions your hands."
+      },
+      "it": {
+        "name": "Nastro manubrio",
+        "aliases": [
+          "Nastro"
+        ],
+        "summary": "Il rivestimento imbottito che avvolge il manubrio da corsa.",
+        "role": "Migliora presa e comfort e assorbe parte delle vibrazioni. Copre anche i cavi o i tubi che corrono lungo il manubrio.",
+        "location": "Avvolto intorno al manubrio, dalle estremità fin quasi all'attacco.",
+        "wear": "Sostituiscilo quando è strappato, si srotola, è scivoloso o non ammortizza più."
+      },
+      "fr": {
+        "name": "Ruban de cintre",
+        "aliases": [
+          "Guidoline",
+          "Ruban de guidon"
+        ],
+        "summary": "Le revêtement rembourré qui recouvre un cintre.",
+        "role": "Améliore la prise en main et le confort, et absorbe une partie des vibrations de la route. Il recouvre aussi les câbles ou durites qui longent le guidon.",
+        "location": "Enroulé autour du guidon, des extrémités jusqu'à proximité de la potence.",
+        "wear": "Remplacez-le quand il est déchiré, se déroule, devient glissant ou n'amortit plus vos mains."
+      },
+      "de": {
+        "name": "Lenkerband",
+        "aliases": [
+          "Lenkertape",
+          "Griffband"
+        ],
+        "summary": "Die gepolsterte Umwicklung eines Rennlenkers.",
+        "role": "Sorgt für Griff und Komfort und dämpft einen Teil der Vibrationen von der Straße. Außerdem verdeckt es Züge und Leitungen, die am Lenker entlanglaufen.",
+        "location": "Um den Lenker gewickelt, von den Enden bis kurz vor den Vorbau.",
+        "wear": "Tausche es, wenn es gerissen ist, sich abwickelt, rutschig ist oder deine Hände nicht mehr polstert."
+      },
+      "es": {
+        "name": "Cinta de manillar",
+        "aliases": [
+          "Cinta de manubrio",
+          "Encintado",
+          "Forro de manillar"
+        ],
+        "summary": "El forro acolchado que cubre un manillar de carretera.",
+        "role": "Da agarre y comodidad y absorbe parte de las vibraciones de la carretera. También cubre los cables o latiguillos que van por el manillar.",
+        "location": "Enrollada alrededor del manillar, desde los extremos hasta cerca de la potencia.",
+        "wear": "Cámbiala cuando esté rota, se desenrolle, resbale o ya no amortigüe las manos."
+      }
+    }
+  },
+  {
+    "id": "shift-brake-lever",
+    "related": [
+      "handlebar",
+      "brake-line",
+      "shift-cable",
+      "brake-caliper"
+    ],
+    "tools": [
+      "hex-keys",
+      "cable-cutters"
+    ],
+    "text": {
+      "en": {
+        "name": "Brake and shift lever",
+        "aliases": [
+          "Brifter",
+          "STI lever (Shimano)",
+          "Ergopower (Campagnolo)",
+          "DoubleTap or eTap lever (SRAM)",
+          "Hood (the rubber-covered top)"
+        ],
+        "summary": "One lever on each side of the bar that both brakes and changes gear.",
+        "role": "Pulling the lever brakes, while shifting is done by side paddles or buttons. Usually, the right lever controls the rear brake and rear gears, and the left controls the front ones. Brake sides can be reversed depending on the country or setup; on mechanical shifters, rear shifting stays on the right.",
+        "location": "On the forward curve of the handlebar. The rubber-covered top, the hood, is a common place to rest your hands.",
+        "wear": "Watch for a brake lever that reaches the bar, shifting that sticks or no longer returns, and torn hoods."
+      },
+      "it": {
+        "name": "Comando cambio-freno",
+        "aliases": [
+          "Leve integrate",
+          "Dual Control o STI (Shimano)",
+          "Ergopower (Campagnolo)",
+          "DoubleTap o eTap (SRAM)",
+          "Copricomandi (la parte superiore in gomma)"
+        ],
+        "summary": "Una leva per lato del manubrio che comanda sia il freno sia il cambio.",
+        "role": "Tirando la leva si frena, mentre si cambia con levette laterali o pulsanti. Di solito la leva destra comanda freno posteriore e cambio e la sinistra freno anteriore e deragliatore. I lati dei freni possono essere invertiti a seconda del paese o del montaggio; sui comandi meccanici il cambio posteriore resta a destra.",
+        "location": "Sulla curva anteriore del manubrio. La parte alta in gomma, i copricomandi, è un appoggio comune per le mani.",
+        "wear": "Fai attenzione se la leva del freno arriva al manubrio, se le levette si bloccano o non tornano e se i copricomandi sono strappati."
+      },
+      "fr": {
+        "name": "Levier combiné",
+        "aliases": [
+          "Levier STI (Shimano)",
+          "Ergopower (Campagnolo)",
+          "Levier DoubleTap ou eTap (SRAM)",
+          "Manette combinée",
+          "Cocotte (le haut gainé de caoutchouc)"
+        ],
+        "summary": "Un levier de chaque côté du cintre qui sert à la fois à freiner et à changer de vitesse.",
+        "role": "On freine en tirant le levier, et on change de vitesse avec des palettes latérales ou des boutons. En général, le levier droit commande le frein arrière et les vitesses arrière, et le gauche ceux de l'avant. Le côté des freins peut être inversé selon le pays ou le montage\u00a0; sur les commandes mécaniques, les vitesses arrière restent à droite.",
+        "location": "Sur la courbe avant du cintre. Le haut gainé de caoutchouc, la cocotte, est un endroit courant pour poser les mains.",
+        "wear": "Surveillez un levier de frein qui arrive jusqu'au cintre, un passage de vitesses qui accroche ou ne revient plus, et des cocottes déchirées."
+      },
+      "de": {
+        "name": "Brems-Schalt-Hebel",
+        "aliases": [
+          "Brifter",
+          "Schaltbremshebel",
+          "STI-Hebel (Shimano)",
+          "Ergopower (Campagnolo)",
+          "DoubleTap- oder eTap-Hebel (SRAM)",
+          "Griffgummi oder Hood (die gummierte Oberseite)"
+        ],
+        "summary": "Je ein Hebel auf jeder Lenkerseite, mit dem du sowohl bremst als auch schaltest.",
+        "role": "Ziehst du den Hebel, bremst du. Geschaltet wird mit seitlichen Paddeln oder Tasten. Meist bedient der rechte Hebel die Hinterradbremse und die hinteren Gänge, der linke die vordere Bremse und die vorderen Gänge. Die Bremsseiten können je nach Land oder Aufbau vertauscht sein; bei mechanischen Schalthebeln bleibt das Schaltwerk rechts.",
+        "location": "An der vorderen Biegung des Lenkers. Die gummierte Oberseite, der Griffgummi, ist eine beliebte Stelle zum Abstützen der Hände.",
+        "wear": "Achte darauf, ob der Bremshebel bis zum Lenker durchgeht, ob die Schaltung klemmt oder nicht mehr zurückstellt und ob die Griffgummis eingerissen sind."
+      },
+      "es": {
+        "name": "Maneta de freno y cambio",
+        "aliases": [
+          "Maneta integrada",
+          "Maneta STI (Shimano)",
+          "Ergopower (Campagnolo)",
+          "Maneta DoubleTap o eTap (SRAM)",
+          "Escaladores",
+          "Capuchón o goma (la parte superior cubierta de goma)"
+        ],
+        "summary": "Una maneta a cada lado del manillar que sirve para frenar y para cambiar de marcha.",
+        "role": "Al tirar de la maneta frenas, y para cambiar se usan levas laterales o botones. Normalmente, la maneta derecha controla el freno y el cambio traseros, y la izquierda, los delanteros. Los lados de los frenos pueden invertirse según el país o el montaje; en mandos mecánicos, el cambio trasero sigue a la derecha.",
+        "location": "En la curva delantera del manillar. La parte superior, cubierta de goma, es un sitio habitual para apoyar las manos.",
+        "wear": "Fíjate en si la maneta de freno llega a tocar el manillar, si el cambio se atasca o ya no vuelve y si las gomas están rotas."
+      }
+    }
+  }
+]

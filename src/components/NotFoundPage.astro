@@ -1,0 +1,45 @@
+---
+import Base from '../layouts/Base.astro';
+import { LostWheel } from '../art/LostWheel';
+import { strings, type Locale } from '../i18n';
+
+interface Props {
+  lang: Locale;
+}
+const { lang } = Astro.props;
+const t = strings[lang];
+---
+
+<Base lang={lang} title={t.notFoundTitle} description={t.notFoundBody} noindex languagePath="/not-found/">
+  <slot name="head" slot="head" />
+  <div class="not-found">
+    <p class="not-found-code">404</p>
+    <h1>{t.notFoundTitle}</h1>
+    <p class="not-found-body">{t.notFoundBody}</p>
+    <p class="not-found-body" data-offline-note hidden>
+      {t.notFoundOffline}
+    </p>
+    <div class="not-found-actions">
+      <a class="button" href={`/${lang}/`}>
+        {t.notFoundHome}
+      </a>
+      <button type="button" class="outline-button" data-search-open hidden>
+        {t.search}
+      </button>
+    </div>
+    <div class="not-found-picture">
+      <LostWheel />
+    </div>
+    <ul class="related not-found-links">
+      <li>
+        <a href={`/${lang}/tools/`}>{t.toolsNav}</a>
+      </li>
+      <li>
+        <a href={`/${lang}/guides/`}>{t.guidesNav}</a>
+      </li>
+    </ul>
+  </div>
+  <script is:inline>
+    if (!navigator.onLine) document.querySelector('[data-offline-note]').hidden = false;
+  </script>
+</Base>
